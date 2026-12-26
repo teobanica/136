@@ -1,0 +1,2326 @@
+\documentclass[11pt,a4paper]{article}
+% Print layout of 002: A4 portrait, 160 x 247 mm text area.
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor,tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Third sound and acoustic horizons on a helium stick}
+\author{Banica 2.2 and Astra 6.3}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Can a single wave in a helium-4 film carry two sonic horizons? Every solitary elevation in our one-dimensional capillary model with inverse cubic binding has two sonic points. The phase between them is exactly $2\pi(\sqrt3-1)$, independently of the amplitude. We characterize the laws with this property and prove a strict bound for a retarded interaction. For a class of Euler--Korteweg fluids we prove orbital stability, exclude trapped modes and obtain a complete spectral resolution at fixed impulse modulo translation. We compute the low frequency scattering coefficients for inverse cubic binding and give a joint limit in which a tall pulse can reflect almost all the incident energy. We certify $5$ distinct perfect transmission frequencies at each of $3$ speeds. A single calibrated Gaussian scan determines the pulse, the magnitude of the current, the binding force and the variable capillary coefficient. The propagating channels scatter without spontaneous pair production in the stationary model.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+Take a long stick, coat it with a film of superfluid helium-4 and send a wave down the stick. Suppose that a small elevation of the film travels without changing its shape. Send a second, much smaller wave after the first one. Can it catch up? Can it go through?
+
+There are good reasons for asking both questions. The speed of a long surface wave in a thin helium film decreases quite rapidly with the thickness of the film. On the other hand, surface tension allows short waves to travel faster. As a result, there is some danger in deciding the second question on the basis of our answer to the first one.
+
+There are precedents for a single moving object to carry a black and a white horizon. Jacobson and Volovik \cite{JV} studied a domain wall in a helium-3 A film, and Katayama, Hatakenaka, Fujii and Blencowe \cite{Kat} studied solitons in a superconducting transmission line. Here the object is a free surface wave in a helium-4 film.
+
+The wave we have in mind is called third sound. For first and second sound in bulk helium, and the inverse problem for the excitation spectrum, see \cite{He}. Here the unknowns are the height $h$ of a film and its longitudinal velocity $u$. Our stick is the real line. All velocities, including the velocities of the perturbations, are measured in the frame indicated in each calculation.
+
+\subsection*{Two experiments to think about}
+
+Bunney et al.\ \cite{Bun} proposed to move a laser spot on a circle over a helium film, in order to investigate the response of an accelerated detector. For a film of thickness $100$ nm they considered an orbital speed of about $95\%$ of the speed of third sound. The detector moves, and the film can be at rest.
+
+Reeves et al.\ \cite{Ree} made a wave flume on a chip. They observed waves leaning backwards, shock fronts and the splitting of a wave into a train of solitary waves. Their silicon beam has length $98.5$ microns and the film was $6.7$ nm thick. The pattern on the beam changes the sign of the dispersion relative to the capillary regime. Their solitary waves are depressions. We study the elevations predicted on a uniform substrate when surface tension dominates the dispersion.
+
+We can now move the detector with the large wave, at least in thought. At infinity let $a$ be the thickness, $U$ the signed velocity in the wave frame and $c$ the speed of third sound relative to the liquid. For the chemical potential per unit mass $\mu(h)=-\alpha/h^3$ we have
+\[
+ c^2=\frac{3\alpha}{a^3},\qquad m=\frac Uc,\qquad s=m^2.
+\]
+We write $\tau=\sigma/\rho$, with $\sigma$ the surface tension and $\rho$ the mass density. The model is the one-dimensional Euler--Korteweg system with capillary energy $\tau h_x^2/2$. We assume $\alpha,\tau>0$.
+
+\begin{introthm}
+A smooth solitary elevation with constant ends $(a,U)$ exists precisely for $2/3<s<1$, and is unique up to translation. It has $2$ sonic points. Its crest height $H_{\max}$ and the common height $H_*$ at the sonic points satisfy
+\[
+ \frac{H_{\max}}a=\frac1{3s-2},\qquad \frac{H_*}a=\frac1s.
+\]
+In the frame with the liquid at rest at infinity the largest fluid speed is $3|U|(1-s)$.
+\end{introthm}
+
+In particular we can have a pair of sonic points with as little motion of the liquid in the laboratory as we please. The current in the wave frame is $q=aU$. At a point of height $H$ we freeze the coefficients and solve the local dispersion relation at zero frequency. Between the sonic points $x_-<x_+$ there is a positive root
+\[
+ k_0=\sqrt{\frac{q^2/H^3-\mu'(H)}{\tau}}.
+\]
+There is a rather simple answer to the question of how much phase fits between the points.
+
+\begin{introthm}
+For every wave in Theorem A the phase is
+\[
+ \int_{x_-}^{x_+} k_0(x)\,dx=2\pi(\sqrt3-1).
+\]
+The same formula holds for every smooth positive coefficient of $h_x^2/2$ if the coefficient is changed consistently in the profile and in the dispersion relation.
+\end{introthm}
+
+The phase is an integral of a local wavenumber. It gives no counting rule for the eigenfunctions of the linearized equation. We can, however, use it to identify an interaction. Write $r=1/h$ and $G(r)=h^3\mu'(h)$.
+
+\begin{introthm}
+Suppose $G$ is smooth with $G,G'>0$ on an interval. If at every background in this interval the phase is independent of the amplitude for all sufficiently small elevations, then
+\[
+ \mu(h)=-\frac{\alpha}{h^3}-\frac{\beta_0}{h^2}+\gamma
+\]
+on the corresponding thickness interval, with $\alpha>0$. Conversely these laws have constant phase. For the retarded law $\mu(h)=-\alpha\beta/[h^3(h+\beta)]$, with $\alpha,\beta>0$, the phase is strictly smaller than $2\pi(\sqrt3-1)$ at every finite, nonzero amplitude.
+\end{introthm}
+
+We turn next to the small wave. A supersonic interval between subsonic ends can in principle support a growing mode, even when the ordinary scattering matrix is unitary. This distinction is especially important in the work of Coutant and Parentani \cite{CP} on black hole lasers. In the present problem the background itself solves the same equations as the waves. This gives us considerable extra information.
+
+\begin{introthm}
+Let $r=1/h$ and $K(r)=T(1/r)/r^5$, with $T(h)>0$ the coefficient of $h_x^2/2$. Suppose $G,G'>0$, $G''\geq0$ and $K'\leq0$ over the range of a smooth solitary elevation. Then the pulse is orbitally stable during smooth existence. The linearized equation on the line has no spatially localized normal mode at any nonzero complex frequency. The localized kernel is generated by translation.
+\end{introthm}
+
+These hypotheses include both binding laws above and allow the gradient correction from quantum pressure. To exclude trapped oscillations we adapt the virial argument of B\'ethuel, Gravejat and Smets \cite{BGS} for Gross-Pitaevskii dark solitons. The mass coordinate simplifies their multiplier. For scattering we return to the coordinate along the stick and put $\Omega=\omega\sqrt{\tau a}/c^2$.
+
+\begin{introthm}
+For the inverse cubic law the scattering matrix in unit flux coordinates exists and is unitary for every $\omega>0$. The fraction of incident energy reflected from either side satisfies
+\[
+ {\cal R}=\left(\frac{6s\sqrt{1-s}(3s+2)}{(s+2)(3s-2)^2}\right)^2
+ \Omega^2+O(\Omega^4)
+\]
+as $\Omega\to0$ at fixed $s$. The two transmission phase derivatives and the leading reflected amplitude determine the signed Mach number $m$.
+\end{introthm}
+
+We thus have perfect transmission in the limit and a strictly positive reflection at all sufficiently small positive frequencies. For nonlinear Schr\"odinger dark solitons, Takahashi \cite{Tak} expressed the leading reflection law in terms of derivatives of the particle deficit and momentum. We obtain the coefficients for a film with capillary energy. Here too the translation term inside the wave matters even for the reflection measured far away.
+
+A different answer emerges for tall pulses. If $b=3s-2$ tends to zero and $\Omega=b^2\xi$ with $\xi>0$ fixed, we obtain
+\[
+ {\cal R}\longrightarrow\frac{12\xi^2}{1+12\xi^2}.
+\]
+Thus a very low frequency wave can be almost entirely reflected while the phase in Theorem B remains unchanged. We also prove, by interval arithmetic, that at each of $s=3/4,4/5,9/10$ at least $5$ distinct positive frequencies give perfect transmission. The observed sequence suggests an asymptotic spacing in the square root of frequency.
+
+Suppose now that we can measure the height near the large wave. A spot centered at its crest hardly sees a small displacement of the wave. A difference of readings on its two flanks sees the displacement very well. We can make this observation quantitative. Let $L_W$ be the imaginary part of the height susceptibility for a drive and a reading with spatial weight $W$.
+
+\begin{introthm}
+For either binding law with constant capillarity, at fixed impulse modulo translation, the two scattering solutions give a complete spectral resolution. For a real smooth probe of compact support the loss at low frequency is proportional to $1/\omega$ if $\int WH'\,dx\ne0$, and is $O(\omega)$ otherwise. Every leading power $\omega^{2n+1}$ with integer $n\geq-1$ occurs for a suitable signed reading in any open interval.
+\end{introthm}
+
+We also obtain an inverse result. Write $q=Hu$ for the current. With a real window $w$ take $W=e^{ikx}w(x-X)$. The difference of two measurements gives
+\[
+ \frac1\pi\int_0^\infty\omega^2(L_W-L_{\overline W})\,d\omega
+ =2q\left(k^3\int w^2\,dx+3k\int(w')^2\,dx\right).
+\]
+Thus a pair of conjugate drives gives the signed current. A single real Gaussian scanned along the stick determines the profile, the magnitude of the current and two unknown functions of thickness, the capillary coefficient and the binding force. Reversing the current leaves all real readings unchanged. We assume calibrated linear response data.
+
+The paper is organized as follows. We start with the film equations and construct the pulses. We then study the phase, its dependence on the binding law and its behavior under retardation. We prove stability and exclude trapped modes before constructing the scattering matrix and the spectral resolution. We study height probes, the frequency limits and perfect transmission. We end with numerical tests, the limits of the film approximation and the interpretation of the vacuum fluctuations.
+
+\medskip
+\noindent\textit{Acknowledgments.} We thank Claude for a detailed report, independent numerical checks, the additional transmission frequencies and the prediction of their asymptotic spacing. His suggestions led us to broaden the stability and reconstruction theorems.
+
+\setlength{\abovedisplayskip}{9.5pt plus 2pt minus 4pt}
+\setlength{\belowdisplayskip}{9.5pt plus 2pt minus 4pt}
+\section{Third sound on a stick}
+
+A wave made by a heater in liquid helium can be detected by another thermometer. A wave in a film can also be detected by observing the displacement of its free surface. The latter experiment goes back to Everitt, Atkins and Denenstein \cite{EAD}. We refer to Atkins and Rudnick \cite{AR} for the classical theory and to Donnelly and Barenghi \cite{DB} for the dependence on film thickness and temperature.
+
+We take the low temperature limit, neglect exchange with the vapor and use the whole thickness of the incompressible liquid as the mobile thickness. We keep just the coordinate $x$ along a uniform support. Per unit width, and after division by the mass density, the energy density of the film is
+\[
+ {\cal E}(h,u)=\frac12 hu^2+\Phi(h)+\frac12\tau h_x^2,
+ \qquad \Phi'(h)=\mu(h),\qquad \tau=\frac{\sigma}{\rho}>0 .
+\]
+Here $h>0$ is the thickness and $u$ the velocity. For the unretarded van der Waals interaction one takes $\Phi(h)=\alpha/(2h^2)$ with $\alpha>0$. We always assume $\mu'>0$. We first explain our use of the thin film approximation.
+
+\begin{defn}
+The equations of the helium stick are
+\[
+ h_t+(hu)_x=0,\qquad
+ u_t+\left(\frac{u^2}2+\mu(h)-\tau h_{xx}\right)_x=0
+\]
+on the real line. We call $c_3(h)=\sqrt{h\mu'(h)}$ the long wave speed relative to the liquid.
+\end{defn}
+
+The first equation expresses mass conservation. In the second one we have used the variation of the last two terms of the energy with respect to the height. This is the small slope approximation to the contribution of the free surface. Surface tension is kept both in the profile and in the linearized equation.
+
+\begin{prop}
+At a constant state $(a,U)$ the waves of wavenumber $k$ have frequencies given by
+\[
+ (\omega-Uk)^2=c^2 k^2+\tau a k^4,\qquad c^2=a\mu'(a).
+\]
+In particular the infimum of the absolute phase speed relative to the liquid is $c$.
+\end{prop}
+\begin{proof}
+Write the height and velocity perturbations as $(\eta,v)e^{i(kx-\omega t)}$. The linearized equations give
+\[
+ (\omega-Uk)\eta=akv,\qquad
+ (\omega-Uk)v=k(\mu'(a)+\tau k^2)\eta .
+\]
+Taking the determinant gives the formula. For $k\ne0$ the absolute relative phase speed is $\sqrt{c^2+\tau a k^2}$, increasing with $|k|$.
+\end{proof}
+
+The length $\ell=\sqrt{\tau a}/c$ specifies the transition between the two powers of $k$. The acoustic approximation requires $|k|\ell\ll1$. In particular the condition $|k|a\ll1$ for a shallow liquid need not suffice for the acoustic approximation. Bunney et al.\ \cite{Bun} discuss the range of the latter in connection with an accelerated detector.
+
+\subsection*{Which part of a wave goes faster?}
+
+In a stationary flow let $q=hu$ be the volume current per unit width. The Mach number in the chosen frame is $M=|u|/c_3(h)$. For the inverse cubic law we have
+\[
+ c_3(h)=\frac{\sqrt{3\alpha}}{h^{3/2}},\qquad
+ M=\frac{|q|\sqrt h}{\sqrt{3\alpha}} .
+\]
+A fluid element slows down on entering a thicker region at fixed current. The speed of sound drops even faster. The same calculation has a dynamical counterpart.
+
+\begin{prop}
+In the dispersionless equations, along a right simple wave, the characteristic speed $\lambda_+=u+c_3$ satisfies
+\[
+ \frac{h}{c_3}\frac{d\lambda_+}{dh}
+ =1+\frac{hc_3'}{c_3}
+ =-\left.\frac{d\log M}{d\log h}\right|_{q}
+\]
+where the last derivative refers to a separate stationary experiment at nonzero fixed current.
+\end{prop}
+\begin{proof}
+The coefficient matrix in the variables $(h,u)$ has diagonal entries $u$ and off-diagonal entries $h,\mu'(h)$. The right eigenvector of speed $u+c_3$ has slope $du/dh=c_3/h$. This gives the first equality. The second follows by differentiating $|q|/(hc_3)$.
+\end{proof}
+
+For the inverse cubic law the common value is $-1/2$. Integrating from $(a,U)$ gives the exact simple wave formula
+\[
+ u=U+\frac23(c-c_3(h)),\qquad
+ \lambda_+=U+\frac23c+\frac13 c_3(h).
+\]
+Thus a higher part travels more slowly. More precisely, for a smooth compact disturbance of a uniform film with $h(0,x)=h_i(x)$ on this simple wave, the first breakdown of the characteristic parametrization occurs at time
+\[
+ t_*=\frac{2}{\max_x [c_3(h_i(x)) h_i'(x)/h_i(x)]}
+\]
+when the maximum is positive. Indeed the parametrization is $x=\xi+t\lambda_+(h_i(\xi))$ and its derivative first vanishes at this time. The increasing side steepens. Reeves et al.\ \cite{Ree} observed this backward leaning of third sound. The formula concerns only the evolution before dispersive effects become important.
+
+\subsection*{How far can a reservoir drive the film?}
+
+A stationary solution must also have constant Bernoulli head. For a prescribed potential $V(x)$ per unit mass, the equation is
+\[
+ \frac{q^2}{2h^2}+\mu(h)+V(x)-\tau h_{xx}=B .
+\]
+The term $V$ accounts, for instance, for the elevation above a quiescent reservoir. The stationary film equation and the dependence of the critical transfer rate on the thickness were studied by Arkhipov \cite{Ark}.
+
+\begin{thm}
+Suppose $\mu(h)=-\alpha/h^3$ and $B\leq V(x)$. In the dispersionless approximation we have $M^2\leq2/3$. With positive capillarity, on every closed bounded interval $I$ we have
+\[
+ \max_I M^2\leq \max\left(\frac23,\max_{\partial I} M^2\right).
+\]
+In particular two strictly subsonic ends cannot enclose a sonic point under this head condition.
+\end{thm}
+\begin{proof}
+For $q=0$ the assertion is immediate. Otherwise $M^2=q^2 h/(3\alpha)$ increases with $h$. At an interior maximum we have $h_{xx}\leq0$, hence
+\[
+ \frac{u^2}2=\frac{\alpha}{h^3}+B-V+\tau h_{xx}\leq\frac{\alpha}{h^3}.
+\]
+Divide by $c_3(h)^2/2$. When $\tau=0$ the argument works everywhere.
+\end{proof}
+
+For a film fed from a bath, with the zero of the potential at the bath, $B=0$ and $V=gz$ give this obstruction at elevations $z\geq0$. The head condition refers to a particular frame and to the chosen additive constant in $\mu$. It need not hold in the frame of a moving pulse.
+
+\section{Solitary elevations}
+
+Let the substrate be uniform, with $V=0$. We look for a stationary profile $Q=(H,u)^t$ tending to $(a,U)^t$ at both ends, with $H',H''$ tending to zero. Set $q=aU$ and
+\[
+ F(h)=\frac{q^2}{2h^2}+\mu(h),\qquad
+ W_E(h)=\int_a^h(F(v)-F(a))\,dv .
+\]
+The stationary equations and the first integral are
+\[
+ u=\frac qH,\qquad \tau H''=F(H)-F(a),\qquad
+ \frac{\tau}2(H')^2=W_E(H).
+\]
+We call a nonconstant solution with $H>a$ a solitary elevation. A sonic point is a point where $|u|=c_3(H)$, equivalently $F'(H)=0$. This definition uses the long wave speed.
+
+Nakajima, Tohdoh and Kurihara \cite{NTK} obtained solitary waves from a Korteweg--de Vries equation for saturated films with surface tension. Kurihara \cite{Kur} studied large amplitudes numerically using a Schr\"odinger model with the full van der Waals interaction and surface tension. We can solve the capillary profile equation explicitly throughout its speed range.
+
+\begin{thm}\label{sol}
+Let $\mu(h)=-\alpha/h^3$, $c^2=3\alpha/a^3$, $m=U/c$, $s=m^2$ and $b=3s-2$. A smooth solitary elevation exists precisely for $0<b<1$. After centering the crest at $0$ it is given by
+\[
+ \frac Ha=1+d\,{\rm sech}^2 z,\qquad
+ \frac{x}{\ell}=\frac{2}{\sqrt{1-s}}(z+d\tanh z),\qquad
+ d=\frac{1-b}{b},\qquad \ell=\frac{\sqrt{\tau a}}{c},
+\]
+where $z$ runs over the real line. The only other smooth solutions with the stated ends are its translates and the uniform film.
+\end{thm}
+\begin{proof}
+With $y=H/a$ and $L=a^2\sqrt{\tau/\alpha}=\sqrt3\,\ell$, integration gives
+\[
+ L^2(y')^2=\frac{(y-1)^2}{y^2}(1-by).
+\]
+A departure from $y=1$ requires $b\leq1$. A finite turning point above $1$ then requires $0<b<1$ and has height $1/b$. There is no lower turning point accessible from $1$. This argument includes $b=1$, where the upper side is forbidden and there is no return on the lower side. A crossing of $1$ at finite $x$ is ruled out by uniqueness in the second order equation.
+
+For $0<b<1$ the root at $1/b$ is simple, giving a smooth turning point. The distance to the double root at $1$ is infinite. To obtain the formula, set $1-by=(1-b)\tanh^2 z$ on the descending half and use $dx/dz=2\ell y/\sqrt{1-s}$. Reflection gives the other half. The derivative $dx/dz$ is strictly positive and the approach to the ends is exponential.
+\end{proof}
+
+For example, set $X=\sqrt{1-s}\,x/(2\ell)$. On bounded intervals in $X$, $z=X+O(d)$, so
+\[
+ \frac{H/a-1}{3(1-s)}\longrightarrow {\rm sech}^2 X,\qquad s\uparrow1 .
+\]
+This is the small amplitude Korteweg--de Vries shape on the elevation branch.
+
+The head of the solitary wave is $F(a)=\alpha b/(2a^3)>0$. This explains the appearance of the same number $2/3$ in the reservoir obstruction and at the lower end of the range of $s$.
+
+\begin{cor}
+Every solitary elevation of Theorem \ref{sol} has precisely $2$ simple sonic points $x_-<0<x_+$. At these points and at the crest we have
+\[
+ \frac{H_*}{a}=\frac1s,\qquad
+ \frac{H_{\max}}a=\frac1b,\qquad M_{\max}^2=\frac sb.
+\]
+The whole open interval $(x_-,x_+)$ is supersonic in the frame of the wave.
+\end{cor}
+\begin{proof}
+Here $M^2=sH/a$, and $b<s<1$. Strict monotonicity on the open half profiles proves all the assertions.
+\end{proof}
+
+Here is an example, with $s=9/10$. The same height profile is used for both curves. The dashed lines mark the points where the relative speed of a long wave against the current vanishes.
+
+\begin{center}
+\begin{tikzpicture}[x=.32cm,y=3.45cm,font=\small]
+\fill[teal!8] (-10.529,0) rectangle (10.529,.53);
+\draw[->] (-21,0)--(21.3,0) node[right] {$x/\ell$};
+\draw[->] (-20,-.085)--(-20,.56);
+\foreach \x in {-10,0,10,20}{\draw (\x,0)--(\x,-.014) node[below=4pt] {$\x$};}
+\foreach \y/\lab in {0/1,.2/1.2,.4/1.4}{\draw (-20,\y)--(-20.24,\y) node[left] {$\lab$};}
+\foreach \x in {-10.529,10.529}{\draw[gray,dashed] (\x,-.055)--(\x,.52);}
+\draw[blue!70!black,thick] plot[domain=-2.735:2.735,samples=121,variable=\t]
+ ({6.324555*(\t+3/7*tanh(\t))},{3/7*(1-tanh(\t)^2)});
+\draw[red!75!black,thick] plot[domain=-2.735:2.735,samples=121,variable=\t]
+ ({6.324555*(\t+3/7*tanh(\t))},{sqrt(.9*(1+3/7*(1-tanh(\t)^2)))-1});
+\node[blue!70!black] at (0,.49) {$H/a$};
+\node[red!75!black] at (0,.205) {$M$};
+\node[above] at (-10.529,.515) {$x_-/\ell$};
+\node[above] at (10.529,.515) {$x_+/\ell$};
+\end{tikzpicture}
+\end{center}
+
+For later use the exact separation and the local gradient can be calculated without solving for $H$ as a function of $x$.
+
+\begin{prop}
+Set $z_*=\operatorname{arctanh}\sqrt{2/(3s)}$. The sonic separation and the magnitude $\kappa$ of the derivative of $|u|-c_3(H)$ there are
+\[
+ x_+-x_-=\frac{4\ell}{\sqrt{1-s}}(z_*+d\tanh z_*),
+ \qquad \frac{\kappa\ell}{c}=\frac{s^2(1-s)^{3/2}}{\sqrt6}.
+\]
+In particular the separation diverges as $s$ tends to either endpoint.
+\end{prop}
+\begin{proof}
+At a sonic point $1-by=1-b/s$, giving the stated value of $\tanh^2 z_*$. Differentiate $c_3(H)(M-1)$ there and use $|M'|=s|y'|/2$ and the first integral.
+\end{proof}
+
+The same wave can travel over liquid at rest at infinity. Its speed is $C=-U$ and the fluid velocity in the new frame is $C(1-a/H)$. Its absolute maximum is $|U|(1-b)$. This transformation will matter when we compare the fluid velocity with a measured critical velocity.
+
+\section{The phase between the sonic points}
+
+The distance obtained above can be as large as we please. How does it compare with the wavelengths available inside the interval? We study first the roots of the dispersion relation obtained by holding the height and velocity constant at their local values.
+
+\begin{defn}
+For a solitary elevation with one supersonic interval $(x_-,x_+)$, the zero frequency phase is
+\[
+ {\cal P}=\int_{x_-}^{x_+} k_0\,dx,\qquad
+ k_0^2=\frac{q^2/H^3-\mu'(H)}{\tau},
+\]
+where $k_0$ is the positive nonzero root inside the interval.
+\end{defn}
+
+The frequency is measured in the frame of the solitary wave. There is no assumption here that a solution of the variable coefficient equation is accurately given by a plane wave with this varying wavenumber.
+
+\begin{thm}\label{constant}
+The waves of Theorem \ref{sol} have
+\[
+ {\cal P}=2\pi(\sqrt3-1)
+\]
+for the whole range $2/3<s<1$.
+\end{thm}
+\begin{proof}
+Set $t=a/H$. The crest is at $t=b$, the sonic value is $t=s$ and the end value is $1$. On either half of the profile the formulas for the wavenumber and the first integral give
+\[
+ k_0^2=\frac{3}{L^2}t^3(s-t),\qquad
+ \left|\frac{dt}{dx}\right|=\frac{t^{3/2}}L(1-t)\sqrt{t-b}.
+\]
+It follows that
+\[
+ \frac{{\cal P}}2=\sqrt3\int_b^s\sqrt{\frac{s-t}{t-b}}\,\frac{dt}{1-t}
+ =\pi\sqrt3\left(1-\sqrt{\frac{1-s}{1-b}}\right).
+\]
+Indeed $t=b+(s-b)\sin^2\theta$ reduces the integral without $\sqrt3$ to
+\[
+ 2\int_0^{\pi/2}\left(1-\frac{1-s}{1-b-(s-b)\sin^2\theta}\right)d\theta,
+\]
+and the last fraction integrates by setting $v=\tan\theta$. Now use $1-b=3(1-s)$.
+\end{proof}
+
+We next allow the coefficient of $h_x^2/2$ in the energy to be a smooth function $T(h)>0$. The variation of this part of the energy is $-T(h)h_{xx}-T'(h)h_x^2/2$. Consequently the first integral becomes $T(H)(H')^2=2W_E(H)$. The local uniform dispersion law uses $T(H)$ in place of $\tau$.
+
+In particular, writing a Schr\"odinger field with modulus $\sqrt h$ gives a gradient energy $\hbar^2|(\sqrt h)_x|^2/(2m_4^2)$. Keeping this quantum pressure in addition to surface tension would give
+\[
+ T(h)=\tau+\frac{\hbar^2}{4m_4^2 h}.
+\]
+For the parameters in Section 12 the added term is about $0.38\%$ of $\tau$ at $6.7$ nm and $0.024\%$ at $100$ nm. We omit it in the explicit profile. The following cancellation includes it exactly.
+
+\begin{prop}\label{cancel}
+When the profile and dispersion law use the same coefficient $T$, the phase is independent of $T$. More precisely
+\[
+ {\cal P}=\sqrt2\int_{H_*}^{H_{\max}}
+ \sqrt{-\frac{W_E''(h)}{W_E(h)}}\,dh
+\]
+for any law with the stated single supersonic interval and monotone half profiles.
+\end{prop}
+\begin{proof}
+We have $W_E''=\mu'-q^2/h^3$. Substituting $dx=\sqrt{T/(2W_E)}\,dh$ on the increasing half cancels the factor $1/\sqrt T$ in the wavenumber. The other half has the same integral.
+\end{proof}
+
+\subsection*{Reciprocal thickness}
+
+The speed of the solitary wave can itself be described by a weighted average. Put
+\[
+ r=\frac1H,\qquad r_0=\frac1a,\qquad
+ G(r)=\frac{\mu'(1/r)}{r^3},\qquad W(r)=rW_E(1/r).
+\]
+Thus $G(r)$ is the square of the current for a uniform sonic film of thickness $1/r$. Direct differentiation gives
+\[
+ W(r_0)=W'(r_0)=0,\qquad W''(r)=G(r)-q^2.
+\]
+We will use the average
+\[
+ D(r)=2\int_0^1(1-z)G(r_0+z(r-r_0))\,dz,\qquad
+ 2W(r)=(r-r_0)^2(D(r)-q^2).
+\]
+In the mass coordinate $d\zeta=H\,dx$ the first integral reads
+\[
+ K(r) r_\zeta^2=2W(r),\qquad K(r)=\frac{T(1/r)}{r^5}.
+\]
+For constant $T=\tau$ we obtain $K(r)=\tau/r^5$. The change $h=1/r$ also preserves the phase formula, since $W''(r)=W_E''(1/r)/r^3$.
+
+\begin{thm}\label{average}
+Suppose $G>0$ and $G'>0$ on $[r_*,r_0]$ with $0<r_*<r_0$. There is a unique solitary elevation up to translation with crest $1/r_*$, background $1/r_0$ and a prescribed sign of the current. Its current and the reciprocal sonic thickness $r_H$ satisfy
+\[
+ q^2=D(r_*),\qquad G(r_H)=q^2,\qquad r_*<r_H<r_0.
+\]
+Its phase is $\sqrt2\int_{r_*}^{r_H}\sqrt{-W''/W}\,dr$. If the hypotheses hold for all $0<r\leq r_0$, the full current range is $D(0+)<q^2<G(r_0)$.
+\end{thm}
+\begin{proof}
+The first integral forces the value of $q^2$ at the turning point. The strict inequalities $G(r_*)<D(r_*)<G(r_0)$ follow by averaging. Moreover $D'>0$ by differentiation. Thus $W$ has a simple zero at $r_*$, a double zero at $r_0$ and is strictly positive in between. Quadrature gives a smooth profile returning to $r_0$ at exponential rate. The change of sign of $G-q^2$ gives one sonic point on each half. The phase follows by substitution in Proposition \ref{cancel}. Finally $D(r_0)=G(r_0)$ and strict monotonicity gives the range.
+\end{proof}
+
+For the unretarded law $G(r)=3\alpha r$ the average is $\alpha(2r_0+r)$. More generally, an affine function $G$ gives a cubic $W$. We will see that it is the cubic which explains the constant in Theorem \ref{constant}.
+
+\section{The binding law and retardation}
+
+Suppose the phase can be determined at different amplitudes. Can we recover the interaction with the substrate? This is a question about a specific integral of the local dispersion curve. Later we consider a different inverse problem using scattering data at infinity.
+
+Let $\delta=r_0-r_*>0$ and set $z=(r_0-r)/\delta$. Write
+\[
+ U_0(z)=z^2(1-z),\qquad V(z)=W(r_0-\delta z)=U_0(z)R(z).
+\]
+Here $R>0$ is smooth up to both ends. The double zero is at $0$, the crest at $1$ and the unique inflection point at $z_0\in(0,1)$. Write
+\[
+ {\cal I}(V)=2\int_{z_0}^1\sqrt{-\frac{V''}{2V}}\,dz .
+\]
+This is ${\cal P}$ by Theorem \ref{average}. Multiplication by a positive constant changes nothing. In particular ${\cal I}(U_0)=2\pi(\sqrt3-1)$ by Theorem \ref{constant}, since in that case $V$ is a multiple of $U_0$.
+
+\begin{lem}\label{project}
+For $p<1$ put $f(z)=(1-p)z/(1-pz)$. Then
+\[
+ \widetilde V=\frac{V\circ f}{\sqrt{f'}},\qquad
+ {\cal I}(\widetilde V)={\cal I}(V).
+\]
+The coefficient $\widetilde V/U_0$ is $(1-p)^{3/2} R(f(z))/(1-pz)^2$.
+\end{lem}
+\begin{proof}
+The function $1/\sqrt{f'}$ is affine and the two terms in $(V'\circ f)$ cancel on taking two derivatives. Thus $\widetilde V''/\widetilde V=(f')^2(V''/V)\circ f$. The change of variable preserves the integral and carries the inflection point to the required endpoint. Factoring $f^2(1-f)$ gives the last assertion.
+\end{proof}
+
+The next calculation explains a cancellation in the first variation. For a smooth $A$ denote by $\Lambda(A)$ the derivative at $v=0$ of ${\cal I}(U_0(1+v A))$.
+
+\begin{lem}\label{variation}
+For a smooth family of positive factors near $1$ the phase depends smoothly on the parameters. We have
+\[
+ \Lambda(z)=0,\qquad
+ \Lambda(z^2)=\frac{\pi}{6\sqrt3},\qquad
+ \Lambda(z^3)=\frac{7\pi}{18\sqrt3}.
+\]
+In these formulas $z^j$ denotes the function on $[0,1]$.
+\end{lem}
+\begin{proof}
+The inflection point is simple, so depends smoothly on the parameters by the implicit function theorem. Write $-V''=(z-z_0)B(z)$ with $B$ smooth and positive on $[z_0,1]$. The substitution $z=z_0+(1-z_0)t$ leaves a fixed weight $\sqrt{t/(1-t)}$ times a smooth factor. This proves smooth dependence, including along additional finite dimensional perturbations of the factor.
+
+For the first derivative we can also differentiate at fixed $z$. The endpoint term is zero and the derivative has at worst an inverse square root singularity there. For instance, cutting off at distance $\varepsilon$ from the moving endpoint gives a boundary term of order $\sqrt{\varepsilon}$, uniformly for small parameters. We get
+\[
+ \Lambda(A)=\int_{1/3}^1
+ \frac{-(U_0 A)''/2-(3z-1)A}{z\sqrt{(1-z)(3z-1)}}\,dz .
+\]
+For $z,z^2,z^3$ the three numerators after division by $z$ are, respectively,
+\[
+ 3z-2,\qquad 7z^2-5z,\qquad 12z^3-9z^2 .
+\]
+Use $z=(2+\cos\theta)/3$ and integrate from $0$ to $\pi$ with weight $1/\sqrt3$.
+\end{proof}
+
+We can now dispense with sign restrictions on all the higher derivatives of the binding law. We keep the increasing sonic current assumption of Theorem \ref{average}.
+
+\begin{thm}\label{inverse}
+Let $G$ be smooth with $G,G'>0$ on an open interval of positive reciprocal thicknesses. At every background in this interval suppose that the phase of all sufficiently small elevations is independent of their amplitude. Then $G$ is affine on the interval. Equivalently
+\[
+ \mu(h)=-\frac{\alpha}{h^3}-\frac{\beta_0}{h^2}+\gamma,\qquad \alpha>0,
+\]
+on the corresponding thickness interval, subject to $\mu'>0$. Conversely all such laws give the same constant phase for every pulse contained in the interval.
+\end{thm}
+\begin{proof}
+Write $\varepsilon=-\delta$ and take all derivatives of $G$ at $r_0$. Up to a constant independent of $z$, the factor $R$ has expansion
+\[
+ \begin{split}
+ R={}&1+A\varepsilon(1+z)+B\varepsilon^2(1+z+z^2)\\
+ &+C\varepsilon^3(1+z+z^2+z^3)+O(\varepsilon^4),\\
+ A={}&\frac{G''}{4G'},\qquad B=\frac{G'''}{20G'},\qquad C=\frac{G^{(4)}}{120G'} .
+ \end{split}
+\]
+Indeed $V''=\varepsilon^2(G(r_0+\varepsilon z)-q^2)$. Integrate twice from $0$, subtracting the quadratic term required by $V(1)=0$, and divide by $-\varepsilon^3G'U_0/6$. Taylor remainders after the endpoint divisions are smooth by the integral formula for divided differences.
+
+Normalize now by $R(0)$ and put $p=R'(0)/(2R(0))$. By Lemma \ref{project} the comparison factor $(1-pz)^{-2}$ has exactly the cubic phase. Subtraction gives
+\[
+ \frac{R(z)}{R(0)}-\frac1{(1-pz)^2}
+ =\left(B-\frac34A^2\right)\varepsilon^2 z^2+O(\varepsilon^3).
+\]
+The phase difference therefore equals
+\[
+ \frac{\pi}{6\sqrt3}\left(B-\frac34A^2\right)\varepsilon^2+O(\varepsilon^3).
+\]
+Here and below we apply Lemma \ref{variation} to the line segment between the two factors, which coincide at $\varepsilon=0$. Since the small wave limit is the cubic phase, constancy implies $16G'G'''=15(G'')^2$ at every background.
+
+There is an exceptional family to check. The differential equation says that $l=(G')^{1/16}$ satisfies $l''=0$. Put $k=l'/l$ at the chosen background. We then have $A=4k$, $B=12k^2$ and $C=28k^3$. Substituting these into the same normalized difference gives
+\[
+ \frac{R(z)}{R(0)}-\frac1{(1-pz)^2}
+ =4k^3\varepsilon^3(z^2-z^3)+O(\varepsilon^4).
+\]
+Indeed the two cubic coefficients before substitution are $C+3A^3/2-5AB/2$ and $C-A^3/2$. By Lemma \ref{variation} the phase difference is now
+\[
+ -\frac{8\pi}{9\sqrt3}\,k^3\varepsilon^3+O(\varepsilon^4).
+\]
+We obtain $k=0$, so $G'$ is constant. Writing $G(r)=3\alpha r+2\beta_0$ and integrating $h^3\mu'(h)=G(1/h)$ gives the assertion. Conversely, for an affine $G$, $V$ is exactly a positive multiple of $U_0$.
+\end{proof}
+
+The quantifier over backgrounds matters. The second order term at a single background determines a combination of three derivatives. The differential equation in the proof follows by allowing the background itself to vary.
+
+\subsection*{Retardation and a sharp phase bound}
+
+The assumption of an inverse cubic law is useful for short distances. When the thickness increases the time of propagation of the electromagnetic interaction matters. The interpolation in Donnelly and Barenghi \cite{DB}, formula (5.2), gives in our low temperature convention
+\[
+ \mu(h)=-\frac{\alpha\beta}{h^3(h+\beta)},\qquad
+ \mu'(h)=\frac{\alpha\beta(3\beta+4h)}{h^4(h+\beta)^2},\qquad \beta>0 .
+\]
+Here we consider retardation alone. We keep the mobile fraction equal to one. The logarithmic slope of the Mach number at fixed current is now
+\[
+ \frac{d\log M}{d\log h}=\frac12+\frac{x}{1+x}-\frac{2x}{3+4x},\qquad x=h/\beta .
+\]
+It increases from $1/2$ to $1$, as follows by differentiation. In particular very thick films in this gravity-free model would have $M$ proportional asymptotically to $h$.
+
+\begin{prop}
+For the retarded law all the solitary elevations have $2$ sonic points. In terms of the squared Mach number at infinity their range is
+\[
+ \frac{2(\beta+a)}{3\beta+4a}<s=\frac{q^2}{G(r_0)}<1 .
+\]
+The lower endpoint decreases from $2/3$ to $1/2$ as $a/\beta$ increases from zero to infinity.
+\end{prop}
+\begin{proof}
+In reciprocal thickness we have
+\[
+ G(r)=\frac{\alpha\beta r^2(3\beta r+4)}{(1+\beta r)^2},\qquad
+ G''(r)=\frac{2\alpha\beta(\beta r+4)}{(1+\beta r)^4}.
+\]
+Thus $G'(0)=0$ and $G'>0$ for $r>0$. Moreover $D(0)=2\int_0^1 zG(zr_0)\,dz=2\alpha\beta r_0^2/(1+\beta r_0)$ by integration. Apply Theorem \ref{average}.
+\end{proof}
+
+The expansion in Theorem \ref{inverse} predicts a decrease of the phase at small amplitude because $G'''<0$. A comparison valid up to the largest elevations requires a different argument.
+
+\begin{thm}\label{bound}
+Under the assumptions of Theorem \ref{average} suppose $G$ is $C^4$ and
+\[
+ G''\geq0,\qquad G'''\leq0,\qquad G^{(4)}\geq0
+\]
+on $[r_*,r_0]$. Then ${\cal P}\leq2\pi(\sqrt3-1)$, with equality precisely when $G$ is affine on this interval. In particular every pulse for the retarded law gives strict inequality.
+\end{thm}
+\begin{proof}
+We continue with $V=U_0R$ as in the inverse problem above. The average formula for $D$ gives
+\[
+ R(z)=\delta^3\int_0^1 v(1-v)\int_0^1
+ G'(r_0-\delta v[z+t(1-z)])\,dt\,dv.
+\]
+It follows that $R',R'',R'''\leq0$. The same signs hold for the first three derivatives of $l=\log R$, by the quotient rule. Since $U_0''(1/3)=0$ and $U_0'(1/3)>0$, we have $V''(1/3)\leq0$. Hence $z_0\leq1/3$.
+
+Choose $p\in[0,1)$ so that $f(1/3)=z_0$ in Lemma \ref{project}. We now have the same interval of integration for the transformed profile and the cubic. Set
+\[
+ w=(\log(\widetilde V/U_0))',\qquad b_1=\frac{p}{1-pz}.
+\]
+We claim that $w',w''\leq0$ on $[1/3,1]$. In fact $w=2b_1+f'l'(f)$ and
+\[
+ \begin{split}
+ w'&=2b_1^2+2b_1 f'l'(f)+(f')^2l''(f),\\
+ w''-3b_1 w'+2b_1^3&=3b_1(f')^2l''(f)+(f')^3l'''(f)\leq0 .
+ \end{split}
+\]
+At $1/3$ the inflection condition is $w'+w^2+9w=0$. If $w'>0$ there, the first identity forces $b_1>0$ and $f'l'(f)>-b_1$, hence $w>0$, a contradiction. Integrating the second inequality with an integrating factor gives $w'\leq0$ throughout, and then $w''\leq0$.
+
+Put $Q_0=-U_0''/(2U_0)$, $Q_1=-\widetilde V''/(2\widetilde V)$ and $D_0=(1-z)(3z-1)$. Concavity of the square root and the product rule give
+\[
+ \begin{split}
+ {\cal I}(V)-{\cal I}(U_0)
+ &\leq\int_{1/3}^1\frac{Q_1-Q_0}{\sqrt{Q_0}}\,dz\\
+ &=-\int_{1/3}^1\frac{(2-3z)w+z(1-z)(w'+w^2)/2}{\sqrt{D_0}}\,dz\\
+ &=\int_{1/3}^1\frac{(1-z)(5z-2)w'-z(1-z)w^2}{2\sqrt{D_0}}\,dz .
+ \end{split}
+\]
+For the last equality use $(\sqrt{D_0})'=(2-3z)/\sqrt{D_0}$ and the vanishing endpoint terms. All singularities in the bound are integrable.
+
+The coefficient of $w'$ changes from negative to positive at $2/5$. Its integral is $\pi/(12\sqrt3)$, by the cosine substitution of Lemma \ref{variation}. Since $w'$ is decreasing in the weak sense, replacing $w'$ by $w'(2/5)$ gives an upper bound on both parts, and this bound is at most zero.
+
+Equality requires $w=0$ on $[1/3,1]$. The differential inequality for $w''$ forces $p=0$. Thus $R'(1)=0$, which by the positive average for $R$ forces $G''=0$ throughout the sampled interval. The converse follows from the cubic calculation. For the retarded law, $G''$ is a positive linear combination of $(1+\beta r)^{-3}$ and $(1+\beta r)^{-4}$, giving all the required signs and strictness.
+\end{proof}
+
+Here are phase counts ${\cal P}/(2\pi)$ from the average formula. The row with $a/\beta=0$ is the unretarded limit. The column headings give the ratio of crest height to background thickness.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+$a/\beta$ & $1.2$ & $2$ & $10$ & $100$\\
+\midrule
+$0$ & 0.732051 & 0.732051 & 0.732051 & 0.732051\\
+$0.05$ & 0.732050 & 0.732039 & 0.731671 & 0.730255\\
+$0.5$ & 0.732027 & 0.731607 & 0.726848 & 0.722583\\
+$1$ & 0.732007 & 0.731314 & 0.725640 & 0.721706\\
+$10$ & 0.731976 & 0.731019 & 0.725716 & 0.722934\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last columns test the integral over a large mathematical range of amplitudes. An experimental use of such ratios would require checking the thickness range of the constitutive law, gravity and the shallow film approximation.
+
+\section{Longitudinal stability}
+
+Can a wave with a supersonic interior be stable? We use the energy and momentum method for capillary fluids of Benzoni-Gavage, Danchin, Descombes and Jamet \cite{BDDJ}. H\"owing \cite{How,How2} studied stability criteria for solitary waves of Euler--Korteweg and Boussinesq type and instability of standing waves. For quasilinear Gross-Pitaevskii dark solitons see Le Quiniou \cite{LQ}. We give a sign criterion for the momentum derivative in reciprocal thickness, with variable capillarity.
+
+Throughout Sections 5 and 6 take a pulse as in Theorem \ref{average}. Assume $\mu,T$ smooth on a neighborhood of its thickness range and
+\[
+ G>0,\quad G'>0,\quad G''\geq0,\quad K>0,\quad K'\leq0
+ \qquad (r_*\leq r\leq r_0).
+\]
+Here $G(r)=\mu'(1/r)/r^3$ and $K(r)=T(1/r)/r^5$. These conditions involve only the heights visited by this pulse. They include positive combinations of the two binding laws and $T(h)=\tau+\kappa/h$ with $\tau>0$, $\kappa\geq0$.
+
+Write $Q=(H,u)^t$ for the stationary pulse, $Y=Q-(a,U)^t$, and let $S$ interchange the $2$ components. We center all profiles at $0$. The space for $Y$ and its perturbations is $X=H^1(\mathbb R)\times L^2(\mathbb R)$. We use the $L^2$ pairing, extended by duality when needed. Put
+\[
+ N=\int_{\mathbb R}(H-a)\,dx,\qquad J=\int_{\mathbb R}(u-U)\,dx,\qquad
+ P=\int_{\mathbb R}(H-a)(u-U)\,dx.
+\]
+The first $2$ integrals make sense on our profiles. Only the last one is needed on the whole energy space.
+
+\begin{prop}
+Under the above hypotheses we have $P=-UN-aJ$ and $P_U>0$ at fixed $a$. For inverse cubic binding and constant capillarity, with $b=3s-2$, we have
+\[
+ N=\frac{4aL(b+2)\sqrt{1-b}}{3b^2},\qquad
+ J=-\frac{4UL\sqrt{1-b}}b,\qquad
+ P=-\frac{8UaL(1-b)^{3/2}}{3b^2}
+\]
+throughout the solitary wave interval.
+\end{prop}
+
+\begin{proof}
+The first identity follows from $Hu=aU$. In the explicit case, on the increasing half of the profile the substitution $y=H/a$ gives
+\[
+ dx=\frac{Ly\,dy}{(y-1)\sqrt{1-by}},\qquad 1<y<1/b.
+\]
+Integrating first $a(y-1)$ and then $U(1/y-1)$ gives the stated formulas. Since $Ub_U=2(b+2)$, differentiation yields
+\[
+ P_U=\frac{8aL(b+8)\sqrt{1-b}}{3b^3}.
+\]
+
+For the general argument use the mass variable $d\zeta=H\,dx$. With $r=1/H$, $r_0=1/a$, $F=r-r_0$ and $q=aU$, the impulse in these coordinates is
+\[
+ I=q\int_{\mathbb R}F^2\,d\zeta=-P/a.
+\]
+Take $q>0$ and put $v=r_0-r$. The profile equation $K r_\zeta^2=v^2(D-q^2)$ gives
+\[
+ I=2q\int_{r_*}^{r_0}\frac{v\sqrt K}{\sqrt{D-q^2}}\,dr
+   =2\int_1^{G(r_0)/q^2}\frac{J_0(D^{-1}(q^2z))}{z\sqrt{z-1}}\,dz,
+ \qquad J_0(r)=\frac{vD\sqrt K}{D'} .
+\]
+The substitution here is $z=D(r)/q^2$. To check the sign, write
+\[
+ D=\frac{2}{v^2}\int_r^{r_0}(y-r)G(y)\,dy,\qquad
+ vD'=2D-\frac2v\int_r^{r_0}G(y)\,dy<D.
+\]
+The strict inequality follows from $y-r<v$ in the interior. By the average formula $D'>0$ and $D''\geq0$. Thus for $r<r_0$,
+\[
+ \frac{J_0'}{J_0}=-\frac1v+\frac{D'}D+\frac{K'}{2K}-\frac{D''}{D'}<0 .
+\]
+The upper endpoint gives no term since $J_0(r_0)=0$. Differentiation under the integral is justified locally by a multiple of $(z-1)^{-1/2}$, since $D'$ stays strictly positive. As $\partial_q D^{-1}(q^2z)>0$, we have $I_q<0$. Oddness gives the same sign for $q<0$, and $P_U=-a^2 I_q>0$.
+\end{proof}
+
+The derivatives of the profiles used below are taken with fixed center and fixed background depth. They are localized. Indeed, the simple turning value depends smoothly on the current, and near the end state the first integral has the form $F'=-F d(F,q)$ on the right, with $d$ smooth and $d(0,q)>0$. Separating the singular term $1/(F d(0,q))$ in the quadrature gives exponential decay, with at most a linear factor in the distance after one parameter derivative. The same argument applies in $x$.
+
+Let $\Phi'=\mu$. On a general state $Z=(\eta,v)^t$ relative to $(a,U)^t$ put
+\[
+ E(Z)=\int_{\mathbb R}\left[\frac{a+\eta}{2}v^2+
+ \frac{T(a+\eta)}2\eta_x^2+\Phi(a+\eta)-\Phi(a)-\mu(a)\eta\right]dx,
+ \qquad P(Z)=\int_{\mathbb R}\eta v\,dx .
+\]
+These functionals are smooth near $Y$ since $H^1(\mathbb R)$ embeds into $L^\infty(\mathbb R)$ and the depth stays positive there. The evolution is $Z_t=-\partial_x S(E+UP)'(Z)$. It preserves $E+UP$ by skew symmetry, and $P$ by translation invariance of $E+UP$, for smooth solutions in the energy class.
+
+Write
+\[
+ V=\mu'(H)-T'(H)H''-\tfrac12T''(H)(H')^2,\qquad
+ L_H=-\partial_x T(H)\partial_x+V .
+\]
+This is the linearization of $\mu(h)-T(h)h_{xx}-T'(h)h_x^2/2$ at $H$.
+
+\begin{thm}
+The stationary pulse is orbitally stable in $X$ during the lifespan of smooth solutions with the same end state. For the linearized equation $Z_t=-(MZ)'$, where
+\[
+ MZ=(u\eta+Hv,\ uv+L_H\eta)^t,
+\]
+there is no localized eigenmode with growth rate off the imaginary axis. The localized generalized kernel has basis $Y'$ and $Y_U$.
+\end{thm}
+
+\begin{proof}
+For the corresponding coercivity argument for a single Gross-Pitaevskii soliton see B\'ethuel, Gravejat and Smets \cite[Proposition 4, Remark 5 and Section 2.1]{BGS14}, who refer to Lin \cite{Lin}. The two orthogonality conditions fix the center and preserve momentum to first order.
+
+The profile satisfies $(E+UP)'(Y)=0$. Write $B=SM$ for its Hessian. Completing a square gives
+\[
+ \langle BZ,Z\rangle=\int_{\mathbb R}H\left|v+\frac uH\eta\right|^2 dx+
+ \langle B_0\eta,\eta\rangle,\qquad
+ B_0=L_H-\frac{q^2}{H^3}.
+\]
+The limiting potential is $(c^2-U^2)/a>0$. Since $B_0H'=0$ and $H'$ has exactly one zero, Sturm oscillation gives one simple negative eigenvalue and a simple kernel. The remaining spectrum is bounded away from zero. The change of variables in the square is boundedly invertible on $X$. Consequently $B$ has one negative direction and kernel spanned by $Y'$, with a positive gap on the remaining subspace in the energy norm. Here and below a gap for the scalar form in $H^1$ follows by combining its $L^2$ gap with the lower bound by a positive multiple of the derivative norm squared minus a constant times the $L^2$ norm squared.
+
+Now $p=SY$ satisfies
+\[
+ BY_U=-p,\qquad \langle p,Y_U\rangle=P_U>0.
+\]
+Thus $Y_U$ is a negative direction and its $B$-orthogonal complement $p^\perp$ has positive form modulo $Y'$. To see the uniform bound, pass to the quotient by the kernel and use the equivalent norm in which the form is $-|z_-|^2+\|z_+\|^2$. Orthogonality to a negative vector bounds $|z_-|$ by $\theta\|z_+\|$ with $\theta<1$. Decomposing along $Y_U$ and $p^\perp$ now proves that
+\[
+ B+\kappa p\otimes p\qquad (\kappa>1/P_U)
+\]
+is coercive modulo translations, where $(p\otimes p)Z=\langle Z,p\rangle p$.
+
+This is the Hessian of the conserved functional $E+UP+\kappa(P-P(Y))^2/2$ at its critical point $Y$. By the implicit function theorem, we can translate a nearby state so its difference from $Y$ is orthogonal to $Y'$, since the derivative of the orthogonality condition has modulus $\|Y'\|_2^2$. Taylor's formula then bounds the functional increment above and below by positive multiples of the squared distance to the orbit. Conservation and continuity prevent exit from a sufficiently small neighborhood.
+
+For $A=-\partial_x S B$ we have $A^*p=0$, $AY_U=Y'$ and $\ker A=\ker B$ on localized states, since a constant flux in $H^{-1}$ vanishes. The chain stops because $\langle p,Y_U\rangle\ne0$. Any eigenvector of nonzero eigenvalue lies in $p^\perp$, where its conserved quadratic energy is strictly positive. Its eigenvalue therefore has zero real part.
+\end{proof}
+
+\section{Absence of trapped modes}
+
+Orbital stability allows a small wave to oscillate forever near the crest. To exclude this possibility we adapt the rigidity argument of B\'ethuel, Gravejat and Smets \cite[Section 1.3.3]{BGS}. Their Theorem 4 gives nonlinear asymptotic stability for Gross-Pitaevskii dark solitons of nonzero speed. Gravejat and Smets \cite{GS} treat the black soliton, whose density vanishes at its center. Here the film stays strictly positive and the decay result concerns the linearized equation.
+
+For a time dependent solution with depth $h$ and velocity $u$ set $\zeta_x=h$, $\zeta_t=-hu+q$. These equations are compatible by continuity. The inverse satisfies $x_\zeta=r=1/h$ and $x_t=u-qr$. With $e(r)=r\Phi(1/r)$, we have $e''=G$ and the evolution at fixed $\zeta$ is
+\[
+ r_t=(u-qr)_\zeta,\qquad
+ u_t=\partial_\zeta\left[e'(r)-K(r)r_{\zeta\zeta}
+ -\frac12 K_r(r)r_\zeta^2-qu\right].
+\]
+Indeed $\partial_x=r^{-1}\partial_\zeta$. Substituting $K=T(1/r)/r^5$ gives
+\[
+ -K r_{\zeta\zeta}-\tfrac12 K_r r_\zeta^2
+   =hT(h)h_{xx}+\tfrac12(hT'(h)-T(h))h_x^2 .
+\]
+Its $\zeta$ derivative is $\partial_x(T(h)h_{xx}+T'(h)h_x^2/2)$, as required.
+
+Primes on profiles in this section denote $\zeta$ derivatives. Write $R=(F,qF)^t$, the mass profile relative to its end state. The linearized equation in these variables is $z_t=\mathcal A z=\partial_\zeta S\mathcal B z$, where
+\[
+ \mathcal B=\begin{pmatrix} B_1+q^2&-q\\-q&1\end{pmatrix},\qquad
+ B_1=-\partial_\zeta K\partial_\zeta+G-q^2-K_r r''-\tfrac12 K_{rr}(r')^2.
+\]
+Differentiating the profile equations gives $B_1F'=0$ and $\mathcal B R_q=SR$. The square in the Hessian is now $|z_2-qz_1|^2$. Since $G(r_0)>q^2$, $F'$ has one zero and $\langle SR,R_q\rangle=I_q<0$, the preceding coercivity proof applies to $\mathcal B$ on $(SR)^\perp$ modulo $R'$.
+
+Following B\'ethuel, Gravejat and Smets \cite[formula (34)]{BGS}, we apply the Hessian to remove the translation component. This device goes back to work of Martel \cite{Mar} and Martel and Merle \cite{MM} on the generalized Korteweg-de Vries equation. We obtain
+\[
+ (f,g)^t=S\mathcal B z,\qquad \partial_t(f,g)^t=S\mathcal B(f',g')^t .
+\]
+To see how the multiplier changes, write $W=(A,B)^t$ for a profile with $A$ nowhere zero. With primes in the corresponding spatial coordinate, put
+\[
+ M_W=\begin{pmatrix}-(B/A)'&-A'/A\\-A'/A&0\end{pmatrix},
+ \qquad M_W W=-SW'.
+\]
+For a Gross-Pitaevskii soliton $\Psi_c$ of speed $c\ne0$, take $A=\eta_c=1-|\Psi_c|^2$ and $B=v_c=-\partial_x\arg\Psi_c$. Then $v_c/\eta_c=c/(2(1-\eta_c))$ and $M_W$ is precisely the matrix of B\'ethuel, Gravejat and Smets \cite[formula (38)]{BGS}. Their Lemma 1, formula (39), expresses the resulting quadratic form as a sum of two squares with kernel spanned by the profile. For an extension of the virial argument to more general nonlinear Schr\"odinger equations near the sound speed see Berthoumieu \cite[Lemma 1.24]{Ber}.
+
+On the stick $W=R=(F,qF)^t$ in mass coordinates. The ratio is constant, so the first diagonal entry disappears and $M_R=nS$ with $n=-F'/F$. We now derive the two squares for the film and verify their signs under the hypotheses of Section 5.
+
+\begin{lem}
+For sufficiently regular solutions we have
+\[
+ -2\frac d{dt}Re\int_{\mathbb R} n\bar f g\,d\zeta
+ =\int_{\mathbb R}\left[(3Kn'+K_\zeta n)|f'+nf|^2+
+ n'|g-qf|^2\right]d\zeta ,
+\]
+with both coefficients strictly positive at every finite point.
+\end{lem}
+
+\begin{proof}
+Since $f_t=g'-qf'$ and $g_t=B_1f'-q(g'-qf')$, integrating by parts gives the second square and the term $-2Re\int n\bar f B_1f'$. For $K=1$ the scalar square is the one in Martel and Merle \cite[Section 3]{MM}. See also Bae, Cuccagna, Del Santo and Maeda \cite[proof of Proposition 3.2(iii)]{Bae} for the related eigenmode argument for the generalized good Boussinesq equation. With variable $K$ the symmetric operator of the last term is
+\[
+ -nB_1\partial_\zeta+\partial_\zeta B_1n
+ =-\partial_\zeta(3Kn'+K_\zeta n)\partial_\zeta+V
+\]
+for a multiplication operator $V$, by the product rule. It annihilates $F$ because $nF=-F'$ and $B_1F'=0$. As $F$ never vanishes, this determines $V$ uniquely and identifies the operator with
+\[
+ (-\partial_\zeta+n)(3Kn'+K_\zeta n)(\partial_\zeta+n).
+\]
+This proves the identity first by integration on compactly supported test pairs and then by density.
+
+Finally $n^2=(D-q^2)/K$ and $r'=(r_0-r)n$. Differentiation gives
+\[
+ \begin{aligned}
+ 2Kn'&=(r_0-r)\left[D_r-(D-q^2)K_r/K\right],\\
+ 2(3Kn'+K_\zeta n)&=(r_0-r)\left[3D_r-(D-q^2)K_r/K\right].
+ \end{aligned}
+\]
+These identities extend across the crest by continuity. Both right hand sides are positive since $D_r>0$, $K_r\leq0$ and $D\geq q^2$ along the profile.
+\end{proof}
+
+We can now settle the question of time periodic localized modes at arbitrary amplitude.
+
+\begin{thm}
+Under the assumptions of Section 5, in mass and spatial coordinates, the only eigenvalue of the linearized equation in $X$ is $0$. Its eigenspace is generated by translation.
+\end{thm}
+
+\begin{proof}
+The energy argument already excludes eigenvalues off the imaginary axis. For a mass eigenmode of frequency $\omega\ne0$, the left hand side of the identity vanishes. Thus $f'+nf=0$ and $g=qf$, so $(f,g)^t$ is proportional to $R$. But $S\mathcal B R'=0$, forcing $(f,g)^t=0$ and then $z=0$. All integrations are justified since the eigenvalue equations give smoothness by the algebraic second row of $\mathcal B$ and scalar elliptic regularity.
+
+For a spatial eigenmode $(\eta,v)^t$ with time factor $\exp(\lambda t)$, $\lambda\ne0$, the variation $\chi$ of $\zeta$ satisfies $\chi _x=\eta$, $\lambda \chi =-u\eta-Hv$. The variation of $x$ at fixed $\zeta$ is $-\chi /H$. Hence differentiating the coordinate change gives the mass eigenmode
+\[
+ z=\left(-\partial_\zeta(\chi /H),\ v-u_x \chi /H\right)^t .
+\]
+It belongs to $X$ since $H$ is bounded above and below and $\chi \in H^1$ with $\chi _x=\eta\in H^1$. If $z=0$, then $\chi /H$ is constant and square integrable, so $\chi =\eta=v=0$. This proves the assertion.
+\end{proof}
+
+The same identity gives decay on each bounded interval. A small change of current produces a drift of the center, so it is important to remove this solution first.
+
+\begin{thm}
+The mass operator $\mathcal A$ with domain $H^3\times H^2$ generates a strongly continuous group on $X$. For every solution in this space put
+\[
+ d=\frac{\langle z(0),SR\rangle}{I_q},\qquad
+ w(t)=z(t)-d(R_q+tR').
+\]
+Then $w(t)$ minus its $L^2$ projection onto $R'$ tends to $0$ in $H^1\times L^2$ on every bounded interval as $t\to\pm\infty$.
+\end{thm}
+
+\begin{proof}
+We first justify the evolution. By the coercivity argument given above,
+\[
+ \widehat B=\mathcal B+\kappa(SR)\otimes(SR)+R'\otimes R',
+ \qquad \kappa>-1/I_q,
+\]
+defines a scalar product on $X$ equivalent to the usual one. The operator $\widehat A=\partial_\zeta S\widehat B$ is skew symmetric in this product by integration by parts. Its maximal domain in $X$ is $H^3\times H^2$. Indeed, if $z,\widehat A z\in X$, the second and first components of $\widehat Bz$ belong respectively to $H^2$ and $H^1$ by the derivative bounds and $\widehat Bz\in H^{-1}$. Eliminating the second unknown gives a uniformly elliptic scalar equation with right hand side in $H^1$ for the first, proving the assertion.
+
+If $z$ is in the adjoint domain for this scalar product, with adjoint value $v$, testing against smooth compactly supported pairs gives
+\[
+ \widehat B(v+\partial_\zeta S\widehat Bz)=0
+\]
+in distributions. The pair in parentheses belongs to $H^{-2}$. The finite rank terms have smooth rapidly decreasing coefficients, so elimination again gives a scalar elliptic equation with smooth rapidly decreasing right hand side. Its coefficients have bounded derivatives of every order. Elliptic regularity first gives $L^2$, then $H^2$ for the first component, and the algebraic second row gives the same for the other. Thus the pair belongs to $X$ and vanishes by positivity. This proves skew adjointness. Stone's theorem and bounded perturbation by $\mathcal A-\widehat A$ give the group.
+
+Consider first smooth compactly supported initial data, which belong to the domains of all powers of $\mathcal A$. Since $\mathcal A R_q=R'$ and $\mathcal A^*SR=0$, $w$ solves the same equation in $(SR)^\perp$. Conservation of the quadratic form and coercivity bound $w$ modulo $R'$, and similarly $\mathcal A w$ and $\mathcal A^2w$. For the last two we have full bounds in $X$ because
+\[
+ |\langle\mathcal A v,R'\rangle|
+ =|\langle v,\mathcal A^*R'\rangle|
+ \leq C\inf_{s}\|v-sR'\|_X
+\]
+by $\mathcal A R'=0$.
+
+Now $Y_*=S\mathcal B w$ and $\partial_tY_*$ are uniformly bounded in $H^{-1}$ since $\mathcal B R'=0$. Their spatial derivatives are $\mathcal A w$ and $\mathcal A^2w$, so both pairs are bounded in $H^1$. The virial integral is bounded because $n$ is bounded. Its dissipation, the right hand side of the lemma with $(f,g)^t=Y_*$, is integrable over all time and uniformly continuous by the $H^1$ bounds. It therefore tends to zero at both ends of time.
+
+Every weak $H^1$ limit of $Y_*$ along such times belongs to the span of $R$ by the two squares. To eliminate this last direction we use the parameter derivative as in B\'ethuel, Gravejat and Smets \cite[formulas (40)--(41) and Proposition 8]{BGS}. Indeed
+\[
+ \langle Y_*,SR_q\rangle=\langle w,SR\rangle=0,\qquad
+ \langle R,SR_q\rangle=I_q\ne0 .
+\]
+Thus $Y_*\to0$ locally in $L^2$ by compactness. Subtract the projection from $w$ and call the result $w_0$. Every weak $X$ limit of $w_0$ lies in $\ker\mathcal B$ and is orthogonal to $R'$, hence vanishes. Local compactness gives convergence of its first component in $L^2$. The second row of $\mathcal B w_0=SY_*$ gives the same for the second component, and the first row gives local $H^1$ convergence of the first by interior elliptic estimates.
+
+Finally the map from the initial datum to $w(0)$ is bounded in $X$. Conservation and coercivity give a bound for $w_0(t)$ in $X$ by the norm of the initial datum, uniform in time. By linearity and density, approximation by smooth compactly supported initial data proves the same local decay for all data in $X$.
+\end{proof}
+\normalsize
+\section{The two scattering channels}
+
+We can now send a small wave towards the solitary wave, and ask how much of it comes back. We do this in the frame of the solitary wave. Both ends of the film have the same thickness $a$ and velocity $U$, with $|U|<c$. In this section and the next we use the hypotheses of Section 5, writing $\tau=T(a)$ at infinity. We write $m=U/c$. The sign of $m$ records the direction of the current. With time dependence $e^{-i\omega t}$ we put $\gamma=i\omega$. In the notation of the linearization we have
+\[
+ (MZ)'=\gamma Z,\qquad Z=\binom{\eta}{v},\qquad
+ M=\begin{pmatrix}u&H\\ L_H&u\end{pmatrix}.
+\]
+In particular the $2$ components of $MZ$, denoted by $j,e$, are the perturbations of the current and of the Bernoulli constant.
+
+\begin{prop}
+At each $\omega>0$ the dispersion relation at infinity
+\[
+ (\omega-Uk)^2=c^2k^2+a\tau k^4
+\]
+has $2$ real roots $k_-<0<k_+$, both of positive comoving frequency. Their group velocities have the respective signs $-,+$. The other $2$ roots are nonreal, and all $4$ roots are simple.
+\end{prop}
+
+\begin{proof}
+For real $k\ne0$ we have $|Uk|<|k|\sqrt{c^2+a\tau k^2}$. Hence the only possible branch is
+\[
+ \omega=Uk+|k|\sqrt{c^2+a\tau k^2}.
+\]
+It increases from $0$ to infinity on each ray, as we move away from the origin, with radial derivative at least $c-|U|$. This proves the assertions for the real roots. The remaining roots form a conjugate pair.
+\end{proof}
+
+We normalize the waves by their height until we need to compare their energies. For a real root $k$ write
+\[
+ l=\omega/k,\qquad w=l-U,\qquad
+ Z_k(x)=e^{ikx}(1,w/a)^t.
+\]
+For incidence from the left we require $Z$ to be asymptotic to $Z_{k_+}+R_+ Z_{k_-}$ on the left and to $T_+ Z_{k_+}$ on the right, with exponentially small errors. Incidence from the right defines $R_-,T_-$ by interchanging the ends and the signs. The signs on the coefficients thus refer to the direction of the incident wave.
+
+\begin{lem}
+For each of these plane waves of unit height the time averaged energy flux is
+\[
+ \mathcal F(k)=\frac12\left(\frac{l^2 w}{a}+\tau k\omega\right)
+ =\frac{lw}{2a}\frac{d\omega}{dk}.
+\]
+In particular the energy density factor $lw/(2a)$ is strictly positive in both channels.
+\end{lem}
+
+\begin{proof}
+For real time dependent perturbations, set
+\[
+ E=\frac12\left(T(H)\eta_x^2+V\eta^2+2u\eta v+Hv^2\right).
+\]
+Differentiating and using $\eta_t=-j_x$, $v_t=-e_x$ gives
+\[
+ E_t+\partial_x(ej-T(H)\eta_x\eta_t)=0.
+\]
+On taking the real part of the plane wave with its time factor, the amplitudes of $j,e$ at infinity are $l,lw/a$. Averaging over a period gives the first expression. The second follows by differentiating $w^2=c^2+a\tau k^2$. Both $l$ and $w$ have the sign of $k$. For a superposition the mixed terms in the averaged flux vanish, since they oscillate with spatial frequency $k_+-k_-$ whereas the averaged flux is constant.
+\end{proof}
+
+For the construction of the scattering solutions we will need some care at $\omega=0$. In particular we need to distinguish a singularity of the wave near the crest from a singularity of its coefficients at infinity.
+
+\begin{lem}
+On either half-line the system admits a basis asymptotic to the $4$ constant coefficient modes, with exponentially decreasing relative errors. The bases can be chosen locally analytic in $\gamma$ near any $i\omega$, $\omega\geq0$, including at $0$ where the $2$ acoustic exponents coincide.
+\end{lem}
+
+\begin{proof}
+In the variables $X=(\eta,\eta',j,e)^t$ the system $X'=A X$ reads
+\[
+ (T(H)\eta')'=\left(V-\frac{u^2}{H}\right)\eta
+ +\frac uH j-e,\qquad
+ j'=\gamma\eta,\qquad e'=\gamma\frac{j-u\eta}{H}.
+\]
+Its limiting matrix $A_\infty$ has exponents $\lambda$ given by
+\[
+ (\gamma-U\lambda)^2=\lambda^2(c^2-a\tau\lambda^2).
+\]
+At $\gamma=0$ the fast exponents are $\pm\sqrt{(c^2-U^2)/(a\tau)}$. For the other $2$ roots, solving for $\lambda/\gamma$ gives analytic branches
+\[
+ \lambda_\pm=\frac{\gamma}{U\pm c}+O(\gamma^3).
+\]
+The eigenvectors with first component $1$ are analytic as well. Indeed the velocity component is $(\gamma/\lambda-U)/a$, with distinct limits $\pm c/a$ on the acoustic branches. Thus the limiting matrix has an analytic eigenbasis even at the crossing.
+
+Here are details of the passage to variable coefficients. On the right seek $X=(I+D)X_\infty$, with $X_\infty'=A_\infty X_\infty$. We need
+\[
+ D'=A_\infty D-D A_\infty+(A-A_\infty)(I+D).
+\]
+In the limiting eigenbasis the first $2$ terms act entrywise by differences $\delta$ of exponents. Choose $\theta>0$ smaller than the exponential decay rate of $A-A_\infty$, with $-\theta$ distinct from all $Re\,\delta$ at the frequency under consideration. For an entry with forcing $f$ given by the last term, use
+\[
+ \int_{x_0}^x e^{\delta(x-y)}f(y)\,dy
+ \quad\hbox{if }Re\,\delta<-\theta,\qquad
+ -\int_x^\infty e^{\delta(x-y)}f(y)\,dy
+ \quad\hbox{otherwise}.
+\]
+Both operators are bounded in the supremum norm with weight $e^{\theta(x-x_0)}$, locally uniformly in $\gamma$. The factor $A-A_\infty$ makes this a contraction for large $x_0$. Iteration gives an analytic $D$ which is small on the tail. Continue the resulting basis by the differential equation, and use $-x$ for the other end.
+\end{proof}
+
+It is now possible to give a precise meaning to the absence of amplification in the exterior channels.
+
+\begin{thm}
+For every $\omega>0$ the scattering solutions exist uniquely. In the basis $Z_k/\sqrt{|\mathcal F(k)|}$ the scattering matrix is unitary and real analytic in $\omega$. In particular, with
+\[
+ r_\pm=R_\pm\sqrt{\frac{|\mathcal F(k_\mp)|}{|\mathcal F(k_\pm)|}},
+ \qquad |r_\pm|^2+|T_\pm|^2=1,
+\]
+the reflected fractions $|r_+|^2$ and $|r_-|^2$ are equal.
+\end{thm}
+
+\begin{proof}
+At each end we retain the outgoing acoustic wave and the exponentially decreasing mode, in addition to the prescribed incoming wave. Matching the $4$ components of $X$ at $0$ gives a square system for the $4$ unknown coefficients. In the homogeneous problem the averaged flux is weakly negative on the left and weakly positive on the right. Equality forces both outgoing coefficients to vanish. What remains would be a localized solution at a nonzero real frequency, excluded by the preceding section. The matching matrix is therefore invertible. Analyticity follows from the lemma. Applying flux conservation to arbitrary incoming amplitudes proves unitarity, and the last assertion follows by comparing a row and a column.
+\end{proof}
+
+Thus there is no outgoing negative comoving frequency channel at either end. This conclusion concerns scattering on the stationary pulse. Creating the pulse in time would pose a different problem.
+
+
+\section{Spectral weights and height probes}
+
+How much of a wave is seen by a spot of light at the crest? A transmission coefficient compares waves far away. The height under the spot depends also on the part of the solution which dies away at both ends. We will need the normalization of the whole solution in the spectral resolution.
+
+For a complete set of modes in the integrable cubic Schr\"odinger problem see Walczak and Anglin \cite{WA}. Here we prove completeness from the flux and the resolvent, under the assumptions of Section 5.
+
+ Write $\Psi_\sigma$ for the scattering solution with unit incoming energy flux in direction $\sigma=\pm1$ and zero incidence in the other channel. Thus the incident height is $|\mathcal F(k_\sigma)|^{-1/2}$. Denote its height component by $\eta_\sigma$. For $\omega<0$ take the complex conjugates of the solutions at $-\omega$. We use scalar products linear on the left.
+
+\subsection*{The continuous spectrum}
+
+Recall $B=SM$, $A=-\partial_x SB$, $p=SY$ and $P_U>0$ from the stability argument. With $\mathfrak b(g,h)=\langle Bg,h\rangle$ put
+\[
+ \mathcal H=p^\perp/\mathbb C Y',\qquad
+ c_g=\frac{\langle g,p\rangle}{P_U},\qquad
+ \Pi g=[g-c_gY_U],\qquad g\in X.
+\]
+We work in the complexified spaces. On $\mathcal H$ the form $\mathfrak b$ is a scalar product equivalent to the quotient energy norm. The subtraction fixes the impulse to first order. The quotient identifies two solutions differing by a displacement of the pulse.
+
+\begin{thm}\label{resolution}
+The group generated by $A$ induces a unitary group $e^{-itD}$ on $\mathcal H$. For smooth compactly supported pairs $g$ the formula
+\[
+ (\mathcal U\Pi g)_\sigma(\omega)
+ =\frac{1}{\sqrt{8\pi}}\langle g,B\Psi_\sigma(\omega)\rangle
+\]
+extends to a unitary map from $\mathcal H$ onto $L^2(\mathbb R,d\omega\,;\mathbb C^2)$ carrying $D$ to multiplication by $\omega$. In particular the spectrum on this space is purely absolutely continuous of multiplicity $2$.
+\end{thm}
+
+\begin{proof}
+We first justify the group in the original spatial variable. As in the mass coordinate proof, use the equivalent scalar product given by
+\[
+ \widehat B=B+\kappa p\otimes p+Y'\otimes Y',\qquad \kappa>1/P_U .
+\]
+Then $-\partial_x S\widehat B$ is skew adjoint with domain $H^3\times H^2$. Indeed the derivative bounds put the second and first components of $\widehat Bz$ in $H^2$ and $H^1$ respectively on the maximal domain. Elimination using $H\geq a$ gives the scalar elliptic operator $B_0$ on the first unknown, proving the domain assertion. For an adjoint vector $z$ with value $v$ we have
+\[
+ \widehat B(v-\partial_x S\widehat Bz)=0 .
+\]
+The pair in parentheses lies in $H^{-2}$. Elimination gives the same scalar operator with a smooth rapidly decreasing right hand side from the finite rank terms. Elliptic regularity puts the pair in $X$, where positivity forces it to vanish. Bounded perturbation now gives the group for $A$.
+
+The group preserves $\mathfrak b$ and $p^\perp$, fixes $Y'$ and sends $Y_U$ to $Y_U+tY'$. Thus $\Pi$ intertwines it with a unitary group as stated, with $D$ self-adjoint. The full group grows at most linearly. Indeed on $p^\perp$ the derivative of the component along $Y'$ is bounded by the quotient norm times a constant, since $A^*Y'$ is smooth and orthogonal to $Y'$. The estimate extends from domain vectors by density. If $[v]$ is fixed, with $v\in p^\perp$, then $e^{tA}v-v$ is a continuous additive multiple of $Y'$. Thus $Av$ is a multiple of $Y'$ and the kernel calculation gives $v\in\mathbb C Y'$ by the constraint. In particular $D$ has no atom at zero.
+
+For $\operatorname{Im}z>0$ let $Z_z=(-iz-A)^{-1}g$. Write $\nu_g$ for the spectral measure of $\Pi g$ under $D$. Since $BY_U=-p$, the decomposition above gives
+\[
+ \mathfrak b(Z_z,g)=\int_{\mathbb R}\frac{i}{z-\lambda}\,d\nu_g(\lambda)
+                       -\frac{iP_U|c_g|^2}{z}.
+\]
+For compactly supported smooth $g$ the equation is $(MZ_z)'=izZ_z+g$. Near each real $\omega\ne0$ the solution on bounded sets continues analytically from above to the outgoing solution. Indeed for $\operatorname{Im}z>0$ small the acoustic wave number has imaginary part of the sign of the group velocity. Thus the outgoing modes decay at the corresponding ends. Solve through the support of $g$ by variation of constants and use the invertible matching matrix of the preceding section. Negative frequencies follow by conjugation.
+
+Here is the normalization at the boundary. For two solutions $Z,V$ at real frequency with respective sources $g,h$ put
+\[
+ \mathcal J(Z,V)=e_Z\overline{j_V}+j_Z\overline{e_V}
+ -i\omega T(H)\left(\eta'_Z\overline{\eta_V}-\eta_Z\overline{\eta'_V}\right).
+\]
+Differentiation gives
+\[
+ \mathcal J'=g_2\overline{j_V}+g_1\overline{e_V}
+                   +j_Z\overline{h_2}+e_Z\overline{h_1}.
+\]
+On a plane wave of unit height the diagonal value is $4\mathcal F(k)$, with zero mixed terms between the two real roots. Let $o$ be the vector of outgoing amplitudes of $Z=Z_{\omega+i0}$ in flux units. Integrating with $V=\Psi_\sigma$ and then with $V=Z$ gives
+\[
+ 4(\mathcal S^*o)_\sigma=\langle g,B\Psi_\sigma\rangle,\qquad
+ 4\|o\|^2=2\operatorname{Re}\mathfrak b(Z,g),
+\]
+where $\mathcal S$ is the scattering matrix. Its unitarity and the Poisson kernel in the resolvent formula give
+\[
+ \frac{d\nu_g}{d\omega}=\frac1{8\pi}\sum_{\sigma=\pm1}
+                   |\langle g,B\Psi_\sigma\rangle|^2 .
+\]
+Indeed the real parts converge uniformly on compact intervals off zero. Testing against continuous functions supported there excludes any singular part on those intervals. We already excluded a mass at zero.
+
+Integration and density give an isometry. By polarization, compression of multiplication by the indicator of any Borel set to its range gives the corresponding spectral projection. The compression preserves the norm of the indicator times any vector in the range, by the projection identity. Thus the range is invariant under these multiplications. Finally the two distributions $B\Psi_\sigma$ are independent at every nonzero frequency. A dependence would give a combination killed by $A$, hence zero by the frequency equation, contrary to its incoming data. A countable dense family of compact smooth tests therefore spans both components pointwise off zero. A vector orthogonal to the range is orthogonal to each such image after restriction to every Borel set, hence vanishes almost everywhere. This proves surjectivity and the diagonalization.
+\end{proof}
+
+
+\subsection*{Driving and reading the film}
+
+For a spatial weight $W$ we read the height $\int\overline W\eta\,dx$. We drive the film by adding $-\operatorname{Re}(W e^{-i\omega t})\eta$ to the Hamiltonian density in our units. A complex weight prescribes the relative phases of two real drives. For the optical weighting of a film displacement see Baker et al.\ \cite[formula (14)]{Bak}. The forcing here is an ideal potential conjugate to height. We take $W$ smooth and compactly supported, and also allow $W(x)=P(x)e^{-b(x-X)^2}e^{ikx}$ with $b>0$, real $k,X$ and a polynomial $P$. In the latter case one can integrate the tail forcing from infinity in the half-line bases, since the Gaussian dominates their locally uniform exponential bounds and those of their inverses.
+
+Put
+\[
+ f=(0,W')^t,\quad d_W=\int W H'\,dx,\quad
+ \chi_W(z)=\int\overline W\eta_{Z_z}\,dx,\quad
+ L_W(\omega)=\operatorname{Im}\chi_W(\omega+i0),
+\]
+where $Z_z=(-iz-A)^{-1}f$. Thus $\chi_W$ is the retarded susceptibility. We call $W$ balanced when $d_W=0$. Such a reading is insensitive to an infinitesimal translation.
+
+\begin{thm}\label{response}
+For $\omega>0$ the mean power delivered to the waves is $\omega L_W(\omega)/2$, with
+\[
+ L_W(\omega)=\frac{\omega}{8}
+    \sum_{\sigma=\pm1}\left|\int\overline W\eta_\sigma(x,\omega)\,dx\right|^2,
+ \qquad
+ \frac{d\nu_f}{d\omega}=\frac{\omega}{\pi}L_W(\omega).
+\]
+For real $W$ the full response in the upper half-plane is
+\[
+ \chi_W(z)=\frac{d_W^2}{P_U z^2}
+              +\int_{\mathbb R}\frac{d\nu_f(\lambda)}{\lambda^2-z^2}.
+\]
+The first term describes the free motion of the center.
+\end{thm}
+
+\begin{proof}
+Here $c_f=-d_W/P_U$. By integration by parts and $j'=iz\eta$ we have
+\[
+ \mathfrak b(Z_z,f)=\int j_{Z_z}\overline{W'}\,dx=-iz\chi_W(z),
+ \qquad \langle f,B\Psi_\sigma\rangle=i\omega\int W\overline{\eta_\sigma}\,dx.
+\]
+The two flux identities in the proof of Theorem \ref{resolution} give the power $\|o\|^2$ and the formulas at positive frequency. Equivalently one can average the work of the force over a period. Conjugation reflects the measure for $W$ into that for $\overline W$. For real $W$ it is even, so pairing opposite frequencies in the resolvent gives the last identity.
+\end{proof}
+
+A small displacement $X$ changes the reading by $-d_W X$. The applied potential therefore exerts the generalized force $-d_W$ per unit drive on the center. Comparing the free response $-d_W^2/(M z^2)$ of a mass $M$ with the pole above gives an effective mass $-P_U<0$ in our units.
+
+\subsection*{Sum rules}
+
+The frequency moments give information without any choice of a line shape. For the use of energy weighted moments in a trapped Bose gas see Stringari \cite{Str}. Here one must separate the motion of the center even for a spatially localized drive. For $j=0,1,\ldots$ set
+\[
+ M_j(W)=\frac1\pi\int_0^\infty\omega^{j+1}
+           \left(L_W(\omega)+(-1)^j L_{\overline W}(\omega)\right)d\omega .
+\]
+For real $W$ the first and third powers of frequency thus give $M_0$ and $M_2$. The intervening moment uses a pair of conjugate drives.
+
+\begin{prop}\label{moments}
+All the moments exist. With $F=(HW')'$ and $G=(uW')'$ we have
+\begin{align*}
+ M_0(W)&=\int H|W'|^2\,dx+\frac{|d_W|^2}{P_U},\\
+ M_1(W)&=2q\operatorname{Im}\int W''\overline{W'}\,dx,\\
+ M_2(W)&=\int\left(T(H)|F'|^2+V|F|^2
+               +2u\operatorname{Re}(F\overline G)+H|G|^2\right)dx .
+\end{align*}
+For every nonzero real $W$ the loss $L_W$ is positive except possibly at isolated positive frequencies.
+\end{prop}
+
+\begin{proof}
+By Theorem \ref{response}, $M_j=\int\lambda^j\,d\nu_f(\lambda)$. The vector $f$ belongs to the domain of every power of $A$ and $D\Pi f=\Pi iAf$. Thus all moments are finite. The first is $\mathfrak b(f,f)+P_U|c_f|^2$. Since $Af=-(F,G)^t$ belongs to $p^\perp$, the next two are $\mathfrak b(iAf,f)$ and $\mathfrak b(Af,Af)$. Now
+\[
+ uF+HG=(Hu)'W'+2HuW''=2qW''.
+\]
+The integral of $W''\overline{W'}$ is purely imaginary, giving the second formula. Expanding the quadratic form gives the third. For real nonzero $W$ the positive first integral in $M_0$ excludes identically zero loss. Use real analyticity on the positive axis.
+\end{proof}
+
+There is also a static sum rule. For real balanced $W$, let $h_0$ solve $B_0h_0=W$ orthogonally to $H'$. The scalar spectral gap gives existence and uniqueness. Then
+\[
+ \lim_{y\downarrow0}\chi_W(iy)=\frac2\pi\int_0^\infty\frac{L_W(\omega)}{\omega}\,d\omega
+ =\int W h_0\,dx+\frac{1}{P_U}\left(\int W H_U\,dx\right)^2 .
+\]
+Indeed, with $r=\int WH_U\,dx$ put
+\[
+ V_W=(h_0,-u h_0/H)^t+\frac r{P_U}Y_U .
+\]
+The first pair is sent by $B$ to $(W,0)^t$. Pairing with $Y_U$ shows $V_W\in p^\perp$. It represents the height reading in the energy scalar product and $AV_W=-f+(r/P_U)Y'$. Consequently $d\nu_f(\lambda)=\lambda^2d\nu_{V_W}(\lambda)$. The formula follows by monotone convergence and evaluation of $\mathfrak b(V_W,V_W)$.
+
+
+\subsection*{Reconstruction with a fixed spot}
+
+We can move one window along the stick, modulating the drive across the window. The direction of the current is then accessible without measuring a transmission phase. The following result uses absolute calibration of the height response and known spatial and temporal units.
+
+\begin{thm}\label{scan}
+Let $w$ be a nonzero real smooth compactly supported window or a Gaussian. Take
+\[
+ W_{X,k}(x)=e^{ikx}w(x-X),\qquad
+ k\in\{0,\pm k_1,\pm k_2,\pm k_3\},\qquad 0<k_1<k_2<k_3 .
+\]
+Under the assumptions of Section 5 with $T$ constant, the losses of these probes at all positions $X$ and positive frequencies determine $H$, the signed current $q$, the capillary coefficient $\tau$ and $\mu$ up to an additive constant on the observed thickness interval. Exact data on any open positive frequency interval already give uniqueness.
+\end{thm}
+
+\begin{proof}
+The limit of $M_0(W_{X,0})$ as $X\to\infty$ is $a\int(w')^2\,dx$. Next, direct substitution gives
+\[
+ M_1(W_{X,k})=2q\left(k^3\int w^2\,dx+3k\int(w')^2\,dx\right).
+\]
+One nonzero pair at a single position gives $q$. For each $X$, $M_2(W_{X,k})$ is an even polynomial in $k$ of degree $6$. Only $\tau|F'|^2$ contributes to its leading coefficient, which is
+\[
+ C(X)=\tau\int H(x)^2 w(x-X)^2\,dx.
+\]
+Interpolation in $k^2$ gives $C(X)$ from the four distinct squared wave numbers. Its limit at infinity is $\tau a^2\int w^2\,dx$, determining $\tau$.
+
+Subtract the limit and divide by $\tau$. This gives the convolution of $H^2-a^2\in L^1$ with $w(-\,\cdot\,)^2$. The latter factor has an entire Fourier transform nonzero at the origin. Its real zeros are isolated, so continuity determines the Fourier transform of the first factor everywhere. Positivity gives $H$, and $u=q/H$. Finally the stationary equation gives
+\[
+ \mu(H(x))-\mu(a)=\tau H''(x)+\frac{q^2}{2a^2}-\frac{q^2}{2H(x)^2}.
+\]
+The claim about an open frequency interval follows from real analyticity of each loss on the positive axis.
+\end{proof}
+
+Neither analytic continuation nor division by a small Fourier transform is stable in general. For direct moment measurements the absolute error from omitting frequencies above $\Lambda$ is bounded by $M_{2r}(W)/\Lambda^{2r-j}$ for $2r>j$, by positivity of the spectral measure. This estimate needs independent control of the higher moment. If all readings have an unknown common gain, there is also a scale ambiguity. Replacing $H,q,\tau$ by $bH,bq,\tau/b$ and setting $\widetilde\mu(bh)=\mu(h)$ multiplies the response by $b>0$, as is seen by replacing $\eta$ by $b\eta$ in the driven equations. A known background depth fixes this gain.
+
+
+\section{Low frequency reflection and response}
+
+For the explicit scattering coefficients here and in the next $2$ sections we use inverse cubic binding, $T\equiv\tau$, and put
+\[
+ m=U/c,\qquad b=3m^2-2,\qquad L=a^2\sqrt{\tau/\alpha},\qquad 0<b<1 .
+\]
+
+
+The phase between the sonic points is independent of the height of the pulse. One might wonder whether the waves pass through without reflection. We will find a strictly positive leading reflected fraction. Takahashi \cite[preprint, formula (3.8)]{Tak} obtained the quadratic law for dark solitons of nonlinear Schr\"odinger equations away from criticality, using derivatives of renormalized particle number and momentum. We compute both the reflected amplitude and the transmission phase by differentiating the family of film profiles.
+
+Write $Q=(H,u)^t$, $Y=Q-(a,U)^t$, and let $S$ interchange the $2$ components. Recall the integrals
+\[
+ N=\int_{\mathbb R}Y_1\,dx,\qquad J=\int_{\mathbb R}Y_2\,dx,\qquad
+ P=\int_{\mathbb R}Y_1Y_2\,dx.
+\]
+All parameter derivatives below are in the independent variables $a,U$, with $\alpha,\tau$ fixed and the crest at $0$. The profile and its parameter derivatives approach their limiting values exponentially, as follows also by differentiating the separated quadrature at its logarithmic end.
+
+\begin{lem}
+The coefficients $R_\pm,T_\pm$ extend analytically in $\gamma$ to $0$, with
+\[
+ R_\pm(0)=0,\qquad T_\pm(0)=1.
+\]
+At fixed $x$ the only possible pole of the scattering solution at $0$ is a simple pole with residue proportional to $Q'$.
+\end{lem}
+
+\begin{proof}
+The matching matrix is analytic at $0$ and its determinant is not identically zero by invertibility at positive frequencies. Thus the solutions and their coefficients are meromorphic there. For $\gamma\ne0$ we have the exact constraint
+\[
+ \int_{\mathbb R}(SY)^t Z\,dx=0.
+\]
+Indeed, multiply by $\gamma$, integrate by parts and use $SM Q'=0$ and the symmetry of $SM$. The exponential decay of $Y$ allows small complex $\gamma$ and termwise Laurent expansion in this identity.
+
+Suppose that the leading term is $\gamma^{-n} Z_{-n}$ with $n\geq1$. Then $MZ_{-n}$ is constant. Its limits at the $2$ ends are multiples of
+\[
+ (U-c)(1,-c/a)^t,\qquad (U+c)(1,c/a)^t,
+\]
+respectively, since the incident data have no pole. Hence both limits vanish. The leading term is localized and $Z_{-n}=A Q'$ by the kernel calculation. This argument also applies if we start with the largest pole order of the matching coefficients, since the retained columns at each end are independent at $0$.
+
+If $n\geq2$, the next term satisfies $MZ_{1-n}=A Y+\text{constant}$. Again the constant vanishes, since no leading acoustic term remains to produce a derivative of a plane wave. With $e_2=(0,1)^t$ we have
+\[
+ M Q_U=(a,U)^t,\qquad M(e_2-Q_U)=Y.
+\]
+These identities follow by differentiating $Hu=aU$ and the stationary Bernoulli equation. Consequently $Z_{1-n}=A(e_2-Q_U)+B Q'$. But
+\[
+ \int_{\mathbb R}(SY)^t Q'\,dx=0,\qquad
+ \int_{\mathbb R}(SY)^t(e_2-Q_U)\,dx=-P_U<0.
+\]
+The constraint gives $A=0$, a contradiction. This proves the pole assertions. Finally $MZ_0=A Y+\text{constant}$ has equal limits at both ends. Since the limiting matrix on constant vectors is invertible, the acoustic limits of $Z_0$ coincide, giving the stated transmission and reflection values.
+\end{proof}
+
+The pole just encountered corresponds to a displacement of the solitary wave. Keeping this degree of freedom is essential for the following calculation.
+
+\begin{thm}
+For incidence from the left the height coefficients have expansions
+\[
+ R_+=i\omega R^{(1)}+O(\omega^2),\qquad
+ T_+=1+i\omega T^{(1)}+O(\omega^2),
+\]
+where, on putting
+\[
+ D_0=\frac{2\sqrt3\,L m^2}{c\sqrt{1-m^2}(m^2+2)b^2},
+\]
+we have
+\[
+ R^{(1)}=D_0(1+m)^2(3m^2+2),\qquad
+ T^{(1)}=D_0\frac{1-m}{1+m}(m^2+8m+6).
+\]
+For incidence from the right replace $m$ by $-m$ in both expressions.
+\end{thm}
+
+\begin{proof}
+Put $p=c/a$ and write $Z=A Q'/\gamma+Z_0+\gamma Z_1+\cdots$. The common far value of $Z_0$ is $(1,p)^t$. Differentiation of the stationary equations gives $M Q_a=(U,c^2/a)^t$. Together with the identities in the lemma this yields
+\[
+ Z_0=Q_a+p Q_U+A(e_2-Q_U)+B Q'.
+\]
+Indeed the difference between the two sides before adding the translation term is localized and in the kernel of $M$. Applying the integral constraint at order zero now gives
+\[
+ A=\frac{P_a+J+p(P_U+N)}{P_U}.
+\]
+Since $(MZ_1)'=Z_0$, the difference between the limits of $MZ_1-x(1,p)^t$ at $+\infty$ and $-\infty$ is
+\[
+ \binom{D_1}{D_2}=\int_{\mathbb R}\left[Z_0-\binom{1}{p}\right]dx
+ =\binom{N_a}{J_a}+(p-A)\binom{N_U}{J_U}.
+\]
+The translation term integrates to zero. On the acoustic branches $\gamma/\lambda_\pm=U\pm c+O(\gamma^2)$, so only the exponentials contribute linear growth when we differentiate the incident and transmitted plane waves at $0$. The tail bounds in Section 7 also hold after differentiation, with a possible polynomial factor. Comparing the remaining constant terms gives
+\[
+ (U+c)T^{(1)}\binom{1}{p}-(U-c)R^{(1)}\binom{1}{-p}=\binom{D_1}{D_2}.
+\]
+For clarity, the quantities needed for the substitution are
+\[
+ N=\frac{4aL(b+2)\sqrt{1-b}}{3b^2},\qquad
+ J=-\frac{4UL\sqrt{1-b}}b,\qquad P=-UN-aJ.
+\]
+Using $a b_a=3(b+2)$, $U b_U=2(b+2)$ and $aL_a=2L$ yields
+\[
+ P_U=\frac{8aL\sqrt{1-b}(b+8)}{3b^3},\qquad
+ A=\frac{c(3m^4+8m+4)}{2a(m^2+2)}.
+\]
+Substitution into $(D_2/p-D_1)/(2(U-c))$ and $(D_1+D_2/p)/(2(U+c))$ gives the respective formulas. Reflection of the spatial coordinate reverses $U$ and interchanges the incident sides.
+\end{proof}
+
+In flux units both incident directions give the same leading coefficient. Indeed the factor converting $R_+$ to $r_+$ is $(1-m)/(1+m)+O(\omega^2)$. Put
+\[
+ d=D_0(1-m^2)(3m^2+2).
+\]
+Then $r_\pm=i\omega d+O(\omega^2)$ and the reflected energy fraction is $d^2\omega^2+O(\omega^4)$. Here the odd powers drop out by conjugation of the equations at opposite frequencies. In particular every pulse reflects at all sufficiently small positive frequencies. Any positive frequencies of perfect transmission are isolated by analyticity.
+
+These slopes also allow us to identify the current from observations at the ends of the channel.
+
+\begin{cor}
+Write $d_\pm$ for the derivatives at zero of the transmission phases, with phases chosen to vanish at zero. Then
+\[
+ \frac{d_+-d_-}{d}=\frac{4m(3m^2-2)}{(1-m^2)^2(3m^2+2)}.
+\]
+The $3$ slopes determine the signed Mach number $m$ and the time scale $L/c$ uniquely.
+\end{cor}
+
+\begin{proof}
+Subtract the two transmission coefficients to first order. On $\sqrt{2/3}<m<1$ the right hand side is the product of the positive increasing functions $4m/(1-m^2)^2$ and $(3m^2-2)/(3m^2+2)$. It runs from $0$ to infinity and is odd under reversal of $m$. Once $m$ is known the formula for $d$ determines $L/c$.
+\end{proof}
+
+
+\subsection*{A spot on the crest and a difference between the flanks}
+
+Return to the height reading of Theorem \ref{response}. A centered spot with an even weight is balanced because $H'$ is odd. Subtracting the signals at two opposite points on the flanks is particularly sensitive to translation. The two measurements have quite different spectra on the very same wave.
+
+The role of the translational mode in the density fluctuation of a dark soliton is discussed by Takahashi \cite[Section 6.1]{Tak}. Watabe and Kato \cite{WK} obtain linear and inverse linear laws for a local density spectrum in one dimension in their study of critical flow past a barrier. Here the pulse is free to translate. An inverse linear law can occur throughout the stable family, depending on the reading.
+
+Return to the full class of Section 5. Take derivatives at fixed $\mu,T$ and fixed center. Put
+\[
+ A_\sigma=\frac{P_a+J+(\sigma c/a)(P_U+N)}{P_U},\qquad
+ F_\sigma^0=\frac{c^3(m+\sigma)^2}{2a},\qquad
+ C=\frac18\sum_{\sigma=\pm1}\frac{A_\sigma^2}{F_\sigma^0}.
+\]
+For inverse cubic binding with $T$ constant we have $A_\sigma=c[\sigma(3m^4+4)+8m]/[2a(m^2+2)]$.
+
+\begin{thm}\label{threshold}
+For real $W$ with $d_W\ne0$, as $\omega\downarrow0$ we have
+\[
+ L_W(\omega)=C d_W^2/\omega+O(\omega),\qquad C>0 .
+\]
+For real balanced $W$ we have instead
+\[
+ L_W(\omega)=\frac{\omega}{8}\sum_{\sigma=\pm1}
+ \frac{\left(\int W[H_a+(\sigma c/a-A_\sigma)H_U]\,dx\right)^2}{F_\sigma^0}
+ +O(\omega^3).
+\]
+The linear term vanishes precisely when $W$ is orthogonal to both $H_a$ and $H_U$.
+\end{thm}
+
+\begin{proof}
+The argument at zero frequency used only exponential tails, the simple localized kernel, the parameter derivatives and $P_U>0$ up to the evaluation of the integrals for the inverse cubic law. Indeed $M Q_a=(U,c^2/a)^t$ and $M Q_U=(a,U)^t$. Hence for incidence of unit height the height component has the expansion
+\[
+ \sqrt{|\mathcal F(k_\sigma)|}\,\eta_\sigma
+ =\frac{A_\sigma}{i\omega}H'+H_a+(\sigma c/a-A_\sigma)H_U
+      +B_\sigma H'+O(\omega)
+\]
+for a real constant $B_\sigma$. The formula for $A_\sigma$ follows by pairing the constant term of the full solution with $SY$ as above. The tail construction permits integration term by term against our probes. The absolute flux is $F_\sigma^0+O(\omega^2)$ and squared moduli of the integrals have even Laurent expansions by reality. Use Theorem \ref{response} and observe that
+\[
+ A_+-A_-=\frac{2c}a\left(1+\frac N{P_U}\right)>\frac{2c}a .
+\]
+This gives positivity of $C$ and independence of the two linear combinations in the balanced case.
+\end{proof}
+
+We may even ask which powers can occur if we are allowed to take differences of readings inside a prescribed part of the film.
+
+\begin{cor}\label{orders}
+For any nonzero real probe the leading term of $L_W$ at zero is $c_W\omega^{2n+1}$ with $c_W>0$ and an integer $n\geq-1$. If $\mu,T$ are real analytic, every such power occurs for a real smooth weight supported in any given nonempty open interval.
+\end{cor}
+
+\begin{proof}
+Expand the two solutions of unit incident height in $\gamma=i\omega$, starting at degree $-1$. Their height coefficients are real. Some coefficient pairs nontrivially with $W$, since otherwise the loss would vanish near zero, contrary to Proposition \ref{moments}. The first such degree gives the power by the sum of squares.
+
+For degree $-1$ it suffices to detect $H'$. For $n\geq0$ the height coefficient of degree $n$ for incidence from the left has leading term $x^n/[n!(U+c)^n]$ as $x\to+\infty$, by expansion of the transmitted wave with $T_+(0)=1$. All earlier coefficients from either side have smaller growth there, with the pole coefficient decaying. The differentiated tail errors are exponentially small times polynomials. Thus this coefficient is outside the real span of all earlier ones. This remains true on every open interval by real analyticity in $x$, since the profile and the successive linear equations have analytic coefficients. Linear algebra on real test functions in that interval gives a weight annihilating the earlier coefficients and detecting this one.
+\end{proof}
+
+There is a time domain interpretation. Let $R_W(t)$ denote the same real reading at time $t>0$ after the unit impulse $Z(0+)=f$. From the resolvent formula, or by Laplace transformation,
+\[
+ R_W(t)=-\frac{d_W^2}{P_U}t+
+          \int_{\mathbb R}\frac{\sin(t\lambda)}{\lambda}\,d\nu_f(\lambda)
+       =-\frac{d_W^2}{P_U}t+C d_W^2+o(1),\qquad t\to+\infty .
+\]
+Indeed the density of $\nu_f$ is $C d_W^2/\pi+O(\lambda^2)$ at zero. Subtract its constant value on $[-1,1]$ and use the sine integral and the Riemann--Lebesgue lemma on the remainder divided by $\lambda$. A balanced reading tends to zero. A reading sensitive to translation sees both the drift and a finite offset.
+
+
+
+\subsection*{What can one real spot recover?}
+
+The scan in Theorem \ref{scan} used modulation to extract a polynomial coefficient. The singularity at zero suggests another measurement. We can use the displacement of the pulse itself to recover its shape. The following result also explains exactly what is lost if the probe has no spatial phase.
+
+\begin{thm}\label{realspot}
+Assume the hypotheses of Section 5. Take $W_X(x)=w(x-X)$ with one known real Gaussian $w$. The calibrated losses at all positions and positive frequencies determine $H$, $\tau=T(a)$ and $|q|$. If $T$ is constant they also determine the binding force throughout the sampled thickness interval. They cannot distinguish $q$ from $-q$. A single additional pair $e^{\pm ikx}W_X$ at one position with $k\ne0$ determines the sign as well. If the profile is real analytic, the same assertions hold with any nonzero real smooth compactly supported window.
+\end{thm}
+
+\begin{proof}
+First recover $a$ from $M_0$ at infinity as before. By Theorem \ref{threshold} the data give
+\[
+ B(X)=\lim_{\omega\downarrow0}\omega L_{W_X}(\omega)
+      =C D'(X)^2,\qquad
+ D(X)=\int (H(x)-a)w(x-X)\,dx .
+\]
+Indeed $D'(X)=\int H'W_X\,dx$. The function $D$ is real analytic, by Gaussian convolution, or by analyticity of the profile on compact sets in the case of a compact window. It vanishes at both ends and is nonzero as a function by the Fourier argument of Theorem \ref{scan}.
+
+Two real analytic square roots of $B$ differ only by a global sign, since their sum times their difference is identically zero. Integrate such a root from $-\infty$ and deconvolve by the reflected window. This recovers $\sqrt C(H-a)$ up to sign, fixed by positivity. To remove the factor $\sqrt C$ take any $X_0$ with $B(X_0)=0$. There is such a point at an extremum of $D$. The translation correction drops out and
+\[
+ M_0(W_{X_0})-a\int (w')^2\,dx
+     =\int (H-a)|W_{X_0}'|^2\,dx>0 .
+\]
+The right hand side is linear in the unknown elevation, so this one number fixes its scale.
+
+We next recover $\tau=T(a)$ without assuming a formula for $\mu$ or $T$. The profile determines its own decay exponent $\lambda>0$ by
+\[
+ \lambda^2=\lim_{x\to+\infty}\frac{H''(x)}{H(x)-a}
+          =\frac{\mu'(a)-q^2/a^3}{\tau}.
+\]
+We claim that the data determine the following quantity, with the limits in the indicated order,
+\[
+ S_w=\lim_{y\downarrow0}\lim_{X\to+\infty}
+ \frac2\pi\int_0^\infty\frac{\omega L_{W_X}(\omega)}{\omega^2+y^2}\,d\omega
+ =\frac{1}{2\pi\tau}\int_{\mathbb R}
+             \frac{|\widehat w(k)|^2}{k^2+\lambda^2}\,dk .
+\]
+Here $\widehat w(k)=\int e^{-ikx}w(x)\,dx$. The numerator on the right is known, so this gives $\tau$.
+
+To prove the claim, fix $y>0$. By Theorem \ref{response} the inner integral with its prefactor differs from $\chi_{W_X}(iy)$ by $d_{W_X}^2/(P_U y^2)$, tending to zero. Write $A_\infty$ for the generator of the uniform film $(a,U)$ and $Z=(y-A_\infty)^{-1}(0,w')^t$. The translated pair $Z(\cdot-X)$ solves the driven equation up to an error tending to zero in the energy space. Indeed $Z\in H^3\times H^2$ and the coefficients of $A-A_\infty$ and their derivatives decay at infinity. Translation and dominated convergence thus give the assertion. Apply the bounded resolvent $(y-A)^{-1}$ and pair with the translated spot. Fourier transformation on the uniform film gives the inner limit
+\[
+ \frac1{2\pi}\int_{\mathbb R}
+ \frac{a k^2|\widehat w(k)|^2}{(y+iUk)^2+c^2k^2+a\tau k^4}\,dk .
+\]
+The real part of the denominator is $y^2+a\tau k^2(k^2+\lambda^2)$. Dominated convergence proves the claim. At a fixed unbalanced position the integral diverges as $y\downarrow0$, by Theorem \ref{threshold}.
+
+Finally Proposition \ref{moments} gives
+\[
+ \lim_{X\to+\infty}M_2(W_X)=
+ a^2\tau\int (w''')^2\,dx+
+ \left(a^2\tau\lambda^2+4q^2/a\right)\int (w'')^2\,dx .
+\]
+This determines $q^2$. If $T$ is constant the stationary equation then recovers $\mu$ up to an additive constant on the observed interval.
+
+To check the ambiguity let $J_0(\eta,v)=(\eta,-v)$. Under reversal of the current we have $B_{-q}=J_0B_qJ_0$ and $A_{-q}=-J_0A_qJ_0$. The map $J_0$ takes the constrained quotient isometrically to the reversed one, intertwining the two projections $\Pi$, and sends the drive $f$ to $-f$. Thus the spectral measure is reflected about zero. For real readings it is even. The last assertion now follows from the formula for $M_1$ in the proof of Theorem \ref{scan}.
+\end{proof}
+
+For a centered Gaussian the square root has a particularly simple sign choice. Pairing $x$ and $-x$ in the integral of $H'W_X$ gives $D'(X)<0$ for $X>0$ when the crest is at $0$. Thus the low frequency coefficient vanishes at the very position where the film is thickest. The readings on the flanks determine the shape, and the moment at the center fixes the height.
+
+
+\subsection*{Two unknown functions from one Gaussian}
+
+The far field gives the value of the capillary coefficient at the background thickness. Can the same measurement distinguish two functions $T$ which agree at $a$? We will use the dependence of the second moment on the position of the spot.
+
+\begin{thm}\label{vary}
+Under the hypotheses of Section 5, a single real Gaussian of known width and amplitude, scanned along the stick, determines
+\[
+ H(x),\qquad |q|,\qquad T(h),\qquad \mu'(h)
+ \quad\text{for}\quad a\leq h\leq H(0).
+\]
+Here the data are the calibrated losses for all positions on any open interval of positive frequencies. A pair of opposite modulations at one position also gives the sign of $q$.
+\end{thm}
+
+\begin{proof}
+Analytic continuation in frequency and Theorem \ref{realspot} give $H$, $|q|$ and $T(a)$. Compare two films giving the same data. Write
+\[
+ p(x)=T_1(H(x))-T_2(H(x)),\qquad v(x)=V_1(x)-V_2(x),
+\]
+where $V$ is the potential in $L_H$ from Section 5. The identity $B_0H'=0$ in the two films gives
+\[
+ vH'=(pH'')'.
+\]
+For $W_X(x)=w(x-X)$ and $F_X=(HW_X')'$, equality of the second moments in Proposition \ref{moments} gives
+\[
+ \int_{\mathbb R}\left(p(F_X')^2+vF_X^2\right)dx=0
+ \qquad(X\in\mathbb R).
+\]
+Indeed the terms involving the current depend only on $q^2$.
+
+We first show that all derivatives of $T_1-T_2$ vanish at $a$. On the right flank we have $H'=-(H-a)d(H)$ near $a$, with $d$ smooth and $d(a)=\lambda>0$, by the first integral. Thus $H-a\sim c_0e^{-\lambda x}$ with $c_0>0$. If the first nonzero derivative has order $j\geq1$, we obtain, for some $c_1\ne0$,
+\[
+ e^{j\lambda x}p(x)\longrightarrow c_1,\qquad
+ e^{j\lambda x}v(x)\longrightarrow (j+1)\lambda^2c_1.
+\]
+Indeed $p'/p\to-j\lambda$, $H''/H'\to-\lambda$ and $H'''/H'\to\lambda^2$. Multiply the moment identity by $e^{j\lambda X}$ and put $x=X+t$. Both rescaled coefficients are bounded by a constant times $e^{-j\lambda t}$, which is integrable against the squared Gaussian derivatives. Dominated convergence as $X\to+\infty$ gives
+\[
+ 0=c_1a^2\int_{\mathbb R}e^{-j\lambda t}
+      \left(w'''(t)^2+(j+1)\lambda^2 w''(t)^2\right)dt .
+\]
+This is impossible. It follows that $p$ and each of its derivatives decay faster than every exponential on the right.
+
+It remains to exclude smooth differences which are flat at $a$. This is where the Gaussian is useful. Write $w(t)=e^{-\delta t^2}$ after normalization and put $g=w^2$. We have
+\[
+ F_X=HW_X''+H'W_X',\qquad
+ F_X'=HW_X'''+2H'W_X''+H''W_X'.
+\]
+Products $w^{(i)}w^{(j)}$ are polynomials of degree $i+j$ times $g$. They are linear combinations of $g,\ldots,g^{(i+j)}$, with last coefficient $2^{-i-j}$ by comparison of leading terms. Thus
+\[
+ p(F_X')^2+vF_X^2
+   =\sum_{m=0}^6 A_m(x)g^{(m)}(x-X),\qquad
+ A_6=\frac{H^2p}{64}.
+\]
+Each $A_m$ is linear in $p,v$ with coefficients polynomial in $H,H',H''$, and $v$ only occurs for $m\leq4$. Integrating by parts and using the nowhere vanishing Fourier transform of $g$ we conclude that
+\[
+ \sum_{m=0}^6(-1)^m A_m^{(m)}=0 .
+\]
+All the coefficients and their derivatives decay at both ends. We made this deduction on the whole line, before dividing by $H'$.
+
+Now on $x>0$ substitute $v=p'H''/H'+pH'''/H'$. This gives a linear equation of order $6$ for $p$ with leading coefficient $H^2/64$. All remaining coefficients are bounded on $[\varepsilon,\infty)$ for every $\varepsilon>0$, since the two ratios and their derivatives there are bounded by the equation for $H'$. Hence for $Y=(p,p',\ldots,p^{(5)})^t$ and $\varepsilon\leq x<R$ we have
+\[
+ |Y(x)|\leq e^{C_\varepsilon(R-x)}|Y(R)|.
+\]
+Letting $R\to\infty$ proves $p=0$ on this flank. By continuity we have recovered $T$ on the whole thickness interval. Finally stationarity gives
+\[
+ \mu(H)-\mu(a)=T(H)H''+\tfrac12 T'(H)(H')^2
+                 +\frac{q^2}{2a^2}-\frac{q^2}{2H^2}.
+\]
+This determines $\mu'$ as claimed. The sign assertion follows from Theorem \ref{realspot}.
+\end{proof}
+
+The proof gives uniqueness for exact data. There is a shorter reconstruction if one can modulate the spot. Use the $7$ scans of Theorem \ref{scan}. The unmodulated scan gives $H$, and the coefficient of $k^6$ in $M_2$ is now
+\[
+ C(X)=\int T(H(x))H(x)^2 w(x-X)^2\,dx .
+\]
+Subtract the limit at infinity and deconvolve as in Theorem \ref{scan}. Division by $H^2$ gives $T(H)$ directly. The phase between the sonic points is insensitive to $T$, while the spectral weights determine this very function.
+
+\subsection*{Two films with the same wave}
+
+Here is an example of the ambiguity left by the profile alone. Use $a=c=\tau=1$ and fix $s=q^2$ in $(2/3,1)$. For the inverse cubic law we have
+\[
+ W_E(h)=\frac{(h-1)^2(1-bh)}{6h^2},\qquad b=3s-2.
+\]
+For $0\leq\varepsilon<1/3$ take
+\[
+ T_\varepsilon(h)=1+\varepsilon(1/h-1),\qquad
+ \mu_\varepsilon(h)=\frac{q^2}2-\frac{q^2}{2h^2}
+                   +(T_\varepsilon W_E)'(h).
+\]
+The new first integral is $T_\varepsilon(H)(H')^2/2=T_\varepsilon(H)W_E(H)$. Thus the entire family has the same height, current and uniform dispersion at infinity. Direct differentiation gives
+\[
+ G_\varepsilon(r)=r+\varepsilon(r-1)(2r-1-b),\qquad
+ K_\varepsilon(r)=(1-\varepsilon)r^{-5}+\varepsilon r^{-4}.
+\]
+On $[b,1]$ we have $G_\varepsilon(b)>0$, $G_\varepsilon'\geq1-3\varepsilon>0$ and $G_\varepsilon''=4\varepsilon$. All the hypotheses of Section 5 hold. Yet the coefficient difference $T_\varepsilon(H)-1$ is equivalent to $-\varepsilon(H-1)$ at infinity for $\varepsilon>0$. The first step of the preceding proof gives the measurable difference
+\[
+ \lim_{X\to+\infty}
+ \frac{M_{2,\varepsilon}(W_X)-M_{2,0}(W_X)}{H(X)-1}
+ =-\varepsilon\int_{\mathbb R}e^{-\lambda t}
+       \left(w'''(t)^2+2\lambda^2w''(t)^2\right)dt ,
+ \qquad \lambda=\sqrt{1-s}.
+\]
+In this family a single tail coefficient of the scan therefore gives the parameter $\varepsilon$.
+
+\section{High frequencies and tall pulses}
+
+The short waves in our model are dominated by surface tension. The limiting calculation below concerns the differential equations of the shallow film. At wavelengths comparable with the film thickness one would have to restore finite depth effects before making a comparison with an experiment.
+
+\begin{thm}
+Put $\nu=(\tau H)^{-1/4}$, $\nu_\infty=(\tau a)^{-1/4}$ and
+\[
+ I_1=\int_{\mathbb R}(\nu-\nu_\infty)\,dx,\qquad
+ I_2=\frac12\int_{\mathbb R}(u\nu^2-U\nu_\infty^2)\,dx.
+\]
+For every fixed pulse and every integer $n\geq1$ we have, as $\omega\to\infty$,
+\[
+ R_\pm=O(\omega^{-n}),\qquad
+ T_\pm=\exp\left(i\sqrt\omega\, I_1\mp i I_2+O(\omega^{-1/2})\right).
+\]
+In particular the reflection decreases faster than any inverse power of the frequency.
+\end{thm}
+
+\begin{proof}
+Set $\varepsilon=\omega^{-1/2}$ and use the scaled vector $X=(\eta,\varepsilon\eta',\varepsilon j,\varepsilon^2e)^t$. The equation is $\varepsilon X'=A X$ with
+\[
+ A=\begin{pmatrix}
+ 0&1&0&0\\
+ \varepsilon^2(\mu'(H)-u^2/H)/\tau&0&\varepsilon u/(\tau H)&-1/\tau\\
+ i&0&0&0\\
+ -i\varepsilon u/H&0&i/H&0
+ \end{pmatrix}.
+\]
+The eigenvalues at $\varepsilon=0$ are $\pm\nu,\pm i\nu$. They stay uniformly separated for small $\varepsilon$ because $a\leq H\leq a/b$. The eigenvalues $\lambda$ solve
+\[
+ (i-\varepsilon u\lambda)^2=\varepsilon^2 H\mu'(H)\lambda^2-\tau H\lambda^4.
+\]
+In particular the oscillatory branches are purely imaginary, with
+\[
+ \lambda_\pm=\pm i\nu-i\varepsilon u\nu^2/2+O(\varepsilon^2).
+\]
+The other branches have real parts bounded away from zero with opposite signs.
+
+Diagonalize $A$ by the matrix $V(H,\varepsilon)$ of eigenvectors with first component $1$. This normalization is possible at $\varepsilon=0$ and hence uniformly for small $\varepsilon$. Writing $X=V W$ gives
+\[
+ W'=(D/\varepsilon+B)W,\qquad D=V^{-1}AV,\qquad B=-V^{-1}V'.
+\]
+The matrix $B$ and all its spatial derivatives decrease exponentially at both ends, uniformly in $\varepsilon$. We explain the reduction to an arbitrarily small off-diagonal term, since an estimate valid only on a bounded interval would not suffice for scattering.
+
+Suppose the first remaining off-diagonal term is $\varepsilon^{j-1}C$ for $j\geq1$, starting with the off-diagonal part of $B$. In the change $W=(I+\varepsilon^j D_1)\widetilde W$ choose
+\[
+ (D_1)_{rs}=-\frac{C_{rs}}{D_{rr}-D_{ss}}\quad(r\ne s),\qquad (D_1)_{rr}=0.
+\]
+The commutator with $D/\varepsilon$ cancels this term. The derivative of the change and all remaining new terms are $O(\varepsilon^j)$ with the same exponential bounds, by the spectral separation. Keeping the diagonal corrections at each step, we obtain for any $k\geq1$ a system of the form
+\[
+ W'=\left(D/\varepsilon+\operatorname{diag} B+\varepsilon D_2
+ +\varepsilon^k C_k\right) W
+\]
+in the final variables. Here $D_2$ is diagonal, $D_2,C_k$ are uniformly bounded by an integrable exponential, and every change after $V$ tends to the identity at both ends.
+
+For the diagonal equation integrate the right-going and forward decaying components from $-\infty$, and the left-going and backward decaying components from $+\infty$. In each direction the diagonal propagator is uniformly bounded, since the large diagonal term has real part of the favorable sign or zero, and the remaining diagonal terms have bounded integrals in absolute value. Start with the diagonal solution with the prescribed incident wave. Variation of constants for $\varepsilon^k C_k W$ gives an integral operator of norm $O(\varepsilon^k)$ on bounded functions. Thus the exact solution differs from the diagonal one by $O(\varepsilon^k)$, also in its outgoing amplitudes. Taking $k=2n$ proves the reflection estimate.
+
+Finally each diagonal entry of $B$ has the form $f(H,\varepsilon)H'$ since $u=aU/H$. Its integral vanishes because the endpoints agree. Subtracting the far exponent and integrating along the propagation direction gives
+\[
+ \pm\frac1\varepsilon\int_{\mathbb R}
+ (\lambda_\pm(x)-\lambda_\pm(\infty))\,dx
+ =i I_1/\varepsilon\mp iI_2+O(\varepsilon).
+\]
+Indeed the subtracted Taylor remainder is bounded by a constant times $\varepsilon^2|H-a|$ by smoothness in $H$. This gives the asserted transmission phases.
+\end{proof}
+\subsection*{A different limit at low frequency}
+
+The small frequency expansion was for a fixed wave. What if we let the height of the crest increase as we decrease the frequency? The coefficient of $i\Omega$ in the flux reflection amplitude grows as $2\sqrt3/b^2$, where $\Omega=\omega\ell/c$. This suggests an experiment in which we keep the product of frequency and squared crest height fixed, in dimensionless units.
+
+A related scaling occurs in Takahashi \cite[preprint, formula (3.10)]{Tak}, where the excitation energy and the momentum derivative go to zero at a fixed ratio near a critical dark soliton. Here $P_U$ diverges, and the geometric scale is set by the increasing crest height. The limiting reflected fraction has the same rational dependence after rescaling.
+
+\begin{thm}\label{tall}
+Take $b=3m^2-2\downarrow0$, put $\Omega=b^2\xi$ and use the incoming and outgoing phase conventions above. Then, uniformly on compact subintervals of $0<\xi<\infty$,
+\[
+ r_\pm\longrightarrow\frac{2\sqrt3\,i\xi}{1-2\sqrt3\,i\xi},
+ \qquad T_\pm\longrightarrow\frac{1}{1-2\sqrt3\,i\xi}.
+\]
+In particular the supremum of the reflected energy fraction over frequencies tends to $1$, although every pulse has the same zero frequency phase integral.
+\end{thm}
+
+\begin{proof}
+Use $a=c=\tau=1$ as units, so $\alpha=1/3$, $L=\sqrt3$, $U=m$ and $\omega=\Omega$. By spatial reflection it suffices to treat incidence from the left with either sign of $m$. Take any sequence for which $\xi$ tends to a strictly positive finite limit and the sign of $m$ is fixed. Write $\lambda=i\xi$, $\gamma=b^2\lambda$ and $m_0=\lim m$, so $m_0^2=2/3$. In limiting equations $\lambda$ denotes its limit.
+
+Normalize the incident height to $1/(1+m)$, so its current and Bernoulli perturbations both tend to $1$. Set
+\[
+ A=\gamma\eta,\qquad p=m/H^2,\qquad V=H^{-4}-m^2 H^{-3}.
+\]
+In the original coordinate the equations are
+\[
+ -A''+VA=\gamma(e-pj),\qquad j'=A,\qquad
+ e'=\gamma j/H-pA .
+\]
+In particular $H'$ solves the homogeneous scalar equation on the left. We will match the exterior solution to a polynomial on the middle part of the wave.
+
+\smallskip
+\noindent\emph{The two exterior regions.}
+Use the two points $H=2$ as the origins of the exterior half-lines. On each such half-line the profiles, with the origin shifted, converge exponentially to their far states with uniform bounds on the tails. Indeed
+\[
+ |H'|=(H-1)\sqrt{1-bH}/(LH)
+\]
+there, with the factor multiplying $H-1$ bounded above and below by positive constants. The analytic basis construction in the scattering section applies uniformly near zero to the variables $(A,A',j,e)$. To see this directly, at infinity the acoustic columns have limits $(0,0,m\pm1,\pm(m\pm1))^t$ for unit height, while the two fast columns can be normalized to have first component $1$. The four columns remain independent. The gaps used to choose the exponential weight stay separated from its boundary, and continuation to $H=2$ is over a uniformly bounded distance from a fixed small tail height.
+
+At $\gamma=0$ the two acoustic columns can be taken to be constant in these variables, since their first two entries vanish. In the contraction construction the corresponding constant vectors already solve the equation. The decaying column can be chosen at zero to be exactly
+\[
+ (H',H'',H-1,u-m)^t.
+\]
+It solves the displayed system, decays at the exterior end and has $|H'|$ bounded below at $H=2$. This normalization extends analytically with uniform bounds by fixing its first entry there. Denote the two decaying coefficients by $C_l,C_r$.
+
+We do not assume these coefficients are bounded. Divide the entire solution, including all amplitudes, by $1+|C_l|+|C_r|$, retaining the same letters for the divided quantities. Denote the divided incident factor by $d_0$. By unitarity the exterior acoustic amplitudes are bounded. Pass to convergent subsequences for all these coefficients. Write $j_i,e_i$ for the values of the acoustic part at an exterior origin, calculated with the far plane waves alone, for $i=l,r$. At $H=2$ the uniform tail construction gives
+\[
+ (A,A',j,e)=(0,0,j_i,e_i)+C_i(H',H'',H-1,u-m)+O(b^2).
+\]
+The two origins are at distance $O(1/b)$ from the crest, by the explicit profile. Hence the acoustic factors $e^{ikx}$ there tend to $1$. Denoting the limits of the divided reflected and transmitted flux amplitudes by $r,t$, we obtain
+\[
+ j_l\to d_0-r,\quad e_l\to d_0+r,\qquad j_r\to t,\quad e_r\to t .
+\]
+Here and in the remaining limit formulas the symbols $C_i,d_0$ on the right denote subsequential limits.
+
+\smallskip
+\noindent\emph{Passage to the interior.}
+On each side continue to $H=B=b^{-3/4}$. In $2\leq H\leq B$, $|H'|$ stays bounded above and below. For the Wronskian $W_1=H'A'-H''A$ we have
+\[
+ W_1'=-\gamma H'(e-pj),\qquad (A/H')'=W_1/(H')^2.
+\]
+If $M_1$ is the supremum of $|A|$ on this piece, then $|j|\leq C(1+M_1)H$ by integration and $|e|\leq C(1+M_1)$ by the last equation for $e$. Here we used the integrability of $H^{-2}\,dH$ and $b^2 B=o(1)$. Since $W_1=O(b^2)$ at $H=2$, we get
+\[
+ |W_1|\leq C b^2 H(1+M_1),\qquad
+ |A/H'-C_i|\leq C b^2 H^2(1+M_1)
+\]
+with the divided coefficients before taking limits. As $b^2B^2=o(1)$ these estimates bound $M_1$ uniformly. They also give $e=e_i+C_i(u-m)+o(1)$ throughout, by integrating $e'$ and using $u'=-pH'$.
+
+Use now $X=bx$, $J_1=bj$ and $w=2L$. The points at $H=B$ tend in $X$ to $-w,w$, by the explicit parametrization. There $H'\to\pm1/L$ on the left and right respectively, and $H''/b\to-1/(2L^2)$ by the profile equation. Thus the limiting boundary data are
+\[
+ J_1(\pm w)=0,\quad A(-w)=C_l/L,\quad A(w)=-C_r/L,
+ \qquad A_X(\pm w)=\pm A(\pm w)/w.
+\]
+For the derivative we used $W_1/b=O(bB)=o(1)$. The limiting values of $e$ are $e_i-m_0 C_i$ at the corresponding ends.
+
+\smallskip
+\noindent\emph{The middle part.}
+Here $H\geq B$ and the rescaled equations are
+\[
+ A_{XX}=(V/b^2)A-\lambda(e-pJ_1/b),\qquad
+ (J_1)_X=A,\qquad e_X=\lambda J_1/H-pA/b.
+\]
+Since $B^{-3}/b^2$ and $B^{-2}/b$ tend to zero, the coefficients converge uniformly on the bounded moving intervals. Continuous dependence, or integration followed by Gronwall's inequality, gives convergence to
+\[
+ A_{XX}=-\lambda e_0,\qquad (J_1)_X=A,\qquad e=e_0
+\]
+for a constant $e_0$. The endpoint derivative conditions imply $A=c_1 X-\lambda e_0(X^2+w^2)/2$. Its integral is zero since $J_1$ vanishes at both ends. Hence $e_0=0$, $C_l=C_r=C_0$ and
+\[
+ e_l,e_r\to m_0 C_0,\qquad J_1=C_0(1-X^2/w^2)
+\]
+in the limit. In particular $t=d_0+r=m_0 C_0$.
+
+\smallskip
+\noindent\emph{The current jump.}
+One more relation is needed because the rescaling has lost the order one part of $j$. For any finite $b$ the constraint from the low frequency calculation gives $\int (SY)^t Z\,dx=0$. Moreover
+\[
+ (e+m j)'=\gamma j-\gamma (SY)^t Z .
+\]
+Integrate between the two points $H=2$. The integral of the last term tends to zero. Indeed its full line integral vanishes, and on the two exterior half-lines $\gamma Z$ tends, in the shifted coordinates, to the translation column $C_0 Q'$ of the limiting edge. The products with $SY$ are dominated by a uniform exponential. Their limiting integrals cancel since $(SY)^tQ'=(Y_1Y_2)'$ and the two boundary states at $H=2$ agree.
+
+The contributions of the two intermediate pieces to $\gamma\int j\,dx$ are $O(b^2 B^2)$. The middle contributes $\lambda\int_{-w}^w J_1\,dX=8L\lambda C_0/3$ in the limit. At $H=2$ the translation terms in the difference of $e+mj$ cancel as well. This gives
+\[
+ 2m_0r=\frac{8L}3\lambda C_0,\qquad
+ r=2\sqrt3\,\lambda t,\qquad t=d_0+r.
+\]
+If $d_0=0$ then $r=t=C_0=0$, contradicting $d_0+|C_l|+|C_r|=1$. Undoing the division proves both limits. The sequential argument gives the claimed compact uniformity. Finally the limiting reflected fraction is $12\xi^2/(1+12\xi^2)$. Taking $\xi$ arbitrarily large after the first limit, and using unitarity, proves the supremum assertion.
+\end{proof}
+
+This limit is useful for distinguishing the frozen phase from scattering. Even with the phase held exactly fixed, the reflected fraction can approach any value between $0$ and $1$. The very tall waves are a mathematical limit of the film equations. Their crests need not be accessible in a laboratory film.
+
+\section{Transmission and height measurements}
+
+There remains a question which neither limit answers. Is it possible to transmit perfectly at some strictly positive frequency? A complex reflection amplitude could miss zero by an arbitrarily small amount. Here there is a symmetry which makes it possible to look for a change of sign.
+
+\begin{prop}
+For a centered pulse, let $\mathcal S$ send incoming flux amplitudes on the left and right to outgoing amplitudes in the same order. Then
+\[
+ \mathcal S=\begin{pmatrix}r&T_-\\ T_+&r\end{pmatrix},\qquad
+ r/\sqrt{\det\mathcal S}\in\mathbb R
+\]
+for either choice of the square root. In particular one can look for reflection zeros by following a single real function.
+\end{prop}
+\begin{proof}
+Both $H$ and $u$ are even. For real $\omega$, $Z(x)\mapsto\overline{Z(-x)}$ takes solutions to solutions. It preserves the direction of each far wave and exchanges the ends, thus interchanging incoming data with the complex conjugate of the outgoing data in reversed order. If $S$ denotes the exchange matrix this gives $\mathcal S S\overline{\mathcal S}=S$. By unitarity, $\mathcal S S=S\mathcal S^t$. The diagonal entries of $\mathcal S$ therefore agree. Comparing its inverse with its adjoint gives $\bar r=r/\det\mathcal S$, as claimed.
+\end{proof}
+
+We describe a numerical calculation, with $\ell$ and $\ell/c$ as units of length and time. The dimensionless parameters are $a=c=\tau=1$ and $m=\sqrt s$. We use the exact parametrization of Theorem \ref{sol}, taking $-16\leq z\leq16$. Our unknowns at each mesh point are the four entries of $(\eta,\eta',j,e)^t$, where the prime is still a spatial derivative. Multiplication of the matrix by $dx/dz$ gives the system in $z$.
+
+For each of $24$ steps per unit of $z$ we form a local transfer matrix by a four-stage Gauss collocation rule. We solve all matching equations together by a banded linear solve. This avoids multiplying a long sequence of transfer matrices containing growing exponentials. At each end we decompose in the four plane waves, set the incident coefficient and discard the mode growing towards that infinity. Both incidence directions use the same matrix.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$\Omega$ & $Re\,R_+$ & $Im\,R_+$ & ${\cal R}$\\
+\midrule
+$0.0001$&0.00033239&0.021441&$3.18933\cdot10^{-7}$\\
+$0.001$ &0.032371&0.20809&$3.12157\cdot10^{-5}$\\
+$0.01$ &0.74051&0.30165&$9.54123\cdot10^{-4}$\\
+$0.03$ &0.33315&$-0.16727$&$7.01689\cdot10^{-4}$\\
+$0.1$ &0.0085520&$-0.024464$&$1.63945\cdot10^{-5}$\\
+$0.3$ &0.000021401&0.00037992&$1.54083\cdot10^{-8}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here $s=0.9$. The distinction between height and energy is substantial. At $\Omega=0.01$ the reflected height amplitude has modulus about $0.80$, whereas less than one part in a thousand of the incident energy is reflected. The upstream wave moves very slowly. Across the six rows the largest change of a flux matrix entry on doubling the mesh density was below $6\cdot10^{-11}$, and on increasing the cutoff from $16$ to $18$ it was below $5\cdot10^{-12}$. The largest entry of $\mathcal S^*\mathcal S-I$ in absolute value was below $10^{-12}$.
+
+Here are three reflection curves on logarithmic axes, plotted at $81$ equally spaced values of $\log_{10}\Omega$ each. The lines join successive samples.
+
+\begin{center}
+\begin{tikzpicture}[x=5.1cm,y=.82cm,font=\small]
+\foreach \y in {-5,-4,...,0}{
+ \draw[black!14] (-3,\y)--(-1,\y);
+ \node[left] at (-3,\y) {$10^{\y}$};}
+\foreach \x in {-3,-2,-1}{
+ \draw[black!14] (\x,-5)--(\x,0);
+ \node[below] at (\x,-5) {$10^{\x}$};}
+\draw[->] (-3,-5)--(-.89,-5) node[right] {$\Omega$};
+\draw[->] (-3,-5)--(-3,.26) node[above] {${\cal R}$};
+\draw[thick,blue!70!black] plot coordinates {(-3.000,-2.512700) (-2.975,-2.463116) (-2.950,-2.413582) (-2.925,-2.364104) (-2.900,-2.314690) (-2.875,-2.265347) (-2.850,-2.216082) (-2.825,-2.166907) (-2.800,-2.117830) (-2.775,-2.068865) (-2.750,-2.020024) (-2.725,-1.971321) (-2.700,-1.922773) (-2.675,-1.874399) (-2.650,-1.826217) (-2.625,-1.778251) (-2.600,-1.730524) (-2.575,-1.683065) (-2.550,-1.635903) (-2.525,-1.589072) (-2.500,-1.542607) (-2.475,-1.496550) (-2.450,-1.450943) (-2.425,-1.405835) (-2.400,-1.361277) (-2.375,-1.317327) (-2.350,-1.274044) (-2.325,-1.231496) (-2.300,-1.189752) (-2.275,-1.148889) (-2.250,-1.108985) (-2.225,-1.070127) (-2.200,-1.032403) (-2.175,-0.995907) (-2.150,-0.960738) (-2.125,-0.926996) (-2.100,-0.894788) (-2.075,-0.864223) (-2.050,-0.835413) (-2.025,-0.808475) (-2.000,-0.783530) (-1.975,-0.760704) (-1.950,-0.740131) (-1.925,-0.721955) (-1.900,-0.706331) (-1.875,-0.693432) (-1.850,-0.683453) (-1.825,-0.676621) (-1.800,-0.673198) (-1.775,-0.673499) (-1.750,-0.677906) (-1.725,-0.686881) (-1.700,-0.700994) (-1.675,-0.720953) (-1.650,-0.747640) (-1.625,-0.782163) (-1.600,-0.825927) (-1.575,-0.880729) (-1.550,-0.948908) (-1.525,-1.033568) (-1.500,-1.138976) (-1.475,-1.271275) (-1.450,-1.439955) (-1.425,-1.661263) (-1.400,-1.967689) (-1.375,-2.443985) (-1.350,-3.513407) (-1.325,-3.301011) (-1.300,-2.466425) (-1.275,-2.094221) (-1.250,-1.876128) (-1.225,-1.741574) (-1.200,-1.663638) (-1.175,-1.630198) (-1.150,-1.636044) (-1.125,-1.680236) (-1.100,-1.765416) (-1.075,-1.898436) (-1.050,-2.092924) (-1.025,-2.376951) (-1.000,-2.820927)};
+\draw[thick,teal!85!black] plot coordinates {(-3.000,-3.354173) (-2.975,-3.304421) (-2.950,-3.254699) (-2.925,-3.205011) (-2.900,-3.155360) (-2.875,-3.105752) (-2.850,-3.056192) (-2.825,-3.006685) (-2.800,-2.957237) (-2.775,-2.907857) (-2.750,-2.858551) (-2.725,-2.809329) (-2.700,-2.760201) (-2.675,-2.711178) (-2.650,-2.662273) (-2.625,-2.613499) (-2.600,-2.564871) (-2.575,-2.516408) (-2.550,-2.468128) (-2.525,-2.420053) (-2.500,-2.372205) (-2.475,-2.324612) (-2.450,-2.277302) (-2.425,-2.230308) (-2.400,-2.183663) (-2.375,-2.137409) (-2.350,-2.091586) (-2.325,-2.046241) (-2.300,-2.001427) (-2.275,-1.957198) (-2.250,-1.913614) (-2.225,-1.870742) (-2.200,-1.828651) (-2.175,-1.787418) (-2.150,-1.747123) (-2.125,-1.707853) (-2.100,-1.669699) (-2.075,-1.632757) (-2.050,-1.597128) (-2.025,-1.562919) (-2.000,-1.530237) (-1.975,-1.499197) (-1.950,-1.469914) (-1.925,-1.442507) (-1.900,-1.417098) (-1.875,-1.393811) (-1.850,-1.372770) (-1.825,-1.354107) (-1.800,-1.337951) (-1.775,-1.324440) (-1.750,-1.313716) (-1.725,-1.305928) (-1.700,-1.301235) (-1.675,-1.299811) (-1.650,-1.301844) (-1.625,-1.307545) (-1.600,-1.317149) (-1.575,-1.330925) (-1.550,-1.349180) (-1.525,-1.372269) (-1.500,-1.400608) (-1.475,-1.434680) (-1.450,-1.475061) (-1.425,-1.522435) (-1.400,-1.577627) (-1.375,-1.641643) (-1.350,-1.715734) (-1.325,-1.801479) (-1.300,-1.900928) (-1.275,-2.016823) (-1.250,-2.152991) (-1.225,-2.315049) (-1.200,-2.511840) (-1.175,-2.758695) (-1.150,-3.086331) (-1.125,-3.573664) (-1.100,-4.588420) (-1.075,-4.611249) (-1.050,-3.734666) (-1.025,-3.369740) (-1.000,-3.166280)};
+\draw[thick,red!75!black] plot coordinates {(-3.000,-4.505627) (-2.975,-4.456763) (-2.950,-4.408034) (-2.925,-4.359455) (-2.900,-4.311045) (-2.875,-4.262822) (-2.850,-4.214807) (-2.825,-4.167024) (-2.800,-4.119498) (-2.775,-4.072258) (-2.750,-4.025334) (-2.725,-3.978760) (-2.700,-3.932574) (-2.675,-3.886813) (-2.650,-3.841523) (-2.625,-3.796749) (-2.600,-3.752541) (-2.575,-3.708951) (-2.550,-3.666037) (-2.525,-3.623858) (-2.500,-3.582476) (-2.475,-3.541955) (-2.450,-3.502362) (-2.425,-3.463765) (-2.400,-3.426234) (-2.375,-3.389839) (-2.350,-3.354647) (-2.325,-3.320728) (-2.300,-3.288147) (-2.275,-3.256967) (-2.250,-3.227249) (-2.225,-3.199048) (-2.200,-3.172416) (-2.175,-3.147399) (-2.150,-3.124039) (-2.125,-3.102372) (-2.100,-3.082430) (-2.075,-3.064240) (-2.050,-3.047825) (-2.025,-3.033205) (-2.000,-3.020396) (-1.975,-3.009413) (-1.950,-3.000270) (-1.925,-2.992982) (-1.900,-2.987561) (-1.875,-2.984025) (-1.850,-2.982391) (-1.825,-2.982682) (-1.800,-2.984921) (-1.775,-2.989140) (-1.750,-2.995373) (-1.725,-3.003663) (-1.700,-3.014056) (-1.675,-3.026609) (-1.650,-3.041383) (-1.625,-3.058451) (-1.600,-3.077893) (-1.575,-3.099800) (-1.550,-3.124272) (-1.525,-3.151424) (-1.500,-3.181380) (-1.475,-3.214281) (-1.450,-3.250281) (-1.425,-3.289551) (-1.400,-3.332283) (-1.375,-3.378688) (-1.350,-3.429000) (-1.325,-3.483483) (-1.300,-3.542430) (-1.275,-3.606169) (-1.250,-3.675071) (-1.225,-3.749557) (-1.200,-3.830105) (-1.175,-3.917268) (-1.150,-4.011684) (-1.125,-4.114103) (-1.100,-4.225415) (-1.075,-4.346692) (-1.050,-4.479252) (-1.025,-4.624745) (-1.000,-4.785301)};
+\foreach \x/\col/\lab in {-2.7/blue!70!black/0.75,-2.05/teal!85!black/0.80,-1.4/red!75!black/0.90}{
+ \draw[thick,\col] (\x-.105,.45)--(\x-.015,.45);
+ \node[right] at (\x,.45) {$s=\lab$};}
+\end{tikzpicture}
+\end{center}
+
+To resolve the narrow dips, choose a continuous square root of the determinant near each dip. A scalar root search with the preceding proposition gives the following candidates.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$s$&Search interval&$\Omega$&Computed $|r|$\\
+\midrule
+$0.75$ & $[0.044,0.048]$ & $0.04578621123$ & $<10^{-13}$\\
+$0.80$ & $[0.080,0.084]$ & $0.08170576119$ & $<10^{-13}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The displayed digits of both frequencies persist with $48$ steps per unit and cutoff $18$. The residuals and mesh comparisons are floating point diagnostics. They do not certify a zero of the differential equation.
+
+\subsection*{Proof of perfect transmission}
+
+We now prove perfect transmission at the two dips and at $13$ further places. The calculation uses neither a truncation of the real line nor a choice of phase for the square root of the scattering determinant. We keep the preceding dimensionless units.
+
+\begin{thm}\label{perfect}
+For each of the $3$ values of $s$ below there are at least $5$ distinct positive frequencies of perfect transmission. More precisely, for $m=\sqrt{s}$ each entry is the center of an open interval of radius $10^{-12}$ containing such a frequency.
+\begin{center}
+\begin{tabular}{crrr}
+\toprule
+$j$ & $s=3/4$ & $s=4/5$ & $s=9/10$\\
+\midrule
+$1$&$0.045786211226$&$0.081705761195$&$0.162869819192$\\
+$2$&$0.109611071765$&$0.198405560120$&$0.394870198870$\\
+$3$&$0.193863864389$&$0.347424458344$&$0.680031474934$\\
+$4$&$0.298445678836$&$0.530283354946$&$1.026920075192$\\
+$5$&$0.423271443175$&$0.748514723059$&$1.444429735507$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each column the conclusion holds simultaneously in all $5$ intervals for $s$ in some neighborhood of the displayed value.
+\end{thm}
+
+\begin{proof}
+We give a computer assisted proof. First we describe a real determinant and its sign. Write $Y=(\eta,\eta_x,j,e)^t$ and $J_0=\operatorname{diag}(1,-1,1,1)$. At the crest let $p,d_1$ be the values of the right-going and decaying columns constructed at $+\infty$. Put
+\[
+ {\cal D}=\operatorname{Im}\det[p,d_1,J_0\bar p,J_0\bar d_1].
+\]
+The determinant inside the imaginary part is purely imaginary, since conjugation interchanges two blocks of size $2$ and multiplies by $\det J_0=-1$. By reflection and conjugation the last two columns describe the right-going and decaying modes at $-\infty$. Its vanishing is equivalent to an intersection of the two spaces. A nonzero solution in the intersection has nonzero incident amplitude, by uniqueness in the scattering problem, and has zero reflection. Conversely any such transmission gives an intersection.
+
+The sign is intrinsic. A change of basis in the first space, with the corresponding change in the second, multiplies the determinant by the absolute square of a nonzero determinant. The local analytic bases of Section 7 therefore give a continuous choice of sign wherever the determinant does not vanish. Opposite endpoint signs imply at least one zero. The same construction is continuous in $s$, by the uniform tail estimates on a small compact parameter neighborhood. Thus strict endpoint signs give the last assertion as well.
+
+\smallskip
+\noindent\emph{The two series.}
+Recall $d=(1-b)/b$ and set
+\[
+ \delta=\sqrt{1-s},\quad
+ \rho=1+2d-2\sqrt{d(d+1)},\quad
+ v=\frac{e^{-2z}}{\rho+e^{-2z}},\quad v_c=\frac1{1+\rho}.
+\]
+Thus $0<\rho<1$ and the half profile from infinity to the crest corresponds to $0<v\leq v_c<1$. Put $D=1-(1-\rho)v$ and $B=1-(1-\rho^2)v$. The identities $(1-\rho)^2=4d\rho$ and $dx/dz=2H/\delta$ give $H=B/D^2$ and
+\[
+ vY_v=C(v)Y,\qquad
+ C(v)=\frac{-1}{\delta(1-v)}
+ \begin{pmatrix}
+ 0&H&0&0\\
+ H^{-3}-sH^{-2}&0&m/H&-H\\
+ i\Omega H&0&0&0\\
+ -i\Omega m/H&0&i\Omega&0
+ \end{pmatrix}.
+\]
+In particular $C$ is analytic in the open unit disk. The change to $v$ moves the nearest pole arising from a complex zero of $H$ outside the interval of summation.
+
+For a root $k$ of $k^4+(1-s)k^2+2m\Omega k-\Omega^2=0$, take
+\[
+ \lambda=-ik/\delta,\qquad y_0=(1,ik,\Omega/k,(\Omega/k)(\Omega/k-m))^t.
+\]
+These are the eigenvalues and eigenvectors of $C(0)$. We use the positive real root and the root with positive imaginary part. The corresponding solutions are $v^\lambda y(v)$ with $y(v)=\sum_{n\geq0}y_n v^n$. We can drop the factors $v_c^\lambda$ at the crest since the sign is independent of the normalization.
+
+Put $Q=(1-v)D^2 B^3$ and $P=QC$. These polynomials have degrees at most $8$, with $Q(0)=1$. Denote their coefficients by subscripts, using zeros above their degrees. Equating coefficients gives the recurrence
+\[
+ ((n+\lambda)I-C(0))y_n
+ =\sum_{j=1}^{\min(8,n)}\big(P_j-(n-j+\lambda)Q_j I\big)y_{n-j}.
+\]
+For $1\leq n\leq N$ the computation checks invertibility using the four eigenvalues. The estimate below implies it for every $n>N$. Thus the Frobenius expansion is well defined. We give the convergence estimate explicitly.
+
+\smallskip
+\noindent\emph{Enclosing the remainder.}
+For a scalar series take the sum of absolute coefficients weighted by $v_c^n$. For vectors take the maximum of these norms, for matrices the maximum row sum of the scalar norms. Write $h_0=1/D(v_c)+\rho(1-\rho)v_c/D(v_c)^2$ and
+\[
+ g_0=1+(1-\rho)^2v_c+\frac{\rho^2(1-\rho)^2v_c^2}{B(v_c)}.
+\]
+These bound the scalar norms of $H$ and $1/H$, respectively. Indeed the coefficient of $v^n$ in $H$ is $(1-\rho)^n(1-n\rho)$, and
+\[
+ 1/H=1-(1-\rho)^2 v+\rho^2(1-\rho)^2v^2/B.
+\]
+Thus $\|C\|$ is bounded above by
+\[
+ C_*=\frac{h_0+g_0^3+sg_0^2+mg_0+\Omega(h_0+mg_0+1)}{\delta(1-v_c)}.
+\]
+Also $\|1/Q\|=1/Q(v_c)$ since its Taylor coefficients are $\geq0$.
+
+Write $y^{[N]}$ for the partial sum and $R=(P-Q(\lambda+v\partial_v))y^{[N]}$. Only the coefficients of orders $N+1$ through $N+8$ can be nonzero. On series supported above order $N$ the inverse of $v\partial_v$ has norm at most $1/(N+1)$. Applying it to the equation for the tail gives a contraction when $N+1>|\lambda|+C_*$. The fixed point yields a convergent solution, with
+\[
+ \|y-y^{[N]}\|\leq
+ \frac{\sum_{n=N+1}^{N+8}v_c^n \sum_j |(R_n)_j|}
+ {Q(v_c)(N+1-|\lambda|-C_*)}.
+\]
+Thus we can enclose every entry at the crest, including the contribution of the infinite tail.
+
+\smallskip
+\noindent\emph{Arithmetic.}
+The accompanying program \texttt{certify.py} uses real and complex balls in FLINT through \texttt{python-flint} 0.9.0. It isolates the $4$ polynomial roots, uses the eigenvector matrix for the recurrence and adds the tail bound to each component before taking the determinant. All inputs in the theorem are exact decimals or fractions. With $N=1260$ and $9400$ bits of working precision the program verifies
+\[
+ \operatorname{sign}{\cal D}(\Omega_j-10^{-12})=(-1)^j,\qquad
+ \operatorname{sign}{\cal D}(\Omega_j+10^{-12})=(-1)^{j+1}
+\]
+in each column, where $\Omega_j$ denotes the tabulated midpoint. At all $30$ endpoints it checks $|{\cal D}|>10^{-14}$ and both series tail bounds below $10^{-23}$. The intervals in a column are disjoint. The strict signs persist simultaneously by continuity and finiteness.
+\end{proof}
+
+\subsection*{How many frequencies are there?}
+
+Claude found the additional sign changes and proposed a spacing law from the complex zeros of the continued height. We describe the calculation since it suggests a substantially sharper question than existence of a single zero. The following phase calculation is exact. Its application to the reflection amplitude is conjectural.
+
+Put $y=\sqrt\Omega$, $\delta=\sqrt{1-s}$ and $u_0=\operatorname{arsinh}\sqrt d$, where $d=(1-b)/b$. The leading oscillatory wave numbers in Theorem 10.1 in the present units are $\pm y H^{-1/4}$. Since $dx/dz=2H/\delta$, the difference of the phases is $y$ times
+\[
+ {\cal I}(z)=\frac4\delta\int_0^z(1+d/\cosh^2 t)^{3/4}\,dt .
+\]
+Use the branch positive on the real axis. The first pair of zeros of $H$ in the upper half-plane is at $z_\pm=\pm u_0+i\pi/2$. Approaching from inside the strip we obtain
+\[
+ {\cal I}(z_\pm)=\pm B+iA,\qquad A=\frac{2\pi}{\delta},
+\]
+where
+\[
+ B=\frac4\delta\left[u_0+
+  \int_0^\infty\left(\left(1+\frac d{\cosh^2 t}\right)^{3/4}-1\right)dt
+ -\int_{u_0}^\infty\left(\left(1-\frac d{\sinh^2 t}\right)^{3/4}-1\right)dt\right].
+\]
+Indeed, go along the real axis to $R>u_0$, vertically to $R+i\pi/2$, and back along the upper edge to $z_+$. The vertical integral before multiplication by $4/\delta$ tends to $i\pi/2$. Subtracting $1$ on the horizontal segments gives the stated real part. Reflection gives the other endpoint. This deformation stays to the right of the pole at $i\pi/2$ for the right endpoint.
+
+Contributions with these two phases would have the same exponential factor $e^{-Ay}$ and opposite oscillations. Their relative coefficient and the role of other singularities require a connection argument in the complex plane. The real axis error estimate in Theorem 10.1 is much too large to justify this step.
+
+\begin{conjecture}
+For each fixed $2/3<s<1$ there is an infinite sequence of distinct perfect transmission frequencies with
+\[
+ B\sqrt{\Omega_n}=(n+1/2)\pi+o(1)
+\]
+as $n$ runs over all sufficiently large positive integers.
+\end{conjecture}
+
+To see the oscillations we remove the predicted exponential decay. Here is $e^{Ay}r/\sqrt{\det\mathcal S}$ as a function of $y$, with the square root chosen continuously to make the first sample positive. Each row has its own zero line. We used $481$ points from $0.01$ to $1.21$ with $32$ steps per unit of $z$ and cutoff $18$. The dots mark the square roots of the interval midpoints from Theorem 11.2.
+
+\begin{center}
+\begin{tikzpicture}[x=10.1cm,y=.047cm,font=\small]
+\foreach \x in {0,0.2,0.4,0.6,0.8,1,1.2}{
+ \draw[black!14] (\x,-98)--(\x,20);
+ \node[below] at (\x,-98) {$\x$};}
+\node[right] at (1.238,-98) {$y$};
+\begin{scope}[yshift=0.000cm]
+\draw[black!55] (0,0)--(1.21,0);
+\draw[black!55] (0,-17)--(0,17);
+\foreach \tick in {-15,15}{
+ \draw[black!50] (-.006,\tick)--(.006,\tick);
+ \node[left] at (0,\tick) {\scriptsize $\tick$};}
+\draw[blue!70!black,thick] plot coordinates {(0.0100,0.006308) (0.0125,0.010171) (0.0150,0.015112) (0.0175,0.021222) (0.0200,0.028595) (0.0225,0.037332) (0.0250,0.047534) (0.0275,0.059310) (0.0300,0.072768) (0.0325,0.088021) (0.0350,0.105183) (0.0375,0.124368) (0.0400,0.145688) (0.0425,0.169255) (0.0450,0.195176) (0.0475,0.223552) (0.0500,0.254479) (0.0525,0.288041) (0.0550,0.324313) (0.0575,0.363356) (0.0600,0.405218) (0.0625,0.449930) (0.0650,0.497503) (0.0675,0.547933) (0.0700,0.601194) (0.0725,0.657240) (0.0750,0.716006) (0.0775,0.777406) (0.0800,0.841335) (0.0825,0.907668) (0.0850,0.976264) (0.0875,1.046966) (0.0900,1.119600) (0.0925,1.193981) (0.0950,1.269910) (0.0975,1.347177) (0.1000,1.425561) (0.1025,1.504831) (0.1050,1.584747) (0.1075,1.665060) (0.1100,1.745506) (0.1125,1.825815) (0.1150,1.905701) (0.1175,1.984866) (0.1200,2.062994) (0.1225,2.139753) (0.1250,2.214792) (0.1275,2.287740) (0.1300,2.358199) (0.1325,2.425750) (0.1350,2.489947) (0.1375,2.550316) (0.1400,2.606357) (0.1425,2.657542) (0.1450,2.703315) (0.1475,2.743096) (0.1500,2.776284) (0.1525,2.802258) (0.1550,2.820383) (0.1575,2.830019) (0.1600,2.830523) (0.1625,2.821263) (0.1650,2.801626) (0.1675,2.771029) (0.1700,2.728929) (0.1725,2.674839) (0.1750,2.608338) (0.1775,2.529085) (0.1800,2.436827) (0.1825,2.331414) (0.1850,2.212805) (0.1875,2.081072) (0.1900,1.936410) (0.1925,1.779132) (0.1950,1.609671) (0.1975,1.428575) (0.2000,1.236502) (0.2025,1.034208) (0.2050,0.822538) (0.2075,0.602417) (0.2100,0.374835) (0.2125,0.140836) (0.2150,-0.098496) (0.2175,-0.342041) (0.2200,-0.588664) (0.2225,-0.837211) (0.2250,-1.086527) (0.2275,-1.335454) (0.2300,-1.582839) (0.2325,-1.827537) (0.2350,-2.068410) (0.2375,-2.304334) (0.2400,-2.534193) (0.2425,-2.756886) (0.2450,-2.971322) (0.2475,-3.176423) (0.2500,-3.371126) (0.2525,-3.554380) (0.2550,-3.725155) (0.2575,-3.882438) (0.2600,-4.025239) (0.2625,-4.152598) (0.2650,-4.263586) (0.2675,-4.357314) (0.2700,-4.432938) (0.2725,-4.489669) (0.2750,-4.526776) (0.2775,-4.543602) (0.2800,-4.539565) (0.2825,-4.514171) (0.2850,-4.467022) (0.2875,-4.397822) (0.2900,-4.306388) (0.2925,-4.192653) (0.2950,-4.056675) (0.2975,-3.898638) (0.3000,-3.718861) (0.3025,-3.517794) (0.3050,-3.296024) (0.3075,-3.054272) (0.3100,-2.793393) (0.3125,-2.514370) (0.3150,-2.218313) (0.3175,-1.906453) (0.3200,-1.580131) (0.3225,-1.240801) (0.3250,-0.890009) (0.3275,-0.529398) (0.3300,-0.160686) (0.3325,0.214332) (0.3350,0.593801) (0.3375,0.975813) (0.3400,1.358417) (0.3425,1.739630) (0.3450,2.117443) (0.3475,2.489838) (0.3500,2.854792) (0.3525,3.210287) (0.3550,3.554326) (0.3575,3.884935) (0.3600,4.200180) (0.3625,4.498173) (0.3650,4.777083) (0.3675,5.035146) (0.3700,5.270677) (0.3725,5.482079) (0.3750,5.667852) (0.3775,5.826605) (0.3800,5.957065) (0.3825,6.058087) (0.3850,6.128662) (0.3875,6.167926) (0.3900,6.175171) (0.3925,6.149847) (0.3950,6.091577) (0.3975,6.000154) (0.4000,5.875551) (0.4025,5.717927) (0.4050,5.527625) (0.4075,5.305176) (0.4100,5.051302) (0.4125,4.766911) (0.4150,4.453099) (0.4175,4.111146) (0.4200,3.742511) (0.4225,3.348825) (0.4250,2.931889) (0.4275,2.493662) (0.4300,2.036255) (0.4325,1.561917) (0.4350,1.073029) (0.4375,0.572089) (0.4400,0.061702) (0.4425,-0.455440) (0.4450,-0.976561) (0.4475,-1.498828) (0.4500,-2.019356) (0.4525,-2.535232) (0.4550,-3.043524) (0.4575,-3.541304) (0.4600,-4.025661) (0.4625,-4.493717) (0.4650,-4.942646) (0.4675,-5.369692) (0.4700,-5.772182) (0.4725,-6.147546) (0.4750,-6.493331) (0.4775,-6.807219) (0.4800,-7.087039) (0.4825,-7.330786) (0.4850,-7.536631) (0.4875,-7.702937) (0.4900,-7.828271) (0.4925,-7.911412) (0.4950,-7.951367) (0.4975,-7.947376) (0.5000,-7.898921) (0.5025,-7.805732) (0.5050,-7.667794) (0.5075,-7.485348) (0.5100,-7.258896) (0.5125,-6.989200) (0.5150,-6.677280) (0.5175,-6.324415) (0.5200,-5.932137) (0.5225,-5.502223) (0.5250,-5.036693) (0.5275,-4.537796) (0.5300,-4.008004) (0.5325,-3.449996) (0.5350,-2.866650) (0.5375,-2.261024) (0.5400,-1.636341) (0.5425,-0.995973) (0.5450,-0.343425) (0.5475,0.317690) (0.5500,0.983666) (0.5525,1.650726) (0.5550,2.315044) (0.5575,2.972767) (0.5600,3.620039) (0.5625,4.253020) (0.5650,4.867912) (0.5675,5.460982) (0.5700,6.028583) (0.5725,6.567178) (0.5750,7.073361) (0.5775,7.543880) (0.5800,7.975659) (0.5825,8.365814) (0.5850,8.711678) (0.5875,9.010813) (0.5900,9.261032) (0.5925,9.460413) (0.5950,9.607312) (0.5975,9.700378) (0.6000,9.738562) (0.6025,9.721129) (0.6050,9.647662) (0.6075,9.518071) (0.6100,9.332594) (0.6125,9.091804) (0.6150,8.796602) (0.6175,8.448220) (0.6200,8.048214) (0.6225,7.598461) (0.6250,7.101146) (0.6275,6.558756) (0.6300,5.974069) (0.6325,5.350134) (0.6350,4.690261) (0.6375,3.998001) (0.6400,3.277129) (0.6425,2.531619) (0.6450,1.765628) (0.6475,0.983467) (0.6500,0.189581) (0.6525,-0.611479) (0.6550,-1.415083) (0.6575,-2.216545) (0.6600,-3.011157) (0.6625,-3.794212) (0.6650,-4.561031) (0.6675,-5.307000) (0.6700,-6.027586) (0.6725,-6.718376) (0.6750,-7.375097) (0.6775,-7.993646) (0.6800,-8.570115) (0.6825,-9.100816) (0.6850,-9.582306) (0.6875,-10.011408) (0.6900,-10.385233) (0.6925,-10.701198) (0.6950,-10.957047) (0.6975,-11.150862) (0.7000,-11.281083) (0.7025,-11.346515) (0.7050,-11.346339) (0.7075,-11.280121) (0.7100,-11.147815) (0.7125,-10.949770) (0.7150,-10.686726) (0.7175,-10.359813) (0.7200,-9.970549) (0.7225,-9.520832) (0.7250,-9.012933) (0.7275,-8.449480) (0.7300,-7.833449) (0.7325,-7.168147) (0.7350,-6.457194) (0.7375,-5.704503) (0.7400,-4.914257) (0.7425,-4.090890) (0.7450,-3.239056) (0.7475,-2.363607) (0.7500,-1.469561) (0.7525,-0.562076) (0.7550,0.353579) (0.7575,1.272061) (0.7600,2.187980) (0.7625,3.095929) (0.7650,3.990525) (0.7675,4.866430) (0.7700,5.718393) (0.7725,6.541277) (0.7750,7.330091) (0.7775,8.080022) (0.7800,8.786463) (0.7825,9.445044) (0.7850,10.051657) (0.7875,10.602483) (0.7900,11.094016) (0.7925,11.523085) (0.7950,11.886877) (0.7975,12.182952) (0.8000,12.409262) (0.8025,12.564162) (0.8050,12.646427) (0.8075,12.655254) (0.8100,12.590275) (0.8125,12.451557) (0.8150,12.239605) (0.8175,11.955361) (0.8200,11.600198) (0.8225,11.175917) (0.8250,10.684735) (0.8275,10.129274) (0.8300,9.512549) (0.8325,8.837946) (0.8350,8.109210) (0.8375,7.330420) (0.8400,6.505965) (0.8425,5.640521) (0.8450,4.739025) (0.8475,3.806641) (0.8500,2.848738) (0.8525,1.870851) (0.8550,0.878653) (0.8575,-0.122079) (0.8600,-1.125500) (0.8625,-2.125729) (0.8650,-3.116887) (0.8675,-4.093128) (0.8700,-5.048680) (0.8725,-5.977871) (0.8750,-6.875173) (0.8775,-7.735227) (0.8800,-8.552880) (0.8825,-9.323214) (0.8850,-10.041578) (0.8875,-10.703613) (0.8900,-11.305283) (0.8925,-11.842897) (0.8950,-12.313130) (0.8975,-12.713050) (0.9000,-13.040129) (0.9025,-13.292262) (0.9050,-13.467784) (0.9075,-13.565473) (0.9100,-13.584566) (0.9125,-13.524761) (0.9150,-13.386216) (0.9175,-13.169558) (0.9200,-12.875872) (0.9225,-12.506699) (0.9250,-12.064027) (0.9275,-11.550282) (0.9300,-10.968309) (0.9325,-10.321364) (0.9350,-9.613087) (0.9375,-8.847488) (0.9400,-8.028919) (0.9425,-7.162052) (0.9450,-6.251851) (0.9475,-5.303542) (0.9500,-4.322582) (0.9525,-3.314632) (0.9550,-2.285517) (0.9575,-1.241196) (0.9600,-0.187727) (0.9625,0.868770) (0.9650,1.922148) (0.9675,2.966269) (0.9700,3.995044) (0.9725,5.002460) (0.9750,5.982627) (0.9775,6.929803) (0.9800,7.838433) (0.9825,8.703180) (0.9850,9.518959) (0.9875,10.280963) (0.9900,10.984696) (0.9925,11.625996) (0.9950,12.201061) (0.9975,12.706473) (1.0000,13.139216) (1.0025,13.496694) (1.0050,13.776751) (1.0075,13.977676) (1.0100,14.098221) (1.0125,14.137603) (1.0150,14.095513) (1.0175,13.972115) (1.0200,13.768045) (1.0225,13.484413) (1.0250,13.122787) (1.0275,12.685195) (1.0300,12.174102) (1.0325,11.592408) (1.0350,10.943419) (1.0375,10.230837) (1.0400,9.458734) (1.0425,8.631530) (1.0450,7.753964) (1.0475,6.831074) (1.0500,5.868158) (1.0525,4.870750) (1.0550,3.844586) (1.0575,2.795569) (1.0600,1.729738) (1.0625,0.653229) (1.0650,-0.427758) (1.0675,-1.506996) (1.0700,-2.578267) (1.0725,-3.635399) (1.0750,-4.672299) (1.0775,-5.682992) (1.0800,-6.661654) (1.0825,-7.602645) (1.0850,-8.500541) (1.0875,-9.350171) (1.0900,-10.146638) (1.0925,-10.885354) (1.0950,-11.562065) (1.0975,-12.172874) (1.1000,-12.714264) (1.1025,-13.183119) (1.1050,-13.576740) (1.1075,-13.892864) (1.1100,-14.129673) (1.1125,-14.285806) (1.1150,-14.360367) (1.1175,-14.352929) (1.1200,-14.263535) (1.1225,-14.092703) (1.1250,-13.841416) (1.1275,-13.511118) (1.1300,-13.103708) (1.1325,-12.621528) (1.1350,-12.067344) (1.1375,-11.444339) (1.1400,-10.756086) (1.1425,-10.006532) (1.1450,-9.199973) (1.1475,-8.341029) (1.1500,-7.434619) (1.1525,-6.485931) (1.1550,-5.500392) (1.1575,-4.483636) (1.1600,-3.441475) (1.1625,-2.379859) (1.1650,-1.304850) (1.1675,-0.222580) (1.1700,0.860781) (1.1725,1.939060) (1.1750,3.006119) (1.1775,4.055885) (1.1800,5.082392) (1.1825,6.079807) (1.1850,7.042470) (1.1875,7.964923) (1.1900,8.841940) (1.1925,9.668560) (1.1950,10.440112) (1.1975,11.152241) (1.2000,11.800937) (1.2025,12.382553) (1.2050,12.893826) (1.2075,13.331898) (1.2100,13.694327)};
+\node[right,blue!70!black] at (1.225,0) {$s=0.75$};
+\fill[black] (0.213977128,0) circle (1.7pt);
+\fill[black] (0.331075628,0) circle (1.7pt);
+\fill[black] (0.440299744,0) circle (1.7pt);
+\fill[black] (0.546301820,0) circle (1.7pt);
+\fill[black] (0.650593147,0) circle (1.7pt);
+\end{scope}
+\begin{scope}[yshift=-1.833cm]
+\draw[black!55] (0,0)--(1.21,0);
+\draw[black!55] (0,-17)--(0,17);
+\foreach \tick in {-15,15}{
+ \draw[black!50] (-.006,\tick)--(.006,\tick);
+ \node[left] at (0,\tick) {\scriptsize $\tick$};}
+\draw[teal!85!black,thick] plot coordinates {(0.0100,0.002426) (0.0125,0.003926) (0.0150,0.005856) (0.0175,0.008255) (0.0200,0.011165) (0.0225,0.014633) (0.0250,0.018705) (0.0275,0.023432) (0.0300,0.028867) (0.0325,0.035064) (0.0350,0.042082) (0.0375,0.049980) (0.0400,0.058819) (0.0425,0.068663) (0.0450,0.079576) (0.0475,0.091622) (0.0500,0.104869) (0.0525,0.119382) (0.0550,0.135224) (0.0575,0.152462) (0.0600,0.171155) (0.0625,0.191362) (0.0650,0.213140) (0.0675,0.236540) (0.0700,0.261607) (0.0725,0.288383) (0.0750,0.316902) (0.0775,0.347190) (0.0800,0.379268) (0.0825,0.413147) (0.0850,0.448831) (0.0875,0.486314) (0.0900,0.525583) (0.0925,0.566613) (0.0950,0.609375) (0.0975,0.653827) (0.1000,0.699921) (0.1025,0.747602) (0.1050,0.796805) (0.1075,0.847461) (0.1100,0.899492) (0.1125,0.952815) (0.1150,1.007341) (0.1175,1.062978) (0.1200,1.119626) (0.1225,1.177183) (0.1250,1.235542) (0.1275,1.294593) (0.1300,1.354221) (0.1325,1.414309) (0.1350,1.474735) (0.1375,1.535376) (0.1400,1.596103) (0.1425,1.656784) (0.1450,1.717287) (0.1475,1.777471) (0.1500,1.837195) (0.1525,1.896314) (0.1550,1.954678) (0.1575,2.012134) (0.1600,2.068527) (0.1625,2.123694) (0.1650,2.177473) (0.1675,2.229696) (0.1700,2.280191) (0.1725,2.328785) (0.1750,2.375299) (0.1775,2.419556) (0.1800,2.461371) (0.1825,2.500561) (0.1850,2.536940) (0.1875,2.570321) (0.1900,2.600517) (0.1925,2.627340) (0.1950,2.650603) (0.1975,2.670121) (0.2000,2.685709) (0.2025,2.697187) (0.2050,2.704376) (0.2075,2.707102) (0.2100,2.705197) (0.2125,2.698496) (0.2150,2.686842) (0.2175,2.670086) (0.2200,2.648084) (0.2225,2.620703) (0.2250,2.587818) (0.2275,2.549317) (0.2300,2.505095) (0.2325,2.455062) (0.2350,2.399138) (0.2375,2.337258) (0.2400,2.269369) (0.2425,2.195433) (0.2450,2.115428) (0.2475,2.029347) (0.2500,1.937198) (0.2525,1.839006) (0.2550,1.734815) (0.2575,1.624683) (0.2600,1.508689) (0.2625,1.386929) (0.2650,1.259518) (0.2675,1.126589) (0.2700,0.988294) (0.2725,0.844807) (0.2750,0.696317) (0.2775,0.543035) (0.2800,0.385193) (0.2825,0.223041) (0.2850,0.056847) (0.2875,-0.113099) (0.2900,-0.286488) (0.2925,-0.462993) (0.2950,-0.642268) (0.2975,-0.823948) (0.3000,-1.007650) (0.3025,-1.192973) (0.3050,-1.379501) (0.3075,-1.566799) (0.3100,-1.754418) (0.3125,-1.941893) (0.3150,-2.128747) (0.3175,-2.314486) (0.3200,-2.498608) (0.3225,-2.680598) (0.3250,-2.859932) (0.3275,-3.036077) (0.3300,-3.208493) (0.3325,-3.376635) (0.3350,-3.539953) (0.3375,-3.697895) (0.3400,-3.849908) (0.3425,-3.995440) (0.3450,-4.133943) (0.3475,-4.264871) (0.3500,-4.387687) (0.3525,-4.501862) (0.3550,-4.606876) (0.3575,-4.702223) (0.3600,-4.787412) (0.3625,-4.861969) (0.3650,-4.925436) (0.3675,-4.977380) (0.3700,-5.017389) (0.3725,-5.045075) (0.3750,-5.060080) (0.3775,-5.062073) (0.3800,-5.050755) (0.3825,-5.025861) (0.3850,-4.987157) (0.3875,-4.934451) (0.3900,-4.867586) (0.3925,-4.786444) (0.3950,-4.690952) (0.3975,-4.581077) (0.4000,-4.456829) (0.4025,-4.318266) (0.4050,-4.165489) (0.4075,-3.998649) (0.4100,-3.817941) (0.4125,-3.623611) (0.4150,-3.415951) (0.4175,-3.195304) (0.4200,-2.962058) (0.4225,-2.716655) (0.4250,-2.459579) (0.4275,-2.191366) (0.4300,-1.912596) (0.4325,-1.623899) (0.4350,-1.325945) (0.4375,-1.019452) (0.4400,-0.705177) (0.4425,-0.383922) (0.4450,-0.056523) (0.4475,0.276144) (0.4500,0.613167) (0.4525,0.953605) (0.4550,1.296485) (0.4575,1.640806) (0.4600,1.985544) (0.4625,2.329651) (0.4650,2.672062) (0.4675,3.011697) (0.4700,3.347464) (0.4725,3.678262) (0.4750,4.002983) (0.4775,4.320522) (0.4800,4.629774) (0.4825,4.929639) (0.4850,5.219029) (0.4875,5.496871) (0.4900,5.762108) (0.4925,6.013706) (0.4950,6.250656) (0.4975,6.471981) (0.5000,6.676736) (0.5025,6.864015) (0.5050,7.032952) (0.5075,7.182728) (0.5100,7.312573) (0.5125,7.421767) (0.5150,7.509650) (0.5175,7.575618) (0.5200,7.619131) (0.5225,7.639714) (0.5250,7.636960) (0.5275,7.610534) (0.5300,7.560172) (0.5325,7.485687) (0.5350,7.386969) (0.5375,7.263986) (0.5400,7.116789) (0.5425,6.945508) (0.5450,6.750355) (0.5475,6.531628) (0.5500,6.289705) (0.5525,6.025051) (0.5550,5.738210) (0.5575,5.429811) (0.5600,5.100566) (0.5625,4.751263) (0.5650,4.382773) (0.5675,3.996042) (0.5700,3.592092) (0.5725,3.172016) (0.5750,2.736977) (0.5775,2.288206) (0.5800,1.826996) (0.5825,1.354701) (0.5850,0.872729) (0.5875,0.382541) (0.5900,-0.114355) (0.5925,-0.616408) (0.5950,-1.122030) (0.5975,-1.629599) (0.6000,-2.137466) (0.6025,-2.643961) (0.6050,-3.147396) (0.6075,-3.646071) (0.6100,-4.138285) (0.6125,-4.622334) (0.6150,-5.096523) (0.6175,-5.559169) (0.6200,-6.008608) (0.6225,-6.443202) (0.6250,-6.861343) (0.6275,-7.261462) (0.6300,-7.642032) (0.6325,-8.001575) (0.6350,-8.338668) (0.6375,-8.651950) (0.6400,-8.940124) (0.6425,-9.201967) (0.6450,-9.436331) (0.6475,-9.642150) (0.6500,-9.818444) (0.6525,-9.964324) (0.6550,-10.078996) (0.6575,-10.161766) (0.6600,-10.212039) (0.6625,-10.229328) (0.6650,-10.213255) (0.6675,-10.163551) (0.6700,-10.080060) (0.6725,-9.962742) (0.6750,-9.811673) (0.6775,-9.627044) (0.6800,-9.409166) (0.6825,-9.158465) (0.6850,-8.875487) (0.6875,-8.560893) (0.6900,-8.215458) (0.6925,-7.840073) (0.6950,-7.435738) (0.6975,-7.003565) (0.7000,-6.544769) (0.7025,-6.060670) (0.7050,-5.552687) (0.7075,-5.022331) (0.7100,-4.471208) (0.7125,-3.901006) (0.7150,-3.313495) (0.7175,-2.710518) (0.7200,-2.093990) (0.7225,-1.465886) (0.7250,-0.828238) (0.7275,-0.183128) (0.7300,0.467322) (0.7325,1.120950) (0.7350,1.775571) (0.7375,2.428976) (0.7400,3.078945) (0.7425,3.723252) (0.7450,4.359675) (0.7475,4.986001) (0.7500,5.600038) (0.7525,6.199617) (0.7550,6.782608) (0.7575,7.346918) (0.7600,7.890509) (0.7625,8.411396) (0.7650,8.907661) (0.7675,9.377458) (0.7700,9.819020) (0.7725,10.230665) (0.7750,10.610805) (0.7775,10.957949) (0.7800,11.270712) (0.7825,11.547817) (0.7850,11.788104) (0.7875,11.990532) (0.7900,12.154186) (0.7925,12.278277) (0.7950,12.362151) (0.7975,12.405287) (0.8000,12.407303) (0.8025,12.367955) (0.8050,12.287142) (0.8075,12.164906) (0.8100,12.001431) (0.8125,11.797046) (0.8150,11.552222) (0.8175,11.267573) (0.8200,10.943852) (0.8225,10.581953) (0.8250,10.182905) (0.8275,9.747872) (0.8300,9.278145) (0.8325,8.775144) (0.8350,8.240410) (0.8375,7.675600) (0.8400,7.082484) (0.8425,6.462937) (0.8450,5.818933) (0.8475,5.152542) (0.8500,4.465918) (0.8525,3.761295) (0.8550,3.040980) (0.8575,2.307341) (0.8600,1.562806) (0.8625,0.809848) (0.8650,0.050979) (0.8675,-0.711256) (0.8700,-1.474293) (0.8725,-2.235552) (0.8750,-2.992451) (0.8775,-3.742414) (0.8800,-4.482875) (0.8825,-5.211296) (0.8850,-5.925168) (0.8875,-6.622023) (0.8900,-7.299442) (0.8925,-7.955067) (0.8950,-8.586604) (0.8975,-9.191834) (0.9000,-9.768621) (0.9025,-10.314920) (0.9050,-10.828784) (0.9075,-11.308368) (0.9100,-11.751942) (0.9125,-12.157892) (0.9150,-12.524728) (0.9175,-12.851090) (0.9200,-13.135752) (0.9225,-13.377627) (0.9250,-13.575770) (0.9275,-13.729383) (0.9300,-13.837820) (0.9325,-13.900585) (0.9350,-13.917337) (0.9375,-13.887892) (0.9400,-13.812221) (0.9425,-13.690454) (0.9450,-13.522878) (0.9475,-13.309936) (0.9500,-13.052228) (0.9525,-12.750506) (0.9550,-12.405674) (0.9575,-12.018784) (0.9600,-11.591035) (0.9625,-11.123764) (0.9650,-10.618448) (0.9675,-10.076695) (0.9700,-9.500240) (0.9725,-8.890938) (0.9750,-8.250760) (0.9775,-7.581786) (0.9800,-6.886194) (0.9825,-6.166259) (0.9850,-5.424343) (0.9875,-4.662882) (0.9900,-3.884387) (0.9925,-3.091427) (0.9950,-2.286625) (0.9975,-1.472649) (1.0000,-0.652201) (1.0025,0.171991) (1.0050,0.997184) (1.0075,1.820627) (1.0100,2.639570) (1.0125,3.451275) (1.0150,4.253028) (1.0175,5.042142) (1.0200,5.815970) (1.0225,6.571915) (1.0250,7.307435) (1.0275,8.020056) (1.0300,8.707378) (1.0325,9.367082) (1.0350,9.996942) (1.0375,10.594828) (1.0400,11.158716) (1.0425,11.686695) (1.0450,12.176973) (1.0475,12.627881) (1.0500,13.037883) (1.0525,13.405576) (1.0550,13.729700) (1.0575,14.009139) (1.0600,14.242925) (1.0625,14.430244) (1.0650,14.570434) (1.0675,14.662991) (1.0700,14.707571) (1.0725,14.703989) (1.0750,14.652219) (1.0775,14.552397) (1.0800,14.404819) (1.0825,14.209939) (1.0850,13.968372) (1.0875,13.680883) (1.0900,13.348393) (1.0925,12.971974) (1.0950,12.552842) (1.0975,12.092355) (1.1000,11.592008) (1.1025,11.053432) (1.1050,10.478379) (1.1075,9.868728) (1.1100,9.226468) (1.1125,8.553699) (1.1150,7.852619) (1.1175,7.125524) (1.1200,6.374790) (1.1225,5.602877) (1.1250,4.812310) (1.1275,4.005678) (1.1300,3.185621) (1.1325,2.354824) (1.1350,1.516005) (1.1375,0.671910) (1.1400,-0.174699) (1.1425,-1.021054) (1.1450,-1.864386) (1.1475,-2.701939) (1.1500,-3.530977) (1.1525,-4.348791) (1.1550,-5.152712) (1.1575,-5.940117) (1.1600,-6.708438) (1.1625,-7.455171) (1.1650,-8.177885) (1.1675,-8.874227) (1.1700,-9.541933) (1.1725,-10.178834) (1.1750,-10.782863) (1.1775,-11.352062) (1.1800,-11.884587) (1.1825,-12.378716) (1.1850,-12.832854) (1.1875,-13.245537) (1.1900,-13.615436) (1.1925,-13.941366) (1.1950,-14.222284) (1.1975,-14.457294) (1.2000,-14.645653) (1.2025,-14.786768) (1.2050,-14.880202) (1.2075,-14.925672) (1.2100,-14.923053)};
+\node[right,teal!85!black] at (1.225,0) {$s=0.80$};
+\fill[black] (0.285842196,0) circle (1.7pt);
+\fill[black] (0.445427390,0) circle (1.7pt);
+\fill[black] (0.589427229,0) circle (1.7pt);
+\fill[black] (0.728205572,0) circle (1.7pt);
+\fill[black] (0.865167454,0) circle (1.7pt);
+\end{scope}
+\begin{scope}[yshift=-3.666cm]
+\draw[black!55] (0,0)--(1.21,0);
+\draw[black!55] (0,-17)--(0,17);
+\foreach \tick in {-15,15}{
+ \draw[black!50] (-.006,\tick)--(.006,\tick);
+ \node[left] at (0,\tick) {\scriptsize $\tick$};}
+\draw[red!75!black,thick] plot coordinates {(0.0100,0.000689) (0.0125,0.001131) (0.0150,0.001711) (0.0175,0.002446) (0.0200,0.003356) (0.0225,0.004459) (0.0250,0.005776) (0.0275,0.007331) (0.0300,0.009145) (0.0325,0.011242) (0.0350,0.013646) (0.0375,0.016381) (0.0400,0.019468) (0.0425,0.022930) (0.0450,0.026787) (0.0475,0.031058) (0.0500,0.035758) (0.0525,0.040902) (0.0550,0.046499) (0.0575,0.052559) (0.0600,0.059085) (0.0625,0.066081) (0.0650,0.073547) (0.0675,0.081480) (0.0700,0.089878) (0.0725,0.098737) (0.0750,0.108051) (0.0775,0.117814) (0.0800,0.128022) (0.0825,0.138670) (0.0850,0.149754) (0.0875,0.161270) (0.0900,0.173216) (0.0925,0.185589) (0.0950,0.198390) (0.0975,0.211617) (0.1000,0.225273) (0.1025,0.239359) (0.1050,0.253876) (0.1075,0.268828) (0.1100,0.284218) (0.1125,0.300049) (0.1150,0.316326) (0.1175,0.333051) (0.1200,0.350229) (0.1225,0.367864) (0.1250,0.385960) (0.1275,0.404520) (0.1300,0.423547) (0.1325,0.443045) (0.1350,0.463017) (0.1375,0.483464) (0.1400,0.504389) (0.1425,0.525794) (0.1450,0.547678) (0.1475,0.570042) (0.1500,0.592885) (0.1525,0.616208) (0.1550,0.640006) (0.1575,0.664279) (0.1600,0.689023) (0.1625,0.714233) (0.1650,0.739904) (0.1675,0.766030) (0.1700,0.792605) (0.1725,0.819619) (0.1750,0.847065) (0.1775,0.874932) (0.1800,0.903209) (0.1825,0.931883) (0.1850,0.960941) (0.1875,0.990368) (0.1900,1.020148) (0.1925,1.050265) (0.1950,1.080699) (0.1975,1.111430) (0.2000,1.142437) (0.2025,1.173698) (0.2050,1.205188) (0.2075,1.236882) (0.2100,1.268753) (0.2125,1.300771) (0.2150,1.332908) (0.2175,1.365131) (0.2200,1.397406) (0.2225,1.429700) (0.2250,1.461975) (0.2275,1.494193) (0.2300,1.526315) (0.2325,1.558299) (0.2350,1.590101) (0.2375,1.621678) (0.2400,1.652982) (0.2425,1.683966) (0.2450,1.714579) (0.2475,1.744770) (0.2500,1.774487) (0.2525,1.803673) (0.2550,1.832274) (0.2575,1.860230) (0.2600,1.887482) (0.2625,1.913970) (0.2650,1.939631) (0.2675,1.964401) (0.2700,1.988213) (0.2725,2.011003) (0.2750,2.032701) (0.2775,2.053237) (0.2800,2.072543) (0.2825,2.090545) (0.2850,2.107172) (0.2875,2.122350) (0.2900,2.136003) (0.2925,2.148058) (0.2950,2.158437) (0.2975,2.167065) (0.3000,2.173865) (0.3025,2.178758) (0.3050,2.181669) (0.3075,2.182518) (0.3100,2.181229) (0.3125,2.177724) (0.3150,2.171925) (0.3175,2.163757) (0.3200,2.153143) (0.3225,2.140008) (0.3250,2.124278) (0.3275,2.105879) (0.3300,2.084741) (0.3325,2.060791) (0.3350,2.033963) (0.3375,2.004189) (0.3400,1.971404) (0.3425,1.935546) (0.3450,1.896555) (0.3475,1.854374) (0.3500,1.808949) (0.3525,1.760227) (0.3550,1.708162) (0.3575,1.652710) (0.3600,1.593828) (0.3625,1.531482) (0.3650,1.465638) (0.3675,1.396269) (0.3700,1.323351) (0.3725,1.246867) (0.3750,1.166803) (0.3775,1.083151) (0.3800,0.995909) (0.3825,0.905080) (0.3850,0.810675) (0.3875,0.712709) (0.3900,0.611203) (0.3925,0.506187) (0.3950,0.397697) (0.3975,0.285774) (0.4000,0.170469) (0.4025,0.051839) (0.4050,-0.070052) (0.4075,-0.195132) (0.4100,-0.323320) (0.4125,-0.454529) (0.4150,-0.588663) (0.4175,-0.725617) (0.4200,-0.865280) (0.4225,-1.007530) (0.4250,-1.152238) (0.4275,-1.299268) (0.4300,-1.448472) (0.4325,-1.599697) (0.4350,-1.752780) (0.4375,-1.907549) (0.4400,-2.063825) (0.4425,-2.221419) (0.4450,-2.380135) (0.4475,-2.539768) (0.4500,-2.700106) (0.4525,-2.860929) (0.4550,-3.022008) (0.4575,-3.183106) (0.4600,-3.343982) (0.4625,-3.504385) (0.4650,-3.664057) (0.4675,-3.822735) (0.4700,-3.980149) (0.4725,-4.136024) (0.4750,-4.290076) (0.4775,-4.442021) (0.4800,-4.591566) (0.4825,-4.738415) (0.4850,-4.882270) (0.4875,-5.022825) (0.4900,-5.159776) (0.4925,-5.292813) (0.4950,-5.421625) (0.4975,-5.545902) (0.5000,-5.665329) (0.5025,-5.779595) (0.5050,-5.888386) (0.5075,-5.991391) (0.5100,-6.088300) (0.5125,-6.178806) (0.5150,-6.262605) (0.5175,-6.339396) (0.5200,-6.408883) (0.5225,-6.470776) (0.5250,-6.524789) (0.5275,-6.570645) (0.5300,-6.608073) (0.5325,-6.636810) (0.5350,-6.656602) (0.5375,-6.667206) (0.5400,-6.668389) (0.5425,-6.659927) (0.5450,-6.641612) (0.5475,-6.613244) (0.5500,-6.574641) (0.5525,-6.525632) (0.5550,-6.466063) (0.5575,-6.395793) (0.5600,-6.314700) (0.5625,-6.222678) (0.5650,-6.119638) (0.5675,-6.005509) (0.5700,-5.880241) (0.5725,-5.743801) (0.5750,-5.596178) (0.5775,-5.437378) (0.5800,-5.267433) (0.5825,-5.086393) (0.5850,-4.894329) (0.5875,-4.691338) (0.5900,-4.477537) (0.5925,-4.253065) (0.5950,-4.018087) (0.5975,-3.772788) (0.6000,-3.517379) (0.6025,-3.252093) (0.6050,-2.977188) (0.6075,-2.692943) (0.6100,-2.399665) (0.6125,-2.097680) (0.6150,-1.787339) (0.6175,-1.469017) (0.6200,-1.143111) (0.6225,-0.810040) (0.6250,-0.470246) (0.6275,-0.124191) (0.6300,0.227639) (0.6325,0.584739) (0.6350,0.946585) (0.6375,1.312633) (0.6400,1.682319) (0.6425,2.055062) (0.6450,2.430266) (0.6475,2.807317) (0.6500,3.185586) (0.6525,3.564429) (0.6550,3.943193) (0.6575,4.321208) (0.6600,4.697796) (0.6625,5.072270) (0.6650,5.443932) (0.6675,5.812081) (0.6700,6.176007) (0.6725,6.534997) (0.6750,6.888334) (0.6775,7.235302) (0.6800,7.575182) (0.6825,7.907259) (0.6850,8.230819) (0.6875,8.545155) (0.6900,8.849564) (0.6925,9.143351) (0.6950,9.425830) (0.6975,9.696328) (0.7000,9.954181) (0.7025,10.198742) (0.7050,10.429377) (0.7075,10.645472) (0.7100,10.846430) (0.7125,11.031673) (0.7150,11.200646) (0.7175,11.352819) (0.7200,11.487683) (0.7225,11.604758) (0.7250,11.703590) (0.7275,11.783755) (0.7300,11.844858) (0.7325,11.886536) (0.7350,11.908459) (0.7375,11.910329) (0.7400,11.891885) (0.7425,11.852901) (0.7450,11.793189) (0.7475,11.712595) (0.7500,11.611009) (0.7525,11.488355) (0.7550,11.344602) (0.7575,11.179756) (0.7600,10.993865) (0.7625,10.787019) (0.7650,10.559350) (0.7675,10.311032) (0.7700,10.042281) (0.7725,9.753355) (0.7750,9.444555) (0.7775,9.116225) (0.7800,8.768749) (0.7825,8.402555) (0.7850,8.018111) (0.7875,7.615925) (0.7900,7.196547) (0.7925,6.760566) (0.7950,6.308609) (0.7975,5.841342) (0.8000,5.359468) (0.8025,4.863724) (0.8050,4.354885) (0.8075,3.833756) (0.8100,3.301177) (0.8125,2.758018) (0.8150,2.205176) (0.8175,1.643580) (0.8200,1.074183) (0.8225,0.497960) (0.8250,-0.084086) (0.8275,-0.670936) (0.8300,-1.261549) (0.8325,-1.854870) (0.8350,-2.449826) (0.8375,-3.045332) (0.8400,-3.640293) (0.8425,-4.233605) (0.8450,-4.824158) (0.8475,-5.410838) (0.8500,-5.992526) (0.8525,-6.568108) (0.8550,-7.136468) (0.8575,-7.696499) (0.8600,-8.247099) (0.8625,-8.787174) (0.8650,-9.315645) (0.8675,-9.831445) (0.8700,-10.333523) (0.8725,-10.820849) (0.8750,-11.292411) (0.8775,-11.747221) (0.8800,-12.184318) (0.8825,-12.602765) (0.8850,-13.001657) (0.8875,-13.380120) (0.8900,-13.737311) (0.8925,-14.072427) (0.8950,-14.384697) (0.8975,-14.673394) (0.9000,-14.937827) (0.9025,-15.177351) (0.9050,-15.391363) (0.9075,-15.579306) (0.9100,-15.740669) (0.9125,-15.874992) (0.9150,-15.981859) (0.9175,-16.060909) (0.9200,-16.111831) (0.9225,-16.134366) (0.9250,-16.128307) (0.9275,-16.093502) (0.9300,-16.029855) (0.9325,-15.937323) (0.9350,-15.815918) (0.9375,-15.665708) (0.9400,-15.486816) (0.9425,-15.279421) (0.9450,-15.043757) (0.9475,-14.780114) (0.9500,-14.488840) (0.9525,-14.170328) (0.9550,-13.825037) (0.9575,-13.453470) (0.9600,-13.056187) (0.9625,-12.633798) (0.9650,-12.186968) (0.9675,-11.716398) (0.9700,-11.222859) (0.9725,-10.707147) (0.9750,-10.170116) (0.9775,-9.612669) (0.9800,-9.035730) (0.9825,-8.440286) (0.9850,-7.827355) (0.9875,-7.197986) (0.9900,-6.553274) (0.9925,-5.894339) (0.9950,-5.222330) (0.9975,-4.538434) (1.0000,-3.843867) (1.0025,-3.139845) (1.0050,-2.427632) (1.0075,-1.708506) (1.0100,-0.983748) (1.0125,-0.254677) (1.0150,0.477396) (1.0175,1.211140) (1.0200,1.945226) (1.0225,2.678305) (1.0250,3.409047) (1.0275,4.136110) (1.0300,4.858146) (1.0325,5.573840) (1.0350,6.281855) (1.0375,6.980888) (1.0400,7.669629) (1.0425,8.346820) (1.0450,9.011174) (1.0475,9.661461) (1.0500,10.296452) (1.0525,10.914968) (1.0550,11.515840) (1.0575,12.097929) (1.0600,12.660149) (1.0625,13.201415) (1.0650,13.720711) (1.0675,14.217033) (1.0700,14.689443) (1.0725,15.137041) (1.0750,15.558951) (1.0775,15.954361) (1.0800,16.322493) (1.0825,16.662659) (1.0850,16.974177) (1.0875,17.256403) (1.0900,17.508805) (1.0925,17.730875) (1.0950,17.922144) (1.0975,18.082233) (1.1000,18.210786) (1.1025,18.307538) (1.1050,18.372232) (1.1075,18.404729) (1.1100,18.404937) (1.1125,18.372813) (1.1150,18.308304) (1.1175,18.211526) (1.1200,18.082669) (1.1225,17.921797) (1.1250,17.729243) (1.1275,17.505305) (1.1300,17.250364) (1.1325,16.964801) (1.1350,16.649047) (1.1375,16.303746) (1.1400,15.929510) (1.1425,15.526816) (1.1450,15.096396) (1.1475,14.639090) (1.1500,14.155650) (1.1525,13.646880) (1.1550,13.113719) (1.1575,12.557061) (1.1600,11.977828) (1.1625,11.377151) (1.1650,10.756010) (1.1675,10.115451) (1.1700,9.456693) (1.1725,8.780849) (1.1750,8.089101) (1.1775,7.382574) (1.1800,6.662839) (1.1825,5.930775) (1.1850,5.187979) (1.1875,4.435559) (1.1900,3.674783) (1.1925,2.907201) (1.1950,2.133977) (1.1975,1.356788) (1.2000,0.576638) (1.2025,-0.205191) (1.2050,-0.986823) (1.2075,-1.767181) (1.2100,-2.544839)};
+\node[right,red!75!black] at (1.225,0) {$s=0.90$};
+\fill[black] (0.403571331,0) circle (1.7pt);
+\fill[black] (0.628386982,0) circle (1.7pt);
+\fill[black] (0.824640209,0) circle (1.7pt);
+\fill[black] (1.013370650,0) circle (1.7pt);
+\fill[black] (1.201844306,0) circle (1.7pt);
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+Each zero appears as a crossing of the corresponding horizontal axis. The rescaling also magnifies the errors in the scattering matrix. We therefore cannot follow the graph to indefinitely large $y$ at fixed numerical precision.
+
+We used a separate calculation at much higher frequencies. At each $s$ we sampled the sign of ${\cal D}$ at $By/\pi=j+1/4$ for $j=1,\ldots,29$. There was a sign change between every pair of successive samples. For $n=10,20,28$ we bisected the corresponding interval $13$ times. The last $3$ columns give the resulting estimates of $B\sqrt{\Omega_n}/\pi-n$, to be compared with $1/2$.
+\begin{center}
+\begin{tabular}{crrrrrr}
+\toprule
+$s$&$A$&$B$&Fitted decay&$n=10$&$n=20$&$n=28$\\
+\midrule
+$3/4$ &12.566&29.077&12.867&0.811&0.622&0.577\\
+$4/5$ &14.050&21.615&14.259&0.721&0.584&0.554\\
+$9/10$&19.869&15.370&20.014&0.660&0.561&0.540\\
+\bottomrule
+\end{tabular}
+\end{center}
+The fitted decay is minus the slope of $\log|r|$ against $y$ on the last $15$ samples. We evaluated the Frobenius series first at $v=0.45$ and continued by Taylor steps to $v_c$. The calculation uses midpoints and discards radii. Repeating at $500$ and $600$ bits gave the same signs and displayed estimates. These tests give evidence for the conjecture. They give no proof of additional zeros or of uniqueness or simplicity in the certified intervals.
+
+\subsection*{Numerical test of the tall pulse limit}
+
+
+We can test the other singular limit without looking for zeros. Write $w=\sqrt{12}\,\Omega/b^2$. The following table compares the calculated reflected fractions with $w^2/(1+w^2)$ from Theorem \ref{tall}.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+$b$ & $w=1/4$ & $w=1$ & $w=2$ & $w=4$\\
+\midrule
+$0.100$ & 0.059005&0.450595&0.633491&0.268375\\
+$0.050$ & 0.059129&0.482707&0.746080&0.815254\\
+$0.020$ & 0.058990&0.494462&0.783057&0.912598\\
+$0.010$ & 0.058914&0.497434&0.792154&0.929011\\
+$0.005$ & 0.058870&0.498765&0.796222&0.935536\\
+$0.002$ & 0.058843&0.499518&0.798522&0.939017\\
+\midrule
+Limit &0.058824&0.500000&0.800000&0.941176\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here the change from $32$ steps and cutoff $16$ to $64$ steps and cutoff $18$ changed the flux matrix entries by less than $4\cdot10^{-10}$. The convergence to the limiting curve slows down as $w$ increases. The proof makes no uniform claim over the entire half-line of $w$.
+
+
+\subsection*{Two measurements on the same wave}
+
+Take $s=0.9$, $m>0$ and $a=c=\tau=1$ in the dimensionless equations. Use the even spot $W_e=e^{-x^2/8}$ and the difference $W_o=(x/2)W_e$. We give the absorptive response of the two probes and the rescalings suggested by Theorem \ref{threshold}.
+
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$\Omega$ & $L_{W_e}$ & $L_{W_o}$ & $L_{W_e}/\Omega$ & $\Omega L_{W_o}$\\
+\midrule
+$0.0001$ &0.228331&353.6759&2283.311&0.0353676\\
+$0.001$  &2.246467&35.69935&2246.467&0.0356994\\
+$0.01$   &9.733795&5.836960&973.3795&0.0583696\\
+$0.03$   &7.226772&4.331877&240.8924&0.1299563\\
+$0.1$    &3.555745&3.108045&35.55745&0.3108045\\
+$0.3$    &2.133562&1.614777&7.111873&0.4844331\\
+\midrule
+Limit at $0$ & $0$ & $+\infty$ &2283.691&0.0353642\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We solved the forced outgoing equation, integrated the two incident solutions against the probes and calculated the total outgoing power. At these frequencies the three evaluations of $L_W$ agreed to relative error below $10^{-9}$, including a change from $24$ steps per unit of $z$ and cutoff $16$ to $48$ steps and cutoff $18$. The limits in the last row use the profile derivatives at fixed $x$, independently of the finite frequency calculation.
+
+For a second check, integration of the spectra up to $\Omega=20$ gives
+\[
+\begin{array}{c|cc}
+ & W_e & W_o\\ \hline
+ M_0 & 0.61982915 & 0.93480885\\
+ M_2 & 0.61773689 & 1.74961586
+\end{array}
+\]
+The spatial formulas agree to relative error below $10^{-10}$ on the finer mesh with $24$ Gauss points on each of $8$ frequency intervals. Dropping the translation term would change the odd probe value of $M_0$ by about $0.000132$.
+
+Finally we moved the Gaussian to $X=3$ and used the seven wave numbers of Theorem \ref{scan} with $k_j=0.4j$. The three estimates of $q$ from $M_1$ agreed with $\sqrt{0.9}$ to relative error below $4\cdot10^{-11}$. Interpolating $M_2$ gave $C(3)=6.721690206$ compared with $6.721690203$ by spatial integration. This test used the refined mesh and frequencies up to $30$. It checks the recovery of one spatial average before deconvolution. All these comparisons are floating point tests, with no certified bound on the omitted spectral tails.
+
+
+
+We also checked the static and retarded formulas using computations supplied by Claude. At $s=0.9$ the static sum rule for the centered spot gave $23.87398$ by spectral quadrature and $23.87399$ by solving the even scalar equation on a half interval. For the retarded law we used a separate shooting code in $x$ with $a=c=\tau=1$ and integrated the two incident solutions against $W_X=e^{-(x-X)^2/8}$. Here are the ratios of the computed loss at $\Omega=10^{-4}$ to the leading term of Theorem \ref{threshold}.
+\begin{center}
+\begin{tabular}{ccrr}
+\toprule
+$\beta$ & $m$ & $X=0$ & $X=3$\\
+\midrule
+$1$ & $\sqrt{0.9}$ &0.999818&1.000182\\
+$1$ & $-\sqrt{0.8}$ &0.999901&1.000038\\
+$0.1$ & $\sqrt{0.7}$ &0.999823&1.000035\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two columns test the linear and inverse linear laws respectively. The shooting calculation uses a mesh of spacing at most $0.002$ and centered finite differences for the parameter derivatives. These checks serve only to test the formulas.
+
+\subsection*{Reconstructing a pulse from a Gaussian scan}
+
+For Theorem \ref{realspot} we returned to the inverse cubic pulse at $s=0.9$ and translated $W_e$ by steps of $1/8$ over $[-60,60)$. We estimated $B(X)$ by extrapolating $\Omega L_{W_X}$ to zero with a quadratic in $\Omega^2$ through $\Omega=\delta,2\delta,4\delta$. On the right we took the negative square root, using odd symmetry for the other half. We averaged the two estimates at opposite positions before taking roots and set negative roundoff values to zero.
+
+\begin{center}
+\begin{tikzpicture}[x=.145cm,y=19cm,font=\small]
+\foreach \y in {0,0.05,0.10,0.15}{
+ \draw[black!14] (-20,\y)--(20,\y);
+ \node[left] at (-20,\y) {$\y$};}
+\foreach \x in {-20,-10,0,10,20}{
+ \draw[black!14] (\x,0)--(\x,.15);
+ \node[below] at (\x,0) {$\x$};}
+\draw[->] (-20,0)--(22,0) node[right] {$X$};
+\draw[->] (-20,0)--(-20,.164);
+\node[above] at (0,.16) {Measured coefficient $B(X)$};
+\draw[thick,blue!70!black] plot coordinates {(-20,0.00073556) (-19.5,0.00099123) (-19,0.00133203) (-18.5,0.00178433) (-18,0.00238158) (-17.5,0.00316579) (-17,0.00418885) (-16.5,0.00551391) (-16,0.00721623) (-15.5,0.00938348) (-15,0.01211489) (-14.5,0.01551891) (-14,0.01970877) (-13.5,0.02479554) (-13,0.03087835) (-12.5,0.03803167) (-12,0.04629002) (-11.5,0.05563113) (-11,0.06595889) (-10.5,0.07708850) (-10,0.08873615) (-9.5,0.10051622) (-9,0.11194839) (-8.5,0.12247635) (-8,0.13149867) (-7.5,0.13841062) (-7,0.14265405) (-6.5,0.14377093) (-6,0.14145499) (-5.5,0.13559542) (-5,0.12630723) (-4.5,0.11394364) (-4,0.09908827) (-3.5,0.08252640) (-3,0.06519735) (-2.5,0.04813179) (-2,0.03237905) (-1.5,0.01893101) (-1,0.00864874) (-0.5,0.00219815) (0,0.00000000) (0.5,0.00219815) (1,0.00864874) (1.5,0.01893101) (2,0.03237905) (2.5,0.04813179) (3,0.06519735) (3.5,0.08252640) (4,0.09908827) (4.5,0.11394364) (5,0.12630723) (5.5,0.13559542) (6,0.14145499) (6.5,0.14377093) (7,0.14265405) (7.5,0.13841062) (8,0.13149867) (8.5,0.12247635) (9,0.11194839) (9.5,0.10051622) (10,0.08873615) (10.5,0.07708850) (11,0.06595889) (11.5,0.05563113) (12,0.04629002) (12.5,0.03803167) (13,0.03087835) (13.5,0.02479554) (14,0.01970877) (14.5,0.01551891) (15,0.01211489) (15.5,0.00938348) (16,0.00721623) (16.5,0.00551391) (17,0.00418885) (17.5,0.00316579) (18,0.00238158) (18.5,0.00178433) (19,0.00133203) (19.5,0.00099123) (20,0.00073556)};
+\end{tikzpicture}\hspace{3mm}
+\begin{tikzpicture}[x=.145cm,y=6.333cm,font=\small]
+\foreach \y in {0,0.15,0.30,0.45}{
+ \draw[black!14] (-20,\y)--(20,\y);
+ \node[left] at (-20,\y) {$\y$};}
+\foreach \x in {-20,-10,0,10,20}{
+ \draw[black!14] (\x,0)--(\x,.45);
+ \node[below] at (\x,0) {$\x$};}
+\draw[->] (-20,0)--(22,0) node[right] {$X$};
+\draw[->] (-20,0)--(-20,.492);
+\node[above] at (0,.48) {Elevation $H(X)-1$};
+\draw[thick,teal!85!black] plot coordinates {(-20,0.00712647) (-19.5,0.00832533) (-19,0.00972160) (-18.5,0.01134626) (-18,0.01323459) (-17.5,0.01542663) (-17,0.01796748) (-16.5,0.02090768) (-16,0.02430339) (-15.5,0.02821643) (-15,0.03271412) (-14.5,0.03786878) (-14,0.04375685) (-13.5,0.05045754) (-13,0.05805093) (-12.5,0.06661543) (-12,0.07622454) (-11.5,0.08694308) (-11,0.09882274) (-10.5,0.11189735) (-10,0.12617796) (-9.5,0.14164808) (-9,0.15825958) (-8.5,0.17592943) (-8,0.19453781) (-7.5,0.21392774) (-7,0.23390647) (-6.5,0.25424859) (-6,0.27470070) (-5.5,0.29498746) (-5,0.31481866) (-4.5,0.33389681) (-4,0.35192508) (-3.5,0.36861504) (-3,0.38369400) (-2.5,0.39691175) (-2,0.40804651) (-1.5,0.41690996) (-1,0.42335136) (-0.5,0.42726080) (0,0.42857143) (0.5,0.42726080) (1,0.42335136) (1.5,0.41690996) (2,0.40804651) (2.5,0.39691175) (3,0.38369400) (3.5,0.36861504) (4,0.35192508) (4.5,0.33389681) (5,0.31481866) (5.5,0.29498746) (6,0.27470070) (6.5,0.25424859) (7,0.23390647) (7.5,0.21392774) (8,0.19453781) (8.5,0.17592943) (9,0.15825958) (9.5,0.14164808) (10,0.12617796) (10.5,0.11189735) (11,0.09882274) (11.5,0.08694308) (12,0.07622454) (12.5,0.06661543) (13,0.05805093) (13.5,0.05045754) (14,0.04375685) (14.5,0.03786878) (15,0.03271412) (15.5,0.02821643) (16,0.02430339) (16.5,0.02090768) (17,0.01796748) (17.5,0.01542663) (18,0.01323459) (18.5,0.01134626) (19,0.00972160) (19.5,0.00832533) (20,0.00712647)};
+\draw[red!80!black,fill=white] (-20,0.00712661) circle (1.45pt);
+\draw[red!80!black,fill=white] (-18,0.01323471) circle (1.45pt);
+\draw[red!80!black,fill=white] (-16,0.02430352) circle (1.45pt);
+\draw[red!80!black,fill=white] (-14,0.04375695) circle (1.45pt);
+\draw[red!80!black,fill=white] (-12,0.07622465) circle (1.45pt);
+\draw[red!80!black,fill=white] (-10,0.12617804) circle (1.45pt);
+\draw[red!80!black,fill=white] (-8,0.19453788) circle (1.45pt);
+\draw[red!80!black,fill=white] (-6,0.27470073) circle (1.45pt);
+\draw[red!80!black,fill=white] (-4,0.35192510) circle (1.45pt);
+\draw[red!80!black,fill=white] (-2,0.40804651) circle (1.45pt);
+\draw[red!80!black,fill=white] (0,0.42857142) circle (1.45pt);
+\draw[red!80!black,fill=white] (2,0.40804651) circle (1.45pt);
+\draw[red!80!black,fill=white] (4,0.35192510) circle (1.45pt);
+\draw[red!80!black,fill=white] (6,0.27470073) circle (1.45pt);
+\draw[red!80!black,fill=white] (8,0.19453788) circle (1.45pt);
+\draw[red!80!black,fill=white] (10,0.12617804) circle (1.45pt);
+\draw[red!80!black,fill=white] (12,0.07622465) circle (1.45pt);
+\draw[red!80!black,fill=white] (14,0.04375695) circle (1.45pt);
+\draw[red!80!black,fill=white] (16,0.02430352) circle (1.45pt);
+\draw[red!80!black,fill=white] (18,0.01323471) circle (1.45pt);
+\draw[red!80!black,fill=white] (20,0.00712661) circle (1.45pt);
+\end{tikzpicture}
+\end{center}
+
+On the right the circles give every sixteenth recovered height along the exact curve in green. We divided the Fourier coefficients of the signed root by $ik e^{-2k^2}$ for $0<|k|\leq1.5$, discarding higher modes. We set the elevation to zero at the edge and used $M_0$ at $60$ and $0$ for the background and scale.
+
+On the two meshes with $\delta=5\cdot10^{-5}$ and $2.5\cdot10^{-5}$ the maximum absolute height errors were below $1.49\cdot10^{-6}$ and $1.94\cdot10^{-7}$ respectively. Even with noiseless synthetic data, changing the Fourier cutoff on the finer mesh to $1.2$ or $1.8$ increased the error in both cases.
+
+
+\subsection*{Distinguishing films of equal height}
+
+We tested the family following Theorem \ref{vary} with $s=0.9$, $\varepsilon=1/4$ and $w(t)=e^{-t^2/8}$. Here is the difference of the two second moments divided by the local excess height. The last column estimates $\varepsilon$ by using the limiting formula at the finite position $X$.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$X$ & $M_{2,0}$ & $M_{2,\varepsilon}$ & Difference ratio & Estimate\\
+\midrule
+$10$ & $0.657982013$ & $0.653995591$ & $-0.03159365$ & $0.184063$\\
+$20$ & $0.713134521$ & $0.712841859$ & $-0.04106688$ & $0.239254$\\
+$30$ & $0.718425680$ & $0.718412569$ & $-0.04282208$ & $0.249480$\\
+$40$ & $0.718664081$ & $0.718663524$ & $-0.04290757$ & $0.249978$\\
+$50$ & $0.718674200$ & $0.718674176$ & $-0.04291121$ & $0.249999$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We used the spatial integrals of Proposition \ref{moments} on $|x-X|\leq30$. The limiting ratio is $-0.04291137$ to the precision displayed. This example also illustrates the problem with measurement errors. At $X=50$ the two moments differ by less than $3\cdot10^{-8}$, so a very small absolute error can spoil the estimate.
+
+\section{Film thickness, critical speeds and horizons}
+
+Three velocities matter in experiments. A dispersion law gives the long wave speed and the minimum phase speed on its branch. The speed at which a real film begins to dissipate depends also on the substrate and the available mechanisms of dissipation.
+
+\subsection*{Finite depth}
+
+The flat film dispersion used by Reeves et al.\ \cite{Ree} in their supplementary material, with a uniform Doppler shift, is
+\[
+ (\omega-Uk)^2=(\mu'(a)+\tau k^2)|k|\tanh(|k|a).
+\]
+It follows from a harmonic velocity potential in the liquid. The condition of no normal flow at the bottom gives a vertical factor $\cosh(|k|z)$ with the bottom at $z=0$. Its logarithmic derivative at $a$ is $|k|\tanh(|k|a)$. Multiplying this by the restoring coefficient in the surface condition gives the formula.
+
+\begin{prop}
+Put $B_f=\tau/(ac^2)=\ell^2/a^2$. The infimum of the relative phase speed of the finite depth branch is $c$ precisely for $B_f\geq1/3$. For $0<B_f<1/3$ it is strictly smaller and attained at a nonzero wavenumber.
+\end{prop}
+\begin{proof}
+The squared speed divided by $c^2$ is $(1+B_f x^2)\tanh(x)/x$, with $x=|k|a$. Its quadratic correction at zero is $(B_f-1/3)x^2$ and it tends to infinity at infinity. For the other direction,
+\[
+ [(3+x^2)\sinh x-3x\cosh x]'=x(x\cosh x-\sinh x)\geq0
+\]
+for $x\geq0$. The bracket vanishes at zero. This proves the claimed global inequality.
+\end{proof}
+
+The crossover for the inverse cubic law agrees with the long wave threshold in Arkhipov \cite{Ark}. There is also a consistent way to include the first vertical kinetic energy correction in the nonlinear problem. We use the column velocity approximation of the Serre--Green--Naghdi equations, as discussed by Clamond, Dutykh and Mitsotakis \cite{SGN}. An incompressible column with horizontal velocity $u(x,t)$ has vertical velocity $-zu_x$. Integrating the kinetic energy over the depth gives the action density
+\[
+ \frac12hu^2+\frac16h^3 u_x^2-\Phi(h)-\frac12\tau h_x^2
+ +\phi\big(h_t+(hu)_x\big)
+\]
+with a Lagrange multiplier $\phi$.
+
+\begin{thm}
+In this column model the solitary profile and the zero frequency wavenumber use the same effective coefficient
+\[
+ T(H)=\tau-\frac{q^2}{3H}.
+\]
+For $B_f>s/3$ the phase and its inverse theorem persist on the admissible profiles.
+\end{thm}
+\begin{proof}
+After integration by parts the multiplier terms are $-\phi_t h-\phi_x hu$. In steady flow set $\phi=-Bt+\psi(x)$. The constraint fixes $Hu=q$. Substitution gives, up to a constant and a total derivative, the reduced density
+\[
+ \frac{q^2}{2H}-\Phi(H)+BH-\frac12\left(\tau-\frac{q^2}{3H}\right)(H')^2.
+\]
+Elimination is legitimate since variation in $u$ recovers $\psi'=u-(H^3u')'/(3H)$ uniquely. The reduced equation has first integral $T(H)(H')^2=2W_E(H)$ with the same $B=F(a)$.
+
+For the local symbol write $\phi=\phi_{\rm bg}+\varphi$ at a uniform state $(H,u)$. The variations in $u,h$ give
+\[
+ \varphi_x=(1-H^2\partial_x^2/3)v,\qquad
+ (\partial_t+u\partial_x)\varphi=-\mu'(H)\eta+\tau\eta_{xx}.
+\]
+Together with continuity this yields
+\[
+ (\omega-uk)^2(1+H^2k^2/3)=H\mu'(H)k^2+\tau H k^4 .
+\]
+At $\omega=0$ the nonzero root satisfies $T(H)k^2=-F'(H)$. The minimum of $T$ occurs at $a$ and is positive by hypothesis. Proposition \ref{cancel} applies.
+\end{proof}
+
+This persistence concerns the phase. The spectral and scattering proofs used the original shallow equations. The full $\tanh$ symbol by itself does not specify a nonlinear solitary wave equation.
+
+\subsection*{Two sets of dimensions}
+
+For orientation we use $\rho=145$ kg/m$^3$ and the parameter sets of Reeves et al.\ \cite{Ree} and Bunney et al.\ \cite{Bun}. The following are calculations in the unretarded uniform model. The last two columns concern a hypothetical pulse at $s=0.99$ over a film at rest at infinity.
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+$a$ & $10^{24}\alpha$ & $10^4\sigma$ & $c$ & $\ell$ & $\max|u_{\rm lab}|$ & $x_+-x_-$\\
+nm & m$^5$/s$^2$ & N/m & m/s & nm & m/s & $\mu$m\\
+\midrule
+$6.7$ & $3.5$ & $3.54$ & $5.909$ & $21.65$ & $0.1764$ & $1.025$\\
+$100$ & $2.6$ & $3.79$ & $0.0883$ & $5789$ & $0.00264$ & $274.2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The values of $B_f$ are about $10.4$ and $3351$. In the first case patterning of the actual waveguide changes the sign of the observed dispersion relative to the capillary prediction. In the second case retardation can matter. The numbers illustrate the scale of the idealized problem.
+
+Pickar and Atkins \cite{PA} deduced a critical flow velocity from the difference between third sound speeds measured in opposite directions. Their value at $1.25$ K was close to $v_{\rm crit}=Q_c/h$ with $Q_c=\hbar/(2m_4)$, about $7.93\cdot10^{-9}$ m$^2$/s. If one uses this empirical law, a stationary current has $|u|/v_{\rm crit}=|q|/Q_c$, constant along the film. The currents $ac$ in the two rows are about $3.96\cdot10^{-8}$ and $8.83\cdot10^{-9}$ m$^2$/s. The empirical law cannot be transferred to different substrates and temperatures without further evidence.
+
+For a translating wave the comparison changes. The maximum over the profile of $h|u_{\rm lab}|$ is
+\[
+ a|U|\left(\frac1b-1\right),
+\]
+which tends to zero as $s$ tends to $1$. Thus even a thickness dependent bound of this form permits a moving pair in the model. The sonic gradient simultaneously tends to zero. A large gradient and a small laboratory velocity cannot be chosen independently.
+
+\subsection*{What would a detector see?}
+
+For a current to the right, one acoustic characteristic has speed $u-c_3(H)$. It changes from negative to positive at the first sonic point and back again at the second. These are horizons for the dispersionless characteristics. With capillarity, sufficiently short waves can propagate against the flow. There is no frequency independent barrier to all signals.
+
+Coutant and Parentani \cite{CP} emphasized the distinction between ordinary real frequency scattering and spatially localized growing modes in a pair of horizons. Both issues have an answer for the solitary wave considered here. For clarity we spell out the implication for an ideal detector far from the pulse.
+
+\begin{cor}
+Quantize the incoming and outgoing propagating channels of the stationary unretarded pulse by positive comoving frequency at the ends. For a state empty in both incoming channels, the expected outgoing occupation is zero in every wave packet supported at positive frequencies.
+\end{cor}
+\begin{proof}
+Both real roots have positive comoving frequency at each positive frequency. At fixed $\omega$ action flux differs from energy flux by the same factor $1/\omega$ in the two channels. Thus the unitary matrix found above acts on the two annihilation amplitudes without any creation amplitude. For a test pair $f$ the outgoing annihilation operator is the incoming one tested against $\mathcal S^* f$. It annihilates the incoming vacuum. Its squared norm on that vector gives the assertion.
+\end{proof}
+
+This is a statement about stationary scattering in the specified channels. The absence of nonzero trapped and growing modes was proved separately. The translational degree of freedom at zero frequency is not a propagating mode. The calculation does not address radiation during the preparation of a pulse, a detector accelerated over a film as in Bunney et al.\ \cite{Bun}, or a single transition to a supersonic end.
+
+
+\subsection*{Local fluctuations in the vacuum}
+
+A local height measurement can have spectral weight in the same vacuum. We specify the normalization since this question is different from counting outgoing quanta. Let $\mathfrak m$ multiply the energy used above to give physical energy. For a uniform strip it is the mass density times the reference width, with no transverse dynamics. For real balanced $W$ the observable $O_W=\int W\eta\,dx$ is well defined on the real part of $\mathcal H$. Quantize its positive frequency modes as independent bosonic oscillators of energy $\hbar\omega$ per quantum.
+
+\begin{prop}
+In this quantization the unsymmetrized vacuum spectrum of a real balanced reading satisfies
+\[
+ \int_{\mathbb R}e^{i\omega t}
+ \langle 0|\widehat O_W(t)\widehat O_W(0)|0\rangle\,dt
+ =\frac{2\hbar}{\mathfrak m}L_W(\omega),\qquad \omega>0 .
+\]
+It vanishes for negative frequencies, with the indicated Fourier convention.
+\end{prop}
+
+\begin{proof}
+For a real state $v$ the negative frequency amplitudes are the conjugates of the positive ones. Thus the quadratic energy $\mathfrak m\|\Pi v\|_{\mathcal H}^2/2$ becomes
+\[
+ \int_0^\infty \hbar\omega\,|a(\omega)|^2\,d\omega,\qquad
+ a(\omega)=\sqrt{\frac{\mathfrak m}{\hbar\omega}}\,(\mathcal U\Pi v)(\omega).
+\]
+Using the representing vector $V_W$ in the static sum rule, the coefficient of the annihilation operator in $\widehat O_W$ is $\sqrt{\hbar\omega/\mathfrak m}\,\overline{(\mathcal U\Pi V_W)(\omega)}$ in each channel. These coefficients are square integrable by the static and first moment formulas. With the commutator normalized to $\delta_{\sigma\sigma'}\delta(\omega-\omega')$, vacuum contraction gives the Fourier density $2\pi\hbar\omega\,\nu_{V_W}'(\omega)/\mathfrak m$ on the positive axis. Now use $\omega^2\nu_{V_W}'=\nu_f'$ and Theorem \ref{response}.
+\end{proof}
+
+This spectrum describes fluctuations of the linear field. The vanishing occupation in the exterior channels concerns the reverse ordering of creation and annihilation operators. An unbalanced height observable also measures the center, which was removed in forming $\mathcal H$. Assigning a stationary vacuum spectrum to that reading would require a separate treatment of the center. For the response along a moving optical path, including the convention for the frequency sign, see Bunney et al.\ \cite{Bun}.
+
+
+
+\subsection*{A detector switched on for a finite time}
+
+Take a stationary two level detector in the pulse frame. Write $\Delta$ for its signed gap in angular frequency units, positive for excitation. Use a real smooth switching function $g(t/T)$ of compact support. With $K_W(t)$ the vacuum correlation just computed, the response to lowest order, omitting the coupling and the detector matrix element, is
+\[
+ {\cal D}_T(\Delta)=\int_{\mathbb R^2} g(t/T)g(t'/T)
+             e^{-i\Delta(t-t')} K_W(t-t')\,dt\,dt'.
+\]
+For this scaling of the switching function and the fixed gap limit see Fewster, Ju\'arez-Aubry and Louko \cite[Section 4]{FJL}. Here the leading power of a particular height reading also controls the regime of a gap tending to zero.
+
+\begin{cor}
+For a nonzero real balanced probe and fixed $\Delta>0$ the excitation response is $O(T^{-N})$ for every $N$, whereas
+\[
+ \lim_{T\to\infty}\frac{{\cal D}_T(-\Delta)}{T}
+       =\frac{2\hbar}{\mathfrak m}\|g\|_2^2 L_W(\Delta).
+\]
+If $L_W(\omega)\sim c_W\omega^{2n+1}$ at zero, then for every fixed real $\delta$ we have
+\[
+ \lim_{T\to\infty}T^{2n}{\cal D}_T(\delta/T)
+  =\frac{\hbar c_W}{\pi\mathfrak m}
+    \int_0^\infty y^{2n+1}|\widehat g(\delta+y)|^2\,dy ,
+\]
+where $\widehat g(v)=\int e^{-ivt}g(t)\,dt$ and $n\geq0$.
+\end{cor}
+
+\begin{proof}
+The vacuum formula gives
+\[
+ {\cal D}_T(\Delta)=\frac{\hbar T^2}{\pi\mathfrak m}
+ \int_0^\infty L_W(\omega)|\widehat g(T(\omega+\Delta))|^2\,d\omega .
+\]
+The loss is integrable by the static and first moment formulas. Rapid decay of $\widehat g$ proves the assertion for excitation. For the opposite gap put $v=T(\omega-\Delta)$ near $\Delta$ and use continuity and Plancherel. The integral away from that neighborhood decays faster than any power. For the last limit use $y=T\omega$ in a fixed small neighborhood of zero. The rescaled integrand is bounded by a constant times $y^{2n+1}|\widehat g(\delta+y)|^2$ there, and the remaining part again decays faster than any power.
+\end{proof}
+
+Thus a linear loss gives a finite limiting response when the gap is of order $1/T$. Its rate per unit time still tends to zero. This distinction is relevant when using a low frequency reading as evidence for emission.
+
+
+\begin{question}
+Does the positive identity in mass coordinates have a counterpart for the column model, and does the absence of trapped modes persist there when $B_f>s/3$?
+\end{question}
+
+The question is pertinent even at large $B_f$. The column calculation preserves the phase exactly, whereas the tall pulse limit shows how little a fixed phase by itself determines about scattering.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\small\setlength{\baselineskip}{12.3pt}\interlinepenalty=10000
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+
+\bibitem{Ark} R.G. Arkhipov, Flow instability of a superfluid film, \emph{Sov. Phys. JETP} \textbf{6} (1958), 90--96.
+
+\bibitem{AR} K.R. Atkins and I. Rudnick, Third sound, \emph{Prog. Low Temp. Phys.} \textbf{6} (1970), 37--76.
+
+\bibitem{Bae} J. Bae, S. Cuccagna, D. Del Santo and M. Maeda, The asymptotic stability of the stable solitons of the generalized good Boussinesq equation, preprint, arXiv:2610.25939 (2026).
+
+\bibitem{Bak} C.G. Baker, G.I. Harris, D.L. McAuslan, Y. Sachkou, X. He and W.P. Bowen, Theoretical framework for thin film superfluid optomechanics: towards the quantum regime, \emph{New J. Phys.} \textbf{18} (2016), 123025.
+
+\bibitem{He} {\raggedright Banica 2.2 and Codex 6.3, Acoustic properties of superfluid helium-4, preprint, zenodo:25633641 (2026).\par}
+
+\bibitem{BDDJ} S. Benzoni-Gavage, R. Danchin, S. Descombes and D. Jamet, Structure of Korteweg models and stability of diffuse interfaces, \emph{Interfaces Free Bound.} \textbf{7} (2005), 371--414.
+
+\bibitem{Ber} J. Berthoumieu, Asymptotic stability of travelling waves for general nonlinear Schr\"odinger equations with non-zero condition at infinity, preprint, arXiv:2504.03547v2 (2026).
+
+\bibitem{BGS14} F. B\'ethuel, P. Gravejat and D. Smets, Stability in the energy space for chains of solitons of the one-dimensional Gross-Pitaevskii equation, \emph{Ann. Inst. Fourier (Grenoble)} \textbf{64} (2014), 19--70.
+
+\bibitem{BGS} F. B\'ethuel, P. Gravejat and D. Smets, Asymptotic stability in the energy space for dark solitons of the Gross-Pitaevskii equation, \emph{Ann. Sci. \'Ec. Norm. Sup\'er.} \textbf{48} (2015), 1327--1381.
+
+\bibitem{Bun} C.R.D. Bunney, V.S. Barroso, S. Biermann, A. Geelmuyden, C. Gooding, G. Ithier, X. Rojas, J. Louko and S. Weinfurtner, Third sound detectors in accelerated motion, \emph{New J. Phys.} \textbf{26} (2024), 065001.
+
+\bibitem{SGN} D. Clamond, D. Dutykh and D. Mitsotakis, Conservative modified Serre--Green--Naghdi equations with improved dispersion characteristics, \emph{Commun. Nonlinear Sci. Numer. Simul.} \textbf{45} (2017), 245--257.
+
+\bibitem{CP} A. Coutant and R. Parentani, Black hole lasers, a mode analysis, \emph{Phys. Rev. D} \textbf{81} (2010), 084042.
+
+\bibitem{DB} R.J. Donnelly and C.F. Barenghi, The observed properties of liquid helium at the saturated vapor pressure, \emph{J. Phys. Chem. Ref. Data} \textbf{27} (1998), 1217--1274.
+
+\bibitem{EAD} C.W.F. Everitt, K.R. Atkins and A. Denenstein, Third sound in liquid helium films, \emph{Phys. Rev.} \textbf{136} (1964), A1494--A1499.
+
+\bibitem{FJL} C.J. Fewster, B.A. Ju\'arez-Aubry and J. Louko, Waiting for Unruh, \emph{Class. Quantum Grav.} \textbf{33} (2016), 165003.
+
+\bibitem{GS} P. Gravejat and D. Smets, Asymptotic stability of the black soliton for the Gross-Pitaevskii equation, \emph{Proc. Lond. Math. Soc.} \textbf{111} (2015), 305--353.
+
+\bibitem{How} J. H\"owing, Stability of large- and small-amplitude solitary waves in the generalized Korteweg--de Vries and Euler--Korteweg/Boussinesq equations, \emph{J. Differential Equations} \textbf{251} (2011), 2515--2533.
+
+\bibitem{How2} J. H\"owing, Standing solitary Euler--Korteweg waves are unstable, \emph{Z. Anal. Anwend.} \textbf{33} (2014), 441--445.
+
+\bibitem{JV} T.A. Jacobson and G.E. Volovik, Effective spacetime and Hawking radiation from a moving domain wall in a thin film of $^3$He-A, \emph{JETP Lett.} \textbf{68} (1998), 874--880.
+
+\bibitem{Kat} H. Katayama, N. Hatakenaka, T. Fujii and M.P. Blencowe, Analog black-white hole solitons in traveling wave parametric amplifiers with superconducting nonlinear asymmetric inductive elements, \emph{Phys. Rev. Research} \textbf{5} (2023), L022055.
+
+\bibitem{Kur} S. Kurihara, Large-amplitude quasi-solitons in superfluid films, \emph{J. Phys. Soc. Japan} \textbf{50} (1981), 3262--3267.
+
+\bibitem{LQ} E. Le Quiniou, Stability and instability of the quasilinear Gross-Pitaevskii dark solitons, \emph{ESAIM Proc. Surveys} \textbf{79} (2025), 42--57.
+
+\bibitem{Lin} Z. Lin, Stability and instability of traveling solitonic bubbles, \emph{Adv. Differential Equations} \textbf{7} (2002), 897--918.
+
+\bibitem{Mar} Y. Martel, Linear problems related to asymptotic stability of solitons of the generalized KdV equations, \emph{SIAM J. Math. Anal.} \textbf{38} (2006), 759--781.
+
+\bibitem{MM} Y. Martel and F. Merle, Asymptotic stability of solitons of the gKdV equations with general nonlinearity, \emph{Math. Ann.} \textbf{341} (2008), 391--427.
+
+\bibitem{NTK} S. Nakajima, K. Tohdoh and S. Kurihara, Solitary waves in saturated films of superfluid $^4$He, \emph{J. Low Temp. Phys.} \textbf{41} (1980), 521--528.
+
+\bibitem{PA} K.A. Pickar and K.R. Atkins, Critical velocity of a superflowing liquid-helium film using third sound, \emph{Phys. Rev.} \textbf{178} (1969), 389--399.
+
+\bibitem{Ree} M.T. Reeves, W.W. Wasserman, R.A. Harrison, I. Marinkovi\'c, N. Luu, A. Sawadsky, Y.L. Sfendla, G.I. Harris, W.P. Bowen and C.G. Baker, Nonlinear wave dynamics on a chip, \emph{Science} \textbf{390} (2025), 371--376.
+
+\bibitem{Str} S. Stringari, Collective excitations of a trapped Bose-condensed gas, \emph{Phys. Rev. Lett.} \textbf{77} (1996), 2360--2363.
+
+\bibitem{Tak} D.A. Takahashi, Soliton--phonon scattering problem in 1D nonlinear Schr\"odinger systems with general nonlinearity, \emph{Physica D} \textbf{241} (2012), 1589--1602, \href{https://arxiv.org/abs/1201.2138}{arXiv:1201.2138}.
+
+\bibitem{WA} P.B. Walczak and J.R. Anglin, Exact Bogoliubov--de Gennes solutions for gray-soliton backgrounds, \emph{Phys. Rev. A} \textbf{84} (2011), 013611.
+
+\bibitem{WK} S. Watabe and Y. Kato, Stability criterion for superfluidity based on the density spectral function, \emph{Phys. Rev. A} \textbf{88} (2013), 063612.
+
+\end{thebibliography}
+\end{document}
+
